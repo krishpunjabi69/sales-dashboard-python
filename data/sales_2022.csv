@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,Ship_Date,Category,Product,Region,City,Customer_Segment,Quantity,Unit_Price,Sales,Discount,Profit
+ORD-2022-00001,2022-09-30,2022-10-03,Home & Garden,Plant,Africa,Nairobi,Home Office,1,367.39,307.61,16.27,49.31
+ORD-2022-00002,2022-01-21,2022-01-25,Home & Garden,Kitchen Set,South America,São Paulo,Corporate,5,153.13,668.84,12.64,170.82
+ORD-2022-00003,2022-05-12,2022-05-14,Electronics,Headphones,Europe,London,Home Office,1,747.83,631.46,15.56,-33.63
+ORD-2022-00004,2022-12-30,2023-01-02,Home & Garden,Rug,South America,Buenos Aires,Consumer,4,259.62,963.16,7.25,269.17
+ORD-2022-00005,2022-10-08,2022-10-11,Food & Beverages,Snacks,Asia,Shanghai,Home Office,9,10.36,91.61,1.75,11.22
+ORD-2022-00006,2022-12-26,2022-12-31,Food & Beverages,Chocolate,Asia,Mumbai,Corporate,2,5.07,8.52,15.96,0.08
+ORD-2022-00007,2022-07-27,2022-07-31,Electronics,Camera,Europe,Madrid,Home Office,4,1384.4,4528.34,18.23,52.13
+ORD-2022-00008,2022-12-18,2022-12-21,Home & Garden,Lamp,South America,Bogotá,Consumer,1,305.19,289.01,5.3,66.39
+ORD-2022-00009,2022-10-19,2022-10-26,Books,Fiction Novel,Africa,Casablanca,Consumer,1,24.86,20.06,19.3,0.56
+ORD-2022-00010,2022-02-23,2022-02-24,Electronics,Headphones,Oceania,Sydney,Home Office,4,1274.82,4855.04,4.79,379.33
+ORD-2022-00011,2022-04-03,2022-04-05,Home & Garden,Furniture,Oceania,Auckland,Corporate,9,375.37,3345.82,0.96,1045.43
+ORD-2022-00012,2022-12-29,2023-01-02,Sports,Bicycle,Europe,Berlin,Consumer,6,118.75,595.15,16.47,47.74
+ORD-2022-00013,2022-11-20,2022-11-27,Sports,Football,North America,Mexico City,Corporate,5,183.51,795.83,13.27,139.86
+ORD-2022-00014,2022-01-15,2022-01-20,Clothing,Dress,Europe,Madrid,Corporate,5,48.66,213.91,12.07,49.66
+ORD-2022-00015,2022-01-25,2022-01-31,Books,Biography,Africa,Johannesburg,Home Office,6,25.41,148.02,2.9,28.27
+ORD-2022-00016,2022-02-15,2022-02-20,Books,Biography,Oceania,Sydney,Corporate,2,32.17,59.28,7.86,10.33
+ORD-2022-00017,2022-03-06,2022-03-07,Sports,Bicycle,Africa,Nairobi,Home Office,3,158.71,415.28,12.78,68.89
+ORD-2022-00018,2022-09-01,2022-09-08,Electronics,Headphones,Europe,Rome,Corporate,9,975.67,7741.98,11.83,179.63
+ORD-2022-00019,2022-09-19,2022-09-24,Clothing,Dress,North America,Los Angeles,Home Office,6,90.5,534.53,1.56,190.76
+ORD-2022-00020,2022-06-02,2022-06-09,Sports,Yoga Mat,Oceania,Brisbane,Home Office,6,225.26,1155.22,14.53,150.81
+ORD-2022-00021,2022-07-24,2022-07-25,Books,Cookbook,North America,Chicago,Home Office,7,46.52,284.45,12.66,22.65
+ORD-2022-00022,2022-02-13,2022-02-14,Food & Beverages,Coffee,Asia,Tokyo,Home Office,8,19.23,132.25,14.04,6.46
+ORD-2022-00023,2022-02-27,2022-03-01,Home & Garden,Lamp,North America,Mexico City,Corporate,4,241.31,946.89,1.9,216.32
+ORD-2022-00024,2022-07-22,2022-07-24,Home & Garden,Rug,South America,Santiago,Home Office,3,154.66,401.53,13.46,65.92
+ORD-2022-00025,2022-01-17,2022-01-20,Sports,Football,South America,Lima,Corporate,6,43.16,247.42,4.45,61.43
+ORD-2022-00026,2022-11-04,2022-11-09,Food & Beverages,Snacks,South America,Buenos Aires,Corporate,3,12.61,34.69,8.31,2.03
+ORD-2022-00027,2022-04-29,2022-05-02,Electronics,Smartphone,Asia,Dubai,Home Office,2,883.31,1746.31,1.15,205.74
+ORD-2022-00028,2022-04-14,2022-04-17,Home & Garden,Kitchen Set,North America,Chicago,Corporate,1,270.67,236.65,12.57,37.81
+ORD-2022-00029,2022-08-20,2022-08-23,Food & Beverages,Snacks,Africa,Nairobi,Home Office,2,11.07,19.71,11.0,0.57
+ORD-2022-00030,2022-12-23,2022-12-26,Food & Beverages,Juice,Oceania,Auckland,Home Office,1,17.75,15.1,14.91,0.39
+ORD-2022-00031,2022-03-07,2022-03-09,Sports,Yoga Mat,North America,New York,Consumer,4,69.09,242.82,12.13,30.63
+ORD-2022-00032,2022-09-12,2022-09-19,Food & Beverages,Coffee,Asia,Tokyo,Corporate,10,16.19,146.89,9.25,15.72
+ORD-2022-00033,2022-08-16,2022-08-22,Electronics,Camera,South America,Bogotá,Home Office,10,1442.67,12100.27,16.13,356.94
+ORD-2022-00034,2022-09-12,2022-09-17,Electronics,Smartphone,Africa,Nairobi,Corporate,5,962.64,4468.37,7.16,561.11
+ORD-2022-00035,2022-02-13,2022-02-14,Sports,Dumbbells,Asia,Shanghai,Corporate,8,235.09,1681.01,10.62,358.0
+ORD-2022-00036,2022-06-10,2022-06-11,Clothing,Sneakers,Africa,Cairo,Corporate,2,121.72,206.86,15.03,27.5
+ORD-2022-00037,2022-07-26,2022-07-29,Home & Garden,Lamp,South America,Santiago,Consumer,1,126.7,118.6,6.39,35.24
+ORD-2022-00038,2022-05-18,2022-05-19,Electronics,Smartphone,Europe,Paris,Corporate,7,989.24,6790.88,1.93,605.87
+ORD-2022-00039,2022-10-17,2022-10-18,Books,Biography,Africa,Johannesburg,Home Office,5,45.8,222.3,2.92,47.74
+ORD-2022-00040,2022-01-07,2022-01-13,Home & Garden,Rug,Africa,Casablanca,Home Office,6,264.19,1406.88,11.25,331.01
+ORD-2022-00041,2022-05-01,2022-05-06,Sports,Dumbbells,Asia,Tokyo,Consumer,5,212.09,978.51,7.73,160.35
+ORD-2022-00042,2022-09-12,2022-09-16,Books,Cookbook,Africa,Casablanca,Home Office,4,11.17,38.32,14.22,3.05
+ORD-2022-00043,2022-12-10,2022-12-14,Books,Biography,Europe,Paris,Consumer,2,10.6,19.13,9.74,3.2
+ORD-2022-00044,2022-01-31,2022-02-01,Sports,Yoga Mat,Africa,Nairobi,Corporate,9,288.86,2490.73,4.19,623.11
+ORD-2022-00045,2022-11-26,2022-12-03,Food & Beverages,Coffee,Asia,Tokyo,Corporate,8,19.52,133.49,14.51,2.89
+ORD-2022-00046,2022-04-24,2022-05-01,Food & Beverages,Chocolate,South America,São Paulo,Consumer,2,10.75,18.65,13.21,-0.63
+ORD-2022-00047,2022-01-25,2022-01-29,Food & Beverages,Tea,North America,Mexico City,Corporate,5,24.4,120.06,1.58,14.47
+ORD-2022-00048,2022-12-07,2022-12-08,Home & Garden,Rug,North America,Mexico City,Home Office,8,492.16,3548.9,9.86,578.92
+ORD-2022-00049,2022-11-13,2022-11-16,Electronics,Camera,Africa,Lagos,Consumer,8,1415.3,10679.28,5.68,645.96
+ORD-2022-00050,2022-01-19,2022-01-25,Home & Garden,Lamp,South America,São Paulo,Corporate,2,157.85,275.98,12.58,63.48
+ORD-2022-00051,2022-11-03,2022-11-07,Food & Beverages,Juice,Europe,Paris,Corporate,6,11.91,65.89,7.81,4.85
+ORD-2022-00052,2022-03-20,2022-03-23,Sports,Dumbbells,Oceania,Sydney,Corporate,3,286.93,758.69,11.86,155.77
+ORD-2022-00053,2022-11-11,2022-11-15,Books,Textbook,Africa,Nairobi,Consumer,1,35.82,31.78,11.3,2.98
+ORD-2022-00054,2022-05-12,2022-05-13,Books,Fiction Novel,Asia,Mumbai,Home Office,1,49.44,48.97,0.95,7.55
+ORD-2022-00055,2022-11-05,2022-11-12,Food & Beverages,Chocolate,Africa,Nairobi,Home Office,7,20.11,118.9,15.56,-6.2
+ORD-2022-00056,2022-02-01,2022-02-08,Books,Biography,Africa,Johannesburg,Home Office,4,22.63,78.01,13.81,4.84
+ORD-2022-00057,2022-04-22,2022-04-29,Electronics,Camera,Africa,Nairobi,Corporate,7,206.93,1198.3,17.27,-37.12
+ORD-2022-00058,2022-08-03,2022-08-06,Food & Beverages,Juice,South America,Santiago,Consumer,3,5.89,17.31,1.94,3.02
+ORD-2022-00059,2022-05-16,2022-05-17,Sports,Yoga Mat,Europe,Paris,Consumer,6,166.58,870.88,12.87,124.76
+ORD-2022-00060,2022-08-17,2022-08-22,Electronics,Tablet,Oceania,Melbourne,Corporate,10,1240.8,11684.58,5.83,563.9
+ORD-2022-00061,2022-07-23,2022-07-30,Books,Fiction Novel,Africa,Casablanca,Home Office,8,19.06,140.68,7.75,17.1
+ORD-2022-00062,2022-06-08,2022-06-12,Electronics,Smartphone,Europe,London,Home Office,9,259.53,2297.29,1.65,406.18
+ORD-2022-00063,2022-01-09,2022-01-12,Electronics,Smartphone,North America,Los Angeles,Corporate,9,550.47,4437.62,10.43,391.06
+ORD-2022-00064,2022-02-13,2022-02-16,Electronics,Laptop,Europe,Berlin,Consumer,2,1416.55,2597.81,8.31,72.65
+ORD-2022-00065,2022-02-17,2022-02-23,Books,Cookbook,Europe,Madrid,Corporate,8,32.06,242.12,5.59,39.72
+ORD-2022-00066,2022-10-06,2022-10-11,Clothing,Dress,South America,Lima,Consumer,6,92.51,551.11,0.71,162.16
+ORD-2022-00067,2022-06-15,2022-06-20,Sports,Bicycle,North America,New York,Consumer,6,221.36,1249.94,5.89,297.96
+ORD-2022-00068,2022-09-07,2022-09-11,Electronics,Camera,Asia,Tokyo,Home Office,2,254.85,409.57,19.65,-29.5
+ORD-2022-00069,2022-01-21,2022-01-28,Home & Garden,Lamp,North America,New York,Corporate,7,223.85,1372.71,12.4,224.54
+ORD-2022-00070,2022-09-15,2022-09-19,Books,Biography,Europe,Madrid,Consumer,6,25.08,136.32,9.42,8.65
+ORD-2022-00071,2022-10-23,2022-10-29,Clothing,T-Shirt,Oceania,Auckland,Corporate,5,39.95,186.9,6.43,59.87
+ORD-2022-00072,2022-04-08,2022-04-11,Electronics,Tablet,North America,Mexico City,Corporate,5,466.02,1945.63,16.5,18.14
+ORD-2022-00073,2022-10-11,2022-10-18,Books,Biography,Asia,Singapore,Home Office,1,37.34,36.33,2.71,7.9
+ORD-2022-00074,2022-09-16,2022-09-21,Sports,Bicycle,North America,Toronto,Consumer,3,226.3,621.48,8.46,117.95
+ORD-2022-00075,2022-05-28,2022-06-02,Sports,Tennis Racket,Asia,Singapore,Consumer,2,84.94,159.23,6.27,30.95
+ORD-2022-00076,2022-10-02,2022-10-03,Clothing,Jacket,Africa,Casablanca,Consumer,6,105.02,620.8,1.47,211.32
+ORD-2022-00077,2022-05-15,2022-05-16,Sports,Tennis Racket,Africa,Johannesburg,Consumer,2,238.79,411.77,13.78,56.62
+ORD-2022-00078,2022-12-17,2022-12-22,Sports,Football,Oceania,Brisbane,Consumer,6,141.77,762.19,10.4,145.19
+ORD-2022-00079,2022-07-28,2022-07-30,Clothing,Jeans,Oceania,Brisbane,Consumer,9,36.75,279.96,15.36,64.16
+ORD-2022-00080,2022-01-08,2022-01-12,Home & Garden,Kitchen Set,Asia,Shanghai,Home Office,4,494.61,1630.08,17.61,145.29
+ORD-2022-00081,2022-02-21,2022-02-27,Home & Garden,Lamp,Oceania,Sydney,Corporate,9,407.17,3402.51,7.15,529.54
+ORD-2022-00082,2022-10-03,2022-10-07,Electronics,Laptop,South America,São Paulo,Home Office,1,973.97,823.62,15.44,-14.53
+ORD-2022-00083,2022-01-05,2022-01-10,Books,Fiction Novel,Europe,Rome,Home Office,2,32.83,60.36,8.07,8.44
+ORD-2022-00084,2022-06-20,2022-06-27,Home & Garden,Kitchen Set,Oceania,Perth,Corporate,2,468.2,901.65,3.71,227.75
+ORD-2022-00085,2022-08-23,2022-08-30,Clothing,Jacket,South America,Lima,Consumer,2,38.34,68.67,10.45,12.54
+ORD-2022-00086,2022-11-30,2022-12-04,Home & Garden,Rug,Africa,Casablanca,Consumer,5,51.96,213.54,17.81,15.45
+ORD-2022-00087,2022-02-23,2022-02-24,Sports,Dumbbells,North America,Mexico City,Corporate,6,246.27,1243.9,15.82,72.79
+ORD-2022-00088,2022-12-08,2022-12-10,Books,Fiction Novel,Europe,Rome,Home Office,5,49.24,206.3,16.2,-1.59
+ORD-2022-00089,2022-05-28,2022-06-01,Clothing,Jacket,Asia,Shanghai,Home Office,6,73.93,441.89,0.38,147.91
+ORD-2022-00090,2022-11-19,2022-11-26,Sports,Tennis Racket,Asia,Shanghai,Consumer,5,44.37,214.09,3.49,55.99
+ORD-2022-00091,2022-06-09,2022-06-13,Books,Fiction Novel,Asia,Tokyo,Home Office,1,25.4,22.36,11.98,2.41
+ORD-2022-00092,2022-12-05,2022-12-11,Food & Beverages,Snacks,Europe,Paris,Home Office,3,11.01,30.81,6.76,1.9
+ORD-2022-00093,2022-06-21,2022-06-25,Home & Garden,Kitchen Set,Asia,Dubai,Corporate,9,419.91,3709.22,1.85,917.14
+ORD-2022-00094,2022-03-27,2022-03-30,Food & Beverages,Chocolate,Africa,Lagos,Home Office,3,16.22,41.73,14.25,1.23
+ORD-2022-00095,2022-07-02,2022-07-03,Books,Magazine,Asia,Dubai,Home Office,9,23.08,188.66,9.16,25.38
+ORD-2022-00096,2022-04-10,2022-04-16,Sports,Bicycle,South America,Buenos Aires,Corporate,4,187.27,727.41,2.89,199.8
+ORD-2022-00097,2022-10-04,2022-10-05,Sports,Football,Europe,Madrid,Corporate,1,234.04,230.84,1.37,45.09
+ORD-2022-00098,2022-04-22,2022-04-23,Food & Beverages,Tea,Europe,Paris,Home Office,9,26.45,202.0,15.15,7.85
+ORD-2022-00099,2022-09-21,2022-09-22,Clothing,Dress,Oceania,Brisbane,Consumer,2,68.07,112.55,17.33,29.22
+ORD-2022-00100,2022-12-19,2022-12-20,Books,Magazine,South America,Santiago,Consumer,1,31.06,28.3,8.87,3.2
+ORD-2022-00101,2022-08-03,2022-08-04,Food & Beverages,Tea,Europe,Madrid,Corporate,6,16.0,95.41,0.61,14.57
+ORD-2022-00102,2022-11-19,2022-11-26,Sports,Tennis Racket,Asia,Tokyo,Consumer,4,263.17,862.04,18.11,25.87
+ORD-2022-00103,2022-10-22,2022-10-27,Clothing,Sneakers,Oceania,Melbourne,Home Office,5,64.35,312.62,2.84,78.89
+ORD-2022-00104,2022-08-13,2022-08-18,Electronics,Laptop,South America,Santiago,Home Office,2,843.61,1670.53,0.99,238.15
+ORD-2022-00105,2022-12-31,2023-01-07,Books,Biography,Europe,London,Consumer,3,14.36,38.57,10.44,3.62
+ORD-2022-00106,2022-03-26,2022-04-01,Food & Beverages,Chocolate,Europe,Paris,Home Office,1,8.64,8.09,6.34,0.44
+ORD-2022-00107,2022-08-05,2022-08-07,Sports,Tennis Racket,South America,São Paulo,Corporate,9,44.76,389.2,3.38,101.73
+ORD-2022-00108,2022-05-20,2022-05-25,Books,Biography,Oceania,Brisbane,Consumer,1,37.1,30.48,17.85,1.9
+ORD-2022-00109,2022-11-10,2022-11-16,Clothing,Dress,Asia,Tokyo,Corporate,3,106.18,271.98,14.62,35.07
+ORD-2022-00110,2022-06-27,2022-06-28,Sports,Yoga Mat,Africa,Johannesburg,Consumer,3,50.01,134.9,10.08,27.85
+ORD-2022-00111,2022-07-23,2022-07-27,Books,Fiction Novel,Europe,Madrid,Home Office,3,32.08,81.44,15.38,8.3
+ORD-2022-00112,2022-03-29,2022-03-31,Home & Garden,Kitchen Set,Europe,Berlin,Consumer,5,280.41,1225.43,12.6,178.27
+ORD-2022-00113,2022-09-28,2022-10-03,Home & Garden,Rug,Oceania,Sydney,Corporate,2,185.9,325.68,12.4,56.68
+ORD-2022-00114,2022-07-18,2022-07-25,Books,Cookbook,Oceania,Perth,Home Office,10,29.53,280.67,4.94,31.13
+ORD-2022-00115,2022-01-16,2022-01-21,Electronics,Laptop,North America,Chicago,Corporate,3,523.45,1346.48,14.26,-33.75
+ORD-2022-00116,2022-01-28,2022-02-03,Electronics,Tablet,North America,Chicago,Consumer,2,821.09,1589.75,3.19,153.95
+ORD-2022-00117,2022-04-19,2022-04-25,Food & Beverages,Tea,Europe,Berlin,Corporate,9,15.93,131.8,8.07,2.92
+ORD-2022-00118,2022-04-23,2022-04-26,Food & Beverages,Juice,South America,Lima,Home Office,4,13.51,50.06,7.35,3.96
+ORD-2022-00119,2022-02-08,2022-02-09,Home & Garden,Furniture,Africa,Johannesburg,Consumer,5,259.21,1051.11,18.9,67.21
+ORD-2022-00120,2022-01-14,2022-01-21,Sports,Tennis Racket,Asia,Mumbai,Consumer,7,279.8,1650.03,15.76,101.93
+ORD-2022-00121,2022-07-20,2022-07-23,Home & Garden,Furniture,South America,Santiago,Home Office,3,457.78,1192.76,13.15,223.66
+ORD-2022-00122,2022-02-01,2022-02-08,Electronics,Headphones,Africa,Casablanca,Consumer,10,1001.93,8362.27,16.54,211.35
+ORD-2022-00123,2022-08-17,2022-08-18,Home & Garden,Furniture,Asia,Tokyo,Home Office,3,59.96,158.65,11.8,23.78
+ORD-2022-00124,2022-05-09,2022-05-12,Sports,Bicycle,North America,Chicago,Consumer,6,82.53,477.04,3.66,84.4
+ORD-2022-00125,2022-09-15,2022-09-19,Food & Beverages,Snacks,North America,Mexico City,Corporate,4,20.31,68.32,15.91,2.17
+ORD-2022-00126,2022-06-19,2022-06-26,Sports,Tennis Racket,Europe,London,Corporate,1,299.73,281.94,5.93,69.89
+ORD-2022-00127,2022-04-22,2022-04-23,Sports,Bicycle,North America,Toronto,Consumer,1,129.34,122.64,5.18,22.19
+ORD-2022-00128,2022-09-02,2022-09-05,Electronics,Smartphone,Oceania,Perth,Corporate,2,402.82,687.29,14.69,-3.05
+ORD-2022-00129,2022-08-05,2022-08-10,Sports,Dumbbells,North America,Chicago,Corporate,10,73.62,690.93,6.15,117.25
+ORD-2022-00130,2022-02-28,2022-03-03,Sports,Football,Europe,Paris,Home Office,4,145.04,580.03,0.02,156.29
+ORD-2022-00131,2022-02-16,2022-02-21,Electronics,Tablet,South America,Buenos Aires,Home Office,8,212.81,1640.17,3.66,175.92
+ORD-2022-00132,2022-10-02,2022-10-03,Clothing,Sneakers,Asia,Shanghai,Corporate,10,37.78,376.18,0.43,137.52
+ORD-2022-00133,2022-06-29,2022-06-30,Clothing,Jacket,Asia,Mumbai,Home Office,8,20.97,149.34,10.96,34.22
+ORD-2022-00134,2022-02-28,2022-03-02,Sports,Football,North America,Los Angeles,Corporate,3,156.14,398.0,15.03,49.64
+ORD-2022-00135,2022-12-23,2022-12-24,Books,Textbook,Africa,Lagos,Consumer,8,30.05,213.78,11.07,12.45
+ORD-2022-00136,2022-12-16,2022-12-22,Sports,Football,North America,Mexico City,Corporate,4,278.26,993.64,10.73,165.31
+ORD-2022-00137,2022-05-08,2022-05-10,Clothing,Dress,Africa,Nairobi,Corporate,5,87.59,411.91,5.94,84.24
+ORD-2022-00138,2022-10-21,2022-10-25,Books,Cookbook,North America,Mexico City,Corporate,4,39.61,149.12,5.88,17.14
+ORD-2022-00139,2022-05-24,2022-05-31,Clothing,Sneakers,North America,Los Angeles,Corporate,3,77.73,215.41,7.62,73.91
+ORD-2022-00140,2022-09-15,2022-09-16,Books,Textbook,Africa,Nairobi,Consumer,7,37.59,247.91,5.78,33.34
+ORD-2022-00141,2022-06-12,2022-06-13,Food & Beverages,Chocolate,South America,Buenos Aires,Consumer,6,11.4,65.39,4.36,4.0
+ORD-2022-00142,2022-02-19,2022-02-25,Sports,Yoga Mat,Asia,Singapore,Home Office,6,273.37,1556.61,5.1,371.41
+ORD-2022-00143,2022-10-02,2022-10-03,Books,Biography,Europe,London,Corporate,7,10.81,74.84,1.1,14.07
+ORD-2022-00144,2022-10-01,2022-10-04,Clothing,Jacket,North America,Los Angeles,Consumer,9,115.79,996.81,4.34,278.46
+ORD-2022-00145,2022-05-15,2022-05-17,Clothing,Sneakers,Africa,Lagos,Consumer,7,99.0,608.58,12.18,102.35
+ORD-2022-00146,2022-05-14,2022-05-16,Sports,Dumbbells,Asia,Dubai,Home Office,1,248.76,202.8,18.47,16.58
+ORD-2022-00147,2022-01-31,2022-02-02,Electronics,Tablet,Africa,Casablanca,Corporate,9,555.4,4507.97,9.82,364.97
+ORD-2022-00148,2022-12-01,2022-12-08,Books,Magazine,North America,Toronto,Corporate,2,39.05,68.86,11.82,6.12
+ORD-2022-00149,2022-04-29,2022-05-02,Clothing,Dress,Africa,Nairobi,Consumer,1,92.01,79.31,13.8,13.84
+ORD-2022-00150,2022-06-11,2022-06-16,Clothing,Sneakers,North America,New York,Consumer,9,90.37,751.87,7.56,147.1
+ORD-2022-00151,2022-05-05,2022-05-06,Food & Beverages,Tea,Oceania,Brisbane,Consumer,4,23.24,82.05,11.75,1.14
+ORD-2022-00152,2022-04-20,2022-04-26,Food & Beverages,Snacks,Oceania,Sydney,Corporate,5,8.26,34.0,17.68,-2.79
+ORD-2022-00153,2022-06-15,2022-06-18,Clothing,Dress,Asia,Singapore,Corporate,5,147.08,653.33,11.16,191.11
+ORD-2022-00154,2022-09-11,2022-09-18,Sports,Football,North America,New York,Corporate,4,61.9,223.19,9.86,41.86
+ORD-2022-00155,2022-02-14,2022-02-19,Books,Cookbook,South America,São Paulo,Corporate,8,44.22,290.11,18.0,-0.99
+ORD-2022-00156,2022-05-02,2022-05-04,Home & Garden,Kitchen Set,Asia,Singapore,Corporate,6,108.85,537.38,17.72,96.04
+ORD-2022-00157,2022-04-07,2022-04-14,Electronics,Headphones,Oceania,Auckland,Consumer,1,923.22,920.85,0.26,167.62
+ORD-2022-00158,2022-01-07,2022-01-12,Books,Textbook,Oceania,Brisbane,Corporate,2,25.85,43.26,16.31,1.98
+ORD-2022-00159,2022-01-22,2022-01-23,Electronics,Smartphone,North America,Chicago,Home Office,3,1330.31,3232.18,19.01,37.91
+ORD-2022-00160,2022-04-10,2022-04-13,Books,Magazine,Africa,Lagos,Consumer,10,48.11,462.93,3.79,89.56
+ORD-2022-00161,2022-11-25,2022-11-26,Electronics,Headphones,Africa,Nairobi,Corporate,1,567.47,504.2,11.15,30.59
+ORD-2022-00162,2022-02-10,2022-02-15,Books,Biography,Asia,Dubai,Home Office,10,16.85,159.98,5.07,27.68
+ORD-2022-00163,2022-12-03,2022-12-06,Electronics,Laptop,South America,Buenos Aires,Consumer,7,214.48,1334.83,11.09,87.21
+ORD-2022-00164,2022-03-01,2022-03-05,Food & Beverages,Juice,North America,Mexico City,Consumer,7,15.41,92.15,14.58,5.59
+ORD-2022-00165,2022-11-05,2022-11-06,Books,Fiction Novel,Asia,Tokyo,Corporate,7,39.2,247.21,9.91,19.64
+ORD-2022-00166,2022-02-18,2022-02-21,Home & Garden,Lamp,Oceania,Melbourne,Consumer,1,55.11,49.33,10.48,11.99
+ORD-2022-00167,2022-12-27,2023-01-02,Clothing,Dress,Africa,Nairobi,Consumer,5,137.49,674.21,1.93,253.6
+ORD-2022-00168,2022-08-21,2022-08-26,Sports,Bicycle,Europe,Rome,Consumer,10,177.63,1554.68,12.48,147.31
+ORD-2022-00169,2022-01-02,2022-01-06,Home & Garden,Plant,Oceania,Melbourne,Consumer,1,400.06,339.57,15.12,70.0
+ORD-2022-00170,2022-04-11,2022-04-15,Sports,Tennis Racket,South America,Lima,Corporate,6,73.24,402.57,8.38,70.53
+ORD-2022-00171,2022-09-12,2022-09-19,Sports,Bicycle,South America,Lima,Corporate,9,72.9,602.14,8.22,124.13
+ORD-2022-00172,2022-02-13,2022-02-15,Sports,Tennis Racket,Africa,Lagos,Consumer,6,143.39,806.99,6.2,137.44
+ORD-2022-00173,2022-02-01,2022-02-05,Clothing,Jeans,South America,Buenos Aires,Consumer,10,99.24,831.2,16.25,188.85
+ORD-2022-00174,2022-03-10,2022-03-16,Books,Magazine,South America,Santiago,Corporate,8,14.13,100.32,11.28,4.57
+ORD-2022-00175,2022-06-19,2022-06-20,Electronics,Camera,Asia,Tokyo,Corporate,3,955.21,2575.67,10.12,23.93
+ORD-2022-00176,2022-02-08,2022-02-15,Clothing,Jeans,Oceania,Melbourne,Consumer,3,66.6,177.83,10.99,33.98
+ORD-2022-00177,2022-02-27,2022-03-01,Food & Beverages,Chocolate,Africa,Johannesburg,Corporate,5,29.63,147.47,0.46,28.25
+ORD-2022-00178,2022-09-27,2022-10-01,Clothing,Jacket,Africa,Casablanca,Corporate,6,23.05,121.39,12.23,19.08
+ORD-2022-00179,2022-10-20,2022-10-27,Electronics,Smartphone,Asia,Singapore,Corporate,10,417.83,3912.68,6.36,164.24
+ORD-2022-00180,2022-04-30,2022-05-03,Books,Textbook,South America,São Paulo,Consumer,1,18.47,14.98,18.89,0.78
+ORD-2022-00181,2022-09-13,2022-09-19,Electronics,Camera,North America,Los Angeles,Home Office,9,921.61,6701.91,19.2,-111.62
+ORD-2022-00182,2022-09-18,2022-09-24,Sports,Tennis Racket,Africa,Casablanca,Consumer,7,264.34,1628.58,11.99,227.57
+ORD-2022-00183,2022-06-01,2022-06-07,Sports,Tennis Racket,South America,Santiago,Corporate,8,287.67,2246.94,2.36,421.27
+ORD-2022-00184,2022-03-10,2022-03-12,Clothing,Jacket,South America,Buenos Aires,Corporate,4,54.47,175.81,19.31,37.85
+ORD-2022-00185,2022-01-11,2022-01-17,Food & Beverages,Juice,Oceania,Brisbane,Home Office,6,5.53,32.93,0.81,3.88
+ORD-2022-00186,2022-09-10,2022-09-11,Clothing,Dress,South America,Lima,Home Office,1,28.93,24.87,14.05,4.49
+ORD-2022-00187,2022-11-20,2022-11-22,Clothing,T-Shirt,North America,New York,Corporate,10,134.85,1273.15,5.59,299.59
+ORD-2022-00188,2022-09-14,2022-09-18,Clothing,Jeans,Oceania,Auckland,Consumer,8,127.69,830.88,18.66,73.74
+ORD-2022-00189,2022-04-10,2022-04-12,Electronics,Headphones,Africa,Casablanca,Corporate,2,493.09,952.19,3.45,72.71
+ORD-2022-00190,2022-03-19,2022-03-20,Sports,Yoga Mat,South America,Santiago,Home Office,6,94.4,521.33,7.96,90.07
+ORD-2022-00191,2022-08-25,2022-08-28,Electronics,Smartphone,South America,Santiago,Home Office,6,525.39,2587.21,17.93,-197.96
+ORD-2022-00192,2022-02-02,2022-02-05,Food & Beverages,Tea,Europe,Madrid,Corporate,1,22.84,19.42,14.97,0.13
+ORD-2022-00193,2022-05-13,2022-05-20,Food & Beverages,Tea,Oceania,Auckland,Home Office,10,23.55,209.25,11.15,10.93
+ORD-2022-00194,2022-03-13,2022-03-19,Home & Garden,Plant,Asia,Mumbai,Home Office,2,64.86,120.14,7.39,24.84
+ORD-2022-00195,2022-03-05,2022-03-11,Food & Beverages,Coffee,Europe,London,Corporate,10,18.79,153.0,18.58,-3.15
+ORD-2022-00196,2022-07-18,2022-07-22,Home & Garden,Kitchen Set,Africa,Cairo,Consumer,3,310.43,888.34,4.61,214.4
+ORD-2022-00197,2022-06-13,2022-06-17,Sports,Tennis Racket,Oceania,Sydney,Consumer,4,163.51,628.78,3.86,127.39
+ORD-2022-00198,2022-08-05,2022-08-12,Books,Biography,Africa,Lagos,Home Office,4,24.53,85.95,12.39,4.61
+ORD-2022-00199,2022-05-04,2022-05-10,Food & Beverages,Juice,South America,Bogotá,Corporate,9,24.31,206.22,5.73,28.77
+ORD-2022-00200,2022-09-24,2022-09-28,Food & Beverages,Coffee,Asia,Dubai,Consumer,9,5.02,38.57,14.59,-1.28
+ORD-2022-00201,2022-03-24,2022-03-28,Home & Garden,Furniture,North America,Los Angeles,Home Office,7,455.01,3099.43,2.69,619.89
+ORD-2022-00202,2022-03-16,2022-03-22,Books,Magazine,Asia,Singapore,Home Office,5,26.23,121.12,7.66,16.31
+ORD-2022-00203,2022-12-31,2023-01-02,Clothing,Sneakers,North America,Mexico City,Consumer,4,77.67,290.73,6.43,73.5
+ORD-2022-00204,2022-04-07,2022-04-08,Home & Garden,Rug,Oceania,Auckland,Consumer,2,433.75,792.67,8.63,140.78
+ORD-2022-00205,2022-09-28,2022-10-01,Clothing,Jacket,Oceania,Melbourne,Consumer,6,62.46,303.97,18.89,36.62
+ORD-2022-00206,2022-11-17,2022-11-22,Sports,Bicycle,Asia,Dubai,Corporate,3,241.27,677.93,6.34,167.12
+ORD-2022-00207,2022-01-29,2022-02-02,Electronics,Headphones,North America,Chicago,Corporate,1,1240.67,1067.27,13.98,3.69
+ORD-2022-00208,2022-01-14,2022-01-16,Sports,Dumbbells,Africa,Cairo,Consumer,3,82.48,213.97,13.53,26.31
+ORD-2022-00209,2022-03-25,2022-04-01,Home & Garden,Rug,North America,Chicago,Home Office,7,424.29,2701.74,9.03,611.29
+ORD-2022-00210,2022-05-28,2022-05-29,Electronics,Smartphone,Oceania,Brisbane,Home Office,3,446.57,1077.72,19.56,-95.71
+ORD-2022-00211,2022-01-01,2022-01-03,Clothing,Sneakers,North America,Mexico City,Consumer,7,143.94,857.49,14.9,142.16
+ORD-2022-00212,2022-03-27,2022-03-29,Sports,Bicycle,Africa,Cairo,Home Office,8,80.46,609.72,5.28,133.32
+ORD-2022-00213,2022-11-03,2022-11-08,Clothing,Jacket,Oceania,Auckland,Corporate,5,138.44,598.22,13.57,129.3
+ORD-2022-00214,2022-10-30,2022-11-03,Books,Cookbook,North America,Mexico City,Consumer,6,12.4,63.35,14.82,6.66
+ORD-2022-00215,2022-05-28,2022-05-31,Sports,Yoga Mat,Europe,Rome,Corporate,7,94.16,643.09,2.44,168.23
+ORD-2022-00216,2022-07-05,2022-07-11,Sports,Bicycle,Asia,Singapore,Consumer,8,78.24,541.62,13.47,64.94
+ORD-2022-00217,2022-01-31,2022-02-04,Home & Garden,Lamp,South America,São Paulo,Home Office,6,154.13,745.05,19.43,111.49
+ORD-2022-00218,2022-04-26,2022-05-03,Electronics,Tablet,South America,Lima,Home Office,9,1242.13,11115.32,0.57,1117.89
+ORD-2022-00219,2022-11-14,2022-11-15,Sports,Football,Europe,Rome,Corporate,9,266.6,1977.07,17.6,91.04
+ORD-2022-00220,2022-05-09,2022-05-11,Clothing,Jacket,Africa,Nairobi,Consumer,8,35.89,235.22,18.08,26.49
+ORD-2022-00221,2022-11-03,2022-11-04,Food & Beverages,Tea,Europe,Berlin,Consumer,1,11.42,10.17,10.94,-0.02
+ORD-2022-00222,2022-12-18,2022-12-22,Home & Garden,Lamp,Africa,Lagos,Corporate,9,474.18,3712.29,13.01,761.19
+ORD-2022-00223,2022-09-28,2022-09-30,Home & Garden,Plant,Asia,Mumbai,Corporate,10,112.38,1057.12,5.94,310.78
+ORD-2022-00224,2022-01-20,2022-01-23,Food & Beverages,Juice,North America,Los Angeles,Home Office,1,8.53,8.04,5.75,0.52
+ORD-2022-00225,2022-09-19,2022-09-21,Sports,Bicycle,South America,Lima,Home Office,5,161.18,742.36,7.88,156.28
+ORD-2022-00226,2022-11-11,2022-11-14,Sports,Yoga Mat,South America,Santiago,Consumer,10,48.67,408.34,16.1,50.22
+ORD-2022-00227,2022-02-23,2022-02-26,Sports,Football,Asia,Mumbai,Home Office,8,78.06,529.57,15.2,62.24
+ORD-2022-00228,2022-06-08,2022-06-15,Electronics,Headphones,Asia,Dubai,Consumer,6,1218.85,6877.84,5.95,706.88
+ORD-2022-00229,2022-04-29,2022-05-05,Books,Biography,North America,Toronto,Corporate,3,31.94,89.49,6.6,14.08
+ORD-2022-00230,2022-11-14,2022-11-20,Sports,Dumbbells,South America,Bogotá,Corporate,2,198.19,381.26,3.81,90.32
+ORD-2022-00231,2022-11-06,2022-11-10,Books,Textbook,North America,Chicago,Consumer,4,17.73,68.68,3.16,11.58
+ORD-2022-00232,2022-01-16,2022-01-18,Home & Garden,Plant,Africa,Cairo,Corporate,5,205.43,931.2,9.34,112.66
+ORD-2022-00233,2022-12-24,2022-12-28,Food & Beverages,Chocolate,Europe,London,Home Office,7,18.74,122.9,6.34,15.56
+ORD-2022-00234,2022-11-13,2022-11-17,Food & Beverages,Juice,Asia,Mumbai,Consumer,6,11.63,65.25,6.47,4.42
+ORD-2022-00235,2022-06-09,2022-06-12,Food & Beverages,Chocolate,North America,Los Angeles,Home Office,1,9.61,8.53,11.28,0.52
+ORD-2022-00236,2022-01-18,2022-01-23,Food & Beverages,Juice,South America,Santiago,Consumer,5,23.06,111.19,3.56,7.76
+ORD-2022-00237,2022-08-26,2022-09-02,Food & Beverages,Chocolate,North America,Mexico City,Consumer,2,17.27,34.16,1.11,6.25
+ORD-2022-00238,2022-04-15,2022-04-21,Sports,Dumbbells,South America,Santiago,Consumer,6,88.29,490.0,7.5,117.18
+ORD-2022-00239,2022-01-29,2022-02-03,Sports,Tennis Racket,Oceania,Brisbane,Home Office,3,167.3,490.05,2.36,131.87
+ORD-2022-00240,2022-10-07,2022-10-08,Clothing,Dress,Oceania,Brisbane,Corporate,8,67.54,454.99,15.79,83.35
+ORD-2022-00241,2022-03-24,2022-03-27,Food & Beverages,Juice,Asia,Dubai,Home Office,2,13.9,24.75,10.99,1.4
+ORD-2022-00242,2022-07-27,2022-08-03,Electronics,Smartphone,Europe,Berlin,Corporate,4,489.77,1697.89,13.33,-2.39
+ORD-2022-00243,2022-06-16,2022-06-21,Clothing,T-Shirt,South America,Bogotá,Home Office,5,98.28,484.54,1.4,159.49
+ORD-2022-00244,2022-06-24,2022-07-01,Food & Beverages,Coffee,Europe,Rome,Home Office,2,19.78,37.23,5.88,4.38
+ORD-2022-00245,2022-05-06,2022-05-11,Home & Garden,Rug,Europe,Madrid,Home Office,5,282.52,1264.02,10.52,313.06
+ORD-2022-00246,2022-12-04,2022-12-08,Electronics,Headphones,Africa,Casablanca,Corporate,10,1014.05,8606.02,15.13,313.04
+ORD-2022-00247,2022-03-07,2022-03-10,Food & Beverages,Tea,Oceania,Auckland,Consumer,1,14.87,13.99,5.88,1.55
+ORD-2022-00248,2022-09-18,2022-09-25,Electronics,Smartphone,North America,New York,Home Office,8,680.12,4521.77,16.89,-297.53
+ORD-2022-00249,2022-08-11,2022-08-13,Food & Beverages,Tea,Oceania,Auckland,Home Office,8,27.05,183.05,15.4,0.8
+ORD-2022-00250,2022-05-25,2022-06-01,Food & Beverages,Juice,Asia,Shanghai,Corporate,5,19.14,85.16,11.03,-0.94
+ORD-2022-00251,2022-09-12,2022-09-19,Food & Beverages,Juice,Europe,London,Corporate,3,9.75,26.2,10.46,1.93
+ORD-2022-00252,2022-04-09,2022-04-10,Electronics,Tablet,North America,Mexico City,Corporate,7,1078.96,6642.48,12.05,540.29
+ORD-2022-00253,2022-02-02,2022-02-08,Books,Textbook,Europe,Madrid,Corporate,10,32.33,291.33,9.88,34.63
+ORD-2022-00254,2022-02-12,2022-02-14,Clothing,Jacket,Africa,Johannesburg,Home Office,10,51.43,446.57,13.17,70.94
+ORD-2022-00255,2022-09-13,2022-09-20,Home & Garden,Rug,South America,São Paulo,Home Office,8,269.53,1780.06,17.45,224.88
+ORD-2022-00256,2022-03-06,2022-03-12,Home & Garden,Furniture,Africa,Johannesburg,Home Office,4,276.75,974.81,11.94,195.5
+ORD-2022-00257,2022-02-09,2022-02-13,Food & Beverages,Tea,Oceania,Sydney,Corporate,3,23.93,61.34,14.54,-0.37
+ORD-2022-00258,2022-08-01,2022-08-05,Books,Magazine,Europe,Berlin,Consumer,2,42.43,72.2,14.92,7.96
+ORD-2022-00259,2022-11-10,2022-11-15,Food & Beverages,Juice,Oceania,Perth,Corporate,10,9.55,83.16,12.93,3.04
+ORD-2022-00260,2022-02-03,2022-02-10,Sports,Yoga Mat,Africa,Cairo,Home Office,7,245.89,1518.42,11.78,256.3
+ORD-2022-00261,2022-05-09,2022-05-11,Books,Fiction Novel,South America,São Paulo,Home Office,1,27.84,25.85,7.16,4.09
+ORD-2022-00262,2022-05-30,2022-06-04,Electronics,Camera,North America,Toronto,Corporate,5,667.45,2791.22,16.36,13.32
+ORD-2022-00263,2022-03-15,2022-03-16,Electronics,Camera,Africa,Casablanca,Corporate,8,564.64,4486.14,0.68,626.43
+ORD-2022-00264,2022-02-14,2022-02-21,Clothing,T-Shirt,North America,Los Angeles,Consumer,3,62.01,160.67,13.63,42.54
+ORD-2022-00265,2022-11-21,2022-11-25,Books,Textbook,Oceania,Brisbane,Corporate,5,28.54,117.3,17.81,0.71
+ORD-2022-00266,2022-12-03,2022-12-04,Electronics,Smartphone,North America,Toronto,Consumer,1,283.07,270.32,4.5,30.24
+ORD-2022-00267,2022-07-04,2022-07-06,Food & Beverages,Juice,Africa,Nairobi,Home Office,7,18.27,126.12,1.4,23.39
+ORD-2022-00268,2022-07-11,2022-07-13,Electronics,Laptop,North America,Toronto,Corporate,10,1131.25,10138.55,10.38,421.85
+ORD-2022-00269,2022-04-14,2022-04-20,Sports,Bicycle,North America,Mexico City,Consumer,4,68.62,264.83,3.51,45.52
+ORD-2022-00270,2022-03-12,2022-03-18,Sports,Dumbbells,South America,Santiago,Corporate,9,94.28,742.82,12.46,132.08
+ORD-2022-00271,2022-06-26,2022-06-29,Sports,Yoga Mat,Europe,Madrid,Corporate,4,87.71,295.68,15.72,20.46
+ORD-2022-00272,2022-07-08,2022-07-09,Clothing,Jeans,Asia,Mumbai,Home Office,10,145.23,1205.31,17.01,116.24
+ORD-2022-00273,2022-03-01,2022-03-07,Home & Garden,Kitchen Set,Asia,Tokyo,Corporate,5,444.95,2176.27,2.18,677.85
+ORD-2022-00274,2022-12-30,2023-01-05,Clothing,T-Shirt,North America,Los Angeles,Consumer,4,84.1,315.8,6.12,87.96
+ORD-2022-00275,2022-08-06,2022-08-07,Electronics,Smartphone,Africa,Lagos,Consumer,1,1217.24,1074.82,11.7,59.98
+ORD-2022-00276,2022-08-12,2022-08-18,Home & Garden,Furniture,Europe,Paris,Home Office,6,217.55,1171.95,10.22,273.15
+ORD-2022-00277,2022-09-24,2022-09-25,Books,Textbook,North America,Mexico City,Consumer,5,10.54,51.07,3.11,8.99
+ORD-2022-00278,2022-06-20,2022-06-24,Books,Fiction Novel,Oceania,Melbourne,Home Office,4,40.04,134.01,16.33,-2.06
+ORD-2022-00279,2022-05-05,2022-05-08,Electronics,Smartphone,Oceania,Perth,Corporate,5,920.3,3851.68,16.3,-25.21
+ORD-2022-00280,2022-01-29,2022-02-04,Electronics,Laptop,South America,Bogotá,Home Office,7,548.45,3160.47,17.68,-89.43
+ORD-2022-00281,2022-07-12,2022-07-18,Electronics,Camera,Asia,Dubai,Home Office,2,1255.05,2029.66,19.14,-180.19
+ORD-2022-00282,2022-10-10,2022-10-12,Books,Biography,Europe,Rome,Consumer,5,10.12,43.59,13.8,5.61
+ORD-2022-00283,2022-07-11,2022-07-13,Clothing,Dress,Oceania,Auckland,Consumer,4,67.37,268.54,0.34,93.65
+ORD-2022-00284,2022-06-05,2022-06-09,Books,Fiction Novel,North America,Chicago,Corporate,3,30.83,76.08,17.75,-2.53
+ORD-2022-00285,2022-11-18,2022-11-22,Clothing,Jeans,Asia,Singapore,Corporate,5,52.57,258.88,1.51,90.96
+ORD-2022-00286,2022-08-29,2022-09-04,Sports,Yoga Mat,Oceania,Perth,Consumer,5,124.36,525.95,15.41,39.67
+ORD-2022-00287,2022-12-06,2022-12-10,Books,Fiction Novel,South America,São Paulo,Corporate,3,40.12,99.52,17.32,2.37
+ORD-2022-00288,2022-01-24,2022-01-25,Clothing,Jacket,Africa,Nairobi,Consumer,9,53.64,391.28,18.96,64.92
+ORD-2022-00289,2022-05-07,2022-05-11,Electronics,Laptop,South America,Buenos Aires,Consumer,4,478.96,1782.43,6.96,153.3
+ORD-2022-00290,2022-01-02,2022-01-07,Home & Garden,Lamp,Europe,Rome,Home Office,6,293.96,1463.1,17.05,159.95
+ORD-2022-00291,2022-11-10,2022-11-16,Electronics,Tablet,North America,Toronto,Home Office,4,1234.94,4603.02,6.82,646.85
+ORD-2022-00292,2022-04-23,2022-04-25,Clothing,Jeans,North America,Chicago,Corporate,1,77.72,67.87,12.68,17.42
+ORD-2022-00293,2022-06-05,2022-06-09,Sports,Football,South America,Lima,Consumer,5,254.9,1159.81,9.0,211.18
+ORD-2022-00294,2022-03-19,2022-03-23,Home & Garden,Lamp,Oceania,Sydney,Home Office,9,136.62,1032.79,16.01,101.87
+ORD-2022-00295,2022-08-17,2022-08-21,Food & Beverages,Coffee,South America,Santiago,Home Office,7,28.69,188.36,6.21,10.62
+ORD-2022-00296,2022-07-15,2022-07-16,Home & Garden,Rug,Asia,Dubai,Home Office,10,119.62,1069.24,10.61,157.95
+ORD-2022-00297,2022-08-03,2022-08-09,Electronics,Camera,Asia,Tokyo,Consumer,4,1095.08,3609.89,17.59,43.39
+ORD-2022-00298,2022-06-18,2022-06-19,Books,Cookbook,North America,Toronto,Consumer,6,43.96,244.7,7.23,22.49
+ORD-2022-00299,2022-04-25,2022-04-28,Sports,Football,South America,São Paulo,Consumer,5,198.63,810.87,18.35,76.87
+ORD-2022-00300,2022-10-12,2022-10-16,Sports,Tennis Racket,North America,Mexico City,Consumer,9,194.47,1459.48,16.61,127.31
+ORD-2022-00301,2022-11-06,2022-11-13,Electronics,Tablet,Europe,London,Consumer,7,1334.32,8743.17,6.39,1259.26
+ORD-2022-00302,2022-10-19,2022-10-23,Books,Fiction Novel,South America,Santiago,Corporate,10,40.83,351.33,13.96,42.73
+ORD-2022-00303,2022-12-14,2022-12-15,Home & Garden,Rug,South America,Santiago,Corporate,1,120.38,114.58,4.82,33.46
+ORD-2022-00304,2022-10-01,2022-10-07,Clothing,Sneakers,Africa,Cairo,Home Office,7,134.42,815.09,13.38,164.45
+ORD-2022-00305,2022-10-21,2022-10-25,Clothing,Jeans,Europe,Rome,Corporate,2,113.12,220.05,2.74,74.85
+ORD-2022-00306,2022-01-14,2022-01-21,Books,Textbook,Asia,Singapore,Corporate,10,16.15,138.0,14.58,4.57
+ORD-2022-00307,2022-10-01,2022-10-02,Home & Garden,Plant,Oceania,Perth,Consumer,2,132.96,263.08,1.07,70.66
+ORD-2022-00308,2022-03-12,2022-03-15,Sports,Yoga Mat,South America,Santiago,Home Office,2,263.26,462.76,12.11,92.3
+ORD-2022-00309,2022-07-11,2022-07-14,Electronics,Headphones,Europe,Madrid,Consumer,5,752.03,3613.45,3.9,521.07
+ORD-2022-00310,2022-12-23,2022-12-30,Electronics,Smartphone,Oceania,Melbourne,Home Office,9,1486.02,11089.95,17.08,-187.42
+ORD-2022-00311,2022-04-30,2022-05-05,Home & Garden,Lamp,Asia,Mumbai,Home Office,1,56.41,54.89,2.69,11.96
+ORD-2022-00312,2022-07-15,2022-07-18,Clothing,Dress,South America,Santiago,Corporate,3,110.32,293.58,11.3,45.67
+ORD-2022-00313,2022-12-18,2022-12-24,Food & Beverages,Snacks,Asia,Shanghai,Corporate,2,24.15,41.82,13.42,-1.12
+ORD-2022-00314,2022-02-21,2022-02-26,Sports,Yoga Mat,Asia,Dubai,Corporate,7,259.52,1778.25,2.11,365.72
+ORD-2022-00315,2022-09-21,2022-09-26,Food & Beverages,Juice,North America,Mexico City,Consumer,9,24.1,209.4,3.45,31.2
+ORD-2022-00316,2022-10-16,2022-10-21,Food & Beverages,Snacks,Oceania,Perth,Home Office,7,11.18,76.25,2.57,12.73
+ORD-2022-00317,2022-03-08,2022-03-12,Home & Garden,Lamp,Europe,Madrid,Consumer,1,110.45,108.86,1.44,26.11
+ORD-2022-00318,2022-12-07,2022-12-14,Food & Beverages,Coffee,Africa,Johannesburg,Home Office,2,27.77,51.12,7.94,1.18
+ORD-2022-00319,2022-12-02,2022-12-03,Electronics,Headphones,South America,Bogotá,Home Office,8,1092.27,7964.25,8.86,941.95
+ORD-2022-00320,2022-06-12,2022-06-15,Electronics,Headphones,North America,New York,Consumer,8,1369.13,9665.7,11.75,616.24
+ORD-2022-00321,2022-02-25,2022-02-27,Clothing,Dress,North America,New York,Corporate,2,143.95,239.68,16.75,63.41
+ORD-2022-00322,2022-10-17,2022-10-22,Electronics,Headphones,South America,Santiago,Home Office,5,391.95,1834.52,6.39,202.02
+ORD-2022-00323,2022-08-18,2022-08-24,Food & Beverages,Juice,Asia,Mumbai,Consumer,3,29.79,85.72,4.07,14.21
+ORD-2022-00324,2022-07-22,2022-07-28,Sports,Yoga Mat,Africa,Nairobi,Corporate,3,148.97,399.47,10.62,84.6
+ORD-2022-00325,2022-04-20,2022-04-23,Clothing,Jeans,Europe,Rome,Consumer,5,82.82,393.91,4.88,140.55
+ORD-2022-00326,2022-01-10,2022-01-13,Food & Beverages,Juice,Europe,Rome,Corporate,10,18.62,172.88,7.13,18.42
+ORD-2022-00327,2022-10-17,2022-10-24,Sports,Yoga Mat,Asia,Shanghai,Home Office,3,129.48,315.37,18.81,5.14
+ORD-2022-00328,2022-07-14,2022-07-18,Home & Garden,Plant,Africa,Nairobi,Corporate,8,74.05,497.71,15.99,38.84
+ORD-2022-00329,2022-07-22,2022-07-27,Home & Garden,Furniture,Africa,Cairo,Consumer,6,101.31,529.52,12.89,107.25
+ORD-2022-00330,2022-01-12,2022-01-15,Clothing,Jacket,South America,Santiago,Consumer,2,126.07,208.61,17.27,20.13
+ORD-2022-00331,2022-02-11,2022-02-14,Clothing,Jacket,Africa,Lagos,Corporate,5,117.58,570.58,2.94,144.48
+ORD-2022-00332,2022-04-23,2022-04-30,Food & Beverages,Juice,Asia,Shanghai,Consumer,9,11.06,91.78,7.83,11.03
+ORD-2022-00333,2022-10-03,2022-10-09,Clothing,Jeans,Asia,Singapore,Consumer,5,138.21,596.48,13.68,141.86
+ORD-2022-00334,2022-05-17,2022-05-20,Clothing,Dress,South America,Santiago,Corporate,4,138.17,510.16,7.69,111.33
+ORD-2022-00335,2022-11-01,2022-11-07,Electronics,Headphones,Asia,Dubai,Consumer,10,1342.96,13047.08,2.85,2262.82
+ORD-2022-00336,2022-05-28,2022-06-02,Home & Garden,Kitchen Set,Europe,Madrid,Home Office,6,448.39,2297.71,14.59,307.49
+ORD-2022-00337,2022-10-19,2022-10-25,Clothing,Sneakers,Europe,Madrid,Home Office,2,146.97,291.61,0.79,114.03
+ORD-2022-00338,2022-11-06,2022-11-11,Books,Textbook,North America,Los Angeles,Consumer,9,45.45,333.23,18.53,-14.11
+ORD-2022-00339,2022-05-24,2022-05-26,Electronics,Headphones,Europe,Paris,Home Office,3,732.86,2177.18,0.97,383.99
+ORD-2022-00340,2022-04-19,2022-04-22,Electronics,Laptop,Oceania,Melbourne,Home Office,7,740.46,4916.16,5.15,669.91
+ORD-2022-00341,2022-06-02,2022-06-06,Food & Beverages,Coffee,South America,Buenos Aires,Home Office,1,29.51,27.49,6.83,2.67
+ORD-2022-00342,2022-07-18,2022-07-19,Books,Magazine,Africa,Cairo,Corporate,10,13.78,132.25,4.02,16.65
+ORD-2022-00343,2022-08-04,2022-08-11,Sports,Tennis Racket,Africa,Johannesburg,Consumer,7,81.14,563.73,0.75,120.31
+ORD-2022-00344,2022-10-23,2022-10-29,Electronics,Headphones,South America,Bogotá,Consumer,2,268.63,484.45,9.83,10.54
+ORD-2022-00345,2022-10-26,2022-10-27,Books,Fiction Novel,South America,Buenos Aires,Home Office,3,19.35,48.01,17.29,-0.86
+ORD-2022-00346,2022-11-06,2022-11-12,Home & Garden,Lamp,Europe,Berlin,Home Office,4,391.13,1400.56,10.48,247.88
+ORD-2022-00347,2022-07-10,2022-07-14,Clothing,Jacket,Oceania,Melbourne,Consumer,10,94.02,834.15,11.28,183.6
+ORD-2022-00348,2022-07-23,2022-07-25,Electronics,Camera,Europe,London,Consumer,2,477.04,933.92,2.11,134.25
+ORD-2022-00349,2022-07-23,2022-07-26,Books,Biography,North America,Toronto,Corporate,7,36.74,237.98,7.46,29.19
+ORD-2022-00350,2022-05-02,2022-05-06,Sports,Bicycle,Oceania,Perth,Consumer,1,63.14,52.82,16.34,6.77
+ORD-2022-00351,2022-06-28,2022-07-02,Clothing,T-Shirt,Europe,London,Home Office,2,144.13,273.44,5.14,86.95
+ORD-2022-00352,2022-01-25,2022-01-30,Clothing,Jeans,Europe,Rome,Corporate,5,71.85,347.74,3.21,86.03
+ORD-2022-00353,2022-03-14,2022-03-19,Electronics,Camera,Africa,Johannesburg,Home Office,1,389.24,318.92,18.06,-4.62
+ORD-2022-00354,2022-02-10,2022-02-14,Electronics,Smartphone,Africa,Casablanca,Corporate,10,1024.42,9762.95,4.7,938.41
+ORD-2022-00355,2022-04-13,2022-04-19,Food & Beverages,Juice,Oceania,Brisbane,Consumer,7,21.08,140.56,4.75,20.95
+ORD-2022-00356,2022-11-01,2022-11-06,Sports,Yoga Mat,North America,Chicago,Corporate,2,80.83,135.88,15.95,17.56
+ORD-2022-00357,2022-06-05,2022-06-09,Books,Fiction Novel,Africa,Nairobi,Consumer,8,34.13,261.89,4.09,35.62
+ORD-2022-00358,2022-10-30,2022-11-04,Sports,Tennis Racket,Africa,Lagos,Home Office,1,67.21,55.81,16.96,3.8
+ORD-2022-00359,2022-06-09,2022-06-14,Food & Beverages,Chocolate,Asia,Tokyo,Consumer,10,7.69,63.45,17.54,-0.38
+ORD-2022-00360,2022-07-28,2022-07-30,Sports,Football,Africa,Nairobi,Corporate,10,104.89,1026.88,2.1,248.98
+ORD-2022-00361,2022-08-12,2022-08-17,Electronics,Camera,North America,Toronto,Consumer,7,745.47,4777.23,8.45,468.57
+ORD-2022-00362,2022-12-04,2022-12-10,Electronics,Smartphone,Asia,Mumbai,Corporate,7,1311.24,7715.22,15.94,-463.34
+ORD-2022-00363,2022-08-28,2022-09-04,Food & Beverages,Chocolate,Oceania,Melbourne,Corporate,2,7.51,13.71,8.75,1.56
+ORD-2022-00364,2022-09-04,2022-09-10,Books,Textbook,Africa,Lagos,Consumer,7,34.86,215.61,11.65,24.02
+ORD-2022-00365,2022-07-22,2022-07-26,Sports,Bicycle,Oceania,Auckland,Consumer,3,292.75,870.36,0.9,187.64
+ORD-2022-00366,2022-10-12,2022-10-19,Electronics,Tablet,North America,Toronto,Home Office,8,1219.23,8082.39,17.14,-656.22
+ORD-2022-00367,2022-08-30,2022-08-31,Electronics,Laptop,Africa,Nairobi,Consumer,10,303.49,2988.63,1.53,421.15
+ORD-2022-00368,2022-09-20,2022-09-22,Food & Beverages,Tea,Asia,Tokyo,Consumer,10,19.07,169.08,11.35,3.53
+ORD-2022-00369,2022-03-27,2022-03-28,Books,Fiction Novel,Asia,Singapore,Consumer,3,44.28,113.3,14.7,10.69
+ORD-2022-00370,2022-01-31,2022-02-07,Home & Garden,Lamp,Asia,Shanghai,Consumer,10,157.83,1526.72,3.27,420.42
+ORD-2022-00371,2022-09-27,2022-10-02,Clothing,Jeans,North America,Toronto,Home Office,8,146.43,957.52,18.26,204.24
+ORD-2022-00372,2022-05-09,2022-05-15,Electronics,Smartphone,Oceania,Auckland,Corporate,3,1275.3,3336.27,12.8,272.17
+ORD-2022-00373,2022-09-17,2022-09-21,Sports,Tennis Racket,Europe,Berlin,Corporate,5,264.33,1181.19,10.63,132.84
+ORD-2022-00374,2022-02-13,2022-02-20,Books,Biography,Europe,Rome,Home Office,8,31.53,235.69,6.57,28.1
+ORD-2022-00375,2022-01-26,2022-01-31,Home & Garden,Lamp,Europe,Madrid,Consumer,1,178.52,168.55,5.58,52.0
+ORD-2022-00376,2022-04-19,2022-04-21,Books,Fiction Novel,South America,Buenos Aires,Corporate,2,43.36,85.61,1.27,12.77
+ORD-2022-00377,2022-06-28,2022-07-02,Clothing,T-Shirt,North America,Toronto,Consumer,5,115.89,521.17,10.06,137.22
+ORD-2022-00378,2022-02-20,2022-02-23,Electronics,Laptop,Oceania,Melbourne,Home Office,4,333.93,1210.56,9.37,53.44
+ORD-2022-00379,2022-10-29,2022-11-02,Books,Magazine,North America,Toronto,Home Office,4,34.64,120.06,13.36,9.49
+ORD-2022-00380,2022-08-23,2022-08-28,Food & Beverages,Coffee,Africa,Cairo,Corporate,8,10.18,72.74,10.72,0.96
+ORD-2022-00381,2022-03-15,2022-03-16,Clothing,Jacket,North America,Mexico City,Consumer,5,61.6,280.71,8.86,57.75
+ORD-2022-00382,2022-05-27,2022-06-03,Home & Garden,Furniture,Africa,Nairobi,Corporate,5,261.38,1141.04,12.69,270.67
+ORD-2022-00383,2022-12-19,2022-12-23,Home & Garden,Kitchen Set,Europe,Berlin,Home Office,1,497.62,452.86,8.99,105.85
+ORD-2022-00384,2022-12-22,2022-12-27,Clothing,Jacket,Asia,Dubai,Corporate,10,36.67,338.2,7.78,113.98
+ORD-2022-00385,2022-01-07,2022-01-12,Books,Biography,Africa,Casablanca,Corporate,8,10.97,76.77,12.49,3.87
+ORD-2022-00386,2022-01-08,2022-01-15,Home & Garden,Lamp,North America,Los Angeles,Consumer,7,386.22,2301.17,14.88,156.48
+ORD-2022-00387,2022-04-08,2022-04-11,Home & Garden,Kitchen Set,Africa,Casablanca,Consumer,5,268.36,1197.72,10.74,308.78
+ORD-2022-00388,2022-12-06,2022-12-09,Sports,Tennis Racket,Africa,Johannesburg,Corporate,5,193.34,776.83,19.64,58.65
+ORD-2022-00389,2022-05-07,2022-05-08,Clothing,Dress,Oceania,Perth,Home Office,9,118.71,923.33,13.58,140.07
+ORD-2022-00390,2022-12-10,2022-12-13,Sports,Tennis Racket,Africa,Cairo,Home Office,1,187.7,175.63,6.43,36.21
+ORD-2022-00391,2022-01-28,2022-02-02,Electronics,Laptop,Europe,London,Consumer,6,1326.39,7620.92,4.24,1197.79
+ORD-2022-00392,2022-05-12,2022-05-16,Food & Beverages,Coffee,Africa,Lagos,Home Office,1,11.89,10.02,15.7,-0.21
+ORD-2022-00393,2022-06-04,2022-06-05,Electronics,Headphones,Asia,Shanghai,Home Office,4,1360.08,4800.13,11.77,202.07
+ORD-2022-00394,2022-01-21,2022-01-22,Books,Biography,North America,Mexico City,Corporate,9,37.07,322.02,3.48,62.49
+ORD-2022-00395,2022-07-02,2022-07-07,Sports,Dumbbells,Africa,Nairobi,Consumer,2,54.16,98.14,9.4,16.05
+ORD-2022-00396,2022-11-10,2022-11-12,Home & Garden,Rug,North America,Chicago,Corporate,7,275.79,1819.58,5.75,432.16
+ORD-2022-00397,2022-02-04,2022-02-10,Food & Beverages,Coffee,Asia,Dubai,Consumer,4,24.41,79.68,18.38,-0.7
+ORD-2022-00398,2022-05-15,2022-05-16,Electronics,Camera,Africa,Nairobi,Corporate,1,908.78,888.2,2.26,143.4
+ORD-2022-00399,2022-05-20,2022-05-26,Food & Beverages,Juice,Asia,Singapore,Corporate,3,19.01,47.55,16.64,-0.2
+ORD-2022-00400,2022-08-13,2022-08-16,Food & Beverages,Juice,Africa,Casablanca,Corporate,7,18.64,111.83,14.3,0.96
+ORD-2022-00401,2022-07-28,2022-08-02,Clothing,Jeans,Asia,Shanghai,Home Office,1,30.09,25.13,16.51,2.79
+ORD-2022-00402,2022-06-22,2022-06-26,Home & Garden,Rug,Europe,Paris,Home Office,10,189.11,1731.74,8.43,375.54
+ORD-2022-00403,2022-07-18,2022-07-19,Home & Garden,Lamp,South America,São Paulo,Corporate,4,115.94,437.4,5.69,135.21
+ORD-2022-00404,2022-02-09,2022-02-12,Clothing,Jeans,Asia,Dubai,Home Office,8,109.73,731.71,16.65,185.23
+ORD-2022-00405,2022-09-14,2022-09-18,Books,Magazine,North America,Mexico City,Home Office,10,24.02,198.27,17.46,0.38
+ORD-2022-00406,2022-11-07,2022-11-12,Electronics,Smartphone,North America,Mexico City,Consumer,10,609.01,5572.51,8.5,467.76
+ORD-2022-00407,2022-11-23,2022-11-24,Food & Beverages,Coffee,South America,Bogotá,Consumer,7,19.59,134.24,2.08,21.64
+ORD-2022-00408,2022-08-30,2022-09-01,Food & Beverages,Chocolate,North America,Toronto,Consumer,10,16.43,145.62,11.39,0.41
+ORD-2022-00409,2022-11-29,2022-12-01,Books,Textbook,Oceania,Sydney,Corporate,8,15.16,98.78,18.57,-1.04
+ORD-2022-00410,2022-08-03,2022-08-06,Books,Fiction Novel,South America,Lima,Home Office,2,38.7,76.78,0.79,11.3
+ORD-2022-00411,2022-12-25,2022-12-30,Home & Garden,Plant,South America,Santiago,Corporate,9,296.98,2606.0,2.5,801.29
+ORD-2022-00412,2022-12-18,2022-12-24,Food & Beverages,Tea,South America,São Paulo,Corporate,3,28.58,73.86,13.85,3.06
+ORD-2022-00413,2022-02-04,2022-02-10,Books,Biography,Oceania,Melbourne,Consumer,10,34.63,321.45,7.17,39.84
+ORD-2022-00414,2022-12-17,2022-12-20,Clothing,Sneakers,South America,Lima,Home Office,8,138.08,1070.72,3.07,407.33
+ORD-2022-00415,2022-02-17,2022-02-18,Clothing,Sneakers,Asia,Dubai,Corporate,9,52.07,465.02,0.77,131.47
+ORD-2022-00416,2022-01-17,2022-01-18,Sports,Tennis Racket,Europe,London,Home Office,1,169.25,166.31,1.74,44.27
+ORD-2022-00417,2022-01-11,2022-01-18,Food & Beverages,Coffee,Oceania,Sydney,Corporate,10,13.21,121.31,8.16,12.59
+ORD-2022-00418,2022-12-05,2022-12-10,Books,Fiction Novel,Oceania,Brisbane,Corporate,10,15.07,129.03,14.4,9.27
+ORD-2022-00419,2022-02-13,2022-02-14,Clothing,Dress,Asia,Tokyo,Home Office,7,21.75,145.14,4.67,40.67
+ORD-2022-00420,2022-01-05,2022-01-09,Books,Magazine,Africa,Cairo,Consumer,1,21.32,20.89,2.05,3.11
+ORD-2022-00421,2022-11-01,2022-11-05,Food & Beverages,Snacks,Oceania,Perth,Home Office,5,8.84,37.93,14.18,0.48
+ORD-2022-00422,2022-03-06,2022-03-08,Books,Magazine,South America,Bogotá,Corporate,8,20.81,139.13,16.42,10.39
+ORD-2022-00423,2022-09-05,2022-09-11,Sports,Bicycle,North America,Chicago,Consumer,10,105.07,1021.65,2.77,233.11
+ORD-2022-00424,2022-06-29,2022-07-05,Electronics,Smartphone,Asia,Mumbai,Home Office,9,410.02,3628.12,1.68,501.39
+ORD-2022-00425,2022-11-13,2022-11-17,Clothing,Sneakers,North America,Chicago,Consumer,6,143.63,767.54,10.94,173.86
+ORD-2022-00426,2022-11-30,2022-12-04,Books,Cookbook,South America,Bogotá,Home Office,5,25.55,107.98,15.47,10.7
+ORD-2022-00427,2022-03-03,2022-03-08,Home & Garden,Furniture,North America,Los Angeles,Home Office,1,179.4,164.5,8.3,39.31
+ORD-2022-00428,2022-05-21,2022-05-22,Home & Garden,Plant,Oceania,Perth,Consumer,1,449.37,397.94,11.44,71.65
+ORD-2022-00429,2022-02-26,2022-03-03,Electronics,Smartphone,North America,Chicago,Home Office,1,1134.65,1006.37,11.31,65.42
+ORD-2022-00430,2022-04-10,2022-04-13,Food & Beverages,Chocolate,North America,New York,Corporate,6,13.34,77.71,2.9,7.2
+ORD-2022-00431,2022-01-19,2022-01-25,Electronics,Smartphone,Oceania,Melbourne,Corporate,5,1201.48,4943.12,17.72,-201.18
+ORD-2022-00432,2022-06-03,2022-06-07,Home & Garden,Furniture,South America,Lima,Corporate,1,338.14,273.38,19.15,52.25
+ORD-2022-00433,2022-12-18,2022-12-25,Books,Magazine,Africa,Cairo,Home Office,7,32.4,222.07,2.1,42.17
+ORD-2022-00434,2022-04-10,2022-04-11,Food & Beverages,Coffee,North America,Los Angeles,Home Office,8,17.72,122.02,13.95,4.85
+ORD-2022-00435,2022-06-04,2022-06-06,Food & Beverages,Tea,Africa,Cairo,Home Office,3,26.06,76.74,1.83,8.03
+ORD-2022-00436,2022-11-09,2022-11-16,Food & Beverages,Juice,Africa,Johannesburg,Home Office,9,14.22,115.29,9.89,12.85
+ORD-2022-00437,2022-03-18,2022-03-25,Electronics,Camera,Europe,Berlin,Home Office,3,224.21,545.71,18.87,-20.95
+ORD-2022-00438,2022-03-04,2022-03-11,Home & Garden,Lamp,South America,São Paulo,Consumer,3,65.39,166.63,15.06,36.33
+ORD-2022-00439,2022-07-11,2022-07-17,Electronics,Smartphone,Oceania,Melbourne,Consumer,7,699.36,4721.86,3.55,631.16
+ORD-2022-00440,2022-04-15,2022-04-21,Food & Beverages,Juice,South America,Santiago,Consumer,7,25.35,153.45,13.52,-3.72
+ORD-2022-00441,2022-02-11,2022-02-15,Electronics,Laptop,Europe,London,Corporate,3,843.32,2074.52,18.0,-74.91
+ORD-2022-00442,2022-05-09,2022-05-11,Electronics,Headphones,Asia,Shanghai,Consumer,7,569.64,3377.06,15.31,176.23
+ORD-2022-00443,2022-03-22,2022-03-25,Home & Garden,Furniture,Asia,Singapore,Home Office,9,392.87,2907.51,17.77,375.87
+ORD-2022-00444,2022-09-10,2022-09-13,Clothing,Jeans,North America,Chicago,Consumer,10,44.8,399.29,10.87,84.49
+ORD-2022-00445,2022-01-09,2022-01-13,Electronics,Laptop,Africa,Cairo,Consumer,7,584.55,4060.3,0.77,655.24
+ORD-2022-00446,2022-12-25,2022-12-29,Food & Beverages,Juice,South America,Lima,Corporate,3,17.34,51.12,1.73,8.4
+ORD-2022-00447,2022-08-24,2022-08-30,Books,Biography,Africa,Nairobi,Home Office,3,17.88,48.08,10.33,2.58
+ORD-2022-00448,2022-03-05,2022-03-06,Electronics,Laptop,Africa,Lagos,Consumer,10,859.48,7210.92,16.1,-374.18
+ORD-2022-00449,2022-01-07,2022-01-11,Sports,Dumbbells,Africa,Casablanca,Consumer,1,239.04,198.06,17.14,7.11
+ORD-2022-00450,2022-12-24,2022-12-28,Books,Fiction Novel,Oceania,Melbourne,Consumer,6,46.87,265.8,5.49,46.67
+ORD-2022-00451,2022-02-22,2022-02-26,Home & Garden,Furniture,North America,New York,Corporate,7,485.99,3292.92,3.2,1074.79
+ORD-2022-00452,2022-10-29,2022-10-31,Food & Beverages,Chocolate,North America,Chicago,Corporate,10,6.34,51.29,19.07,-2.89
+ORD-2022-00453,2022-04-09,2022-04-13,Home & Garden,Rug,South America,Santiago,Home Office,2,193.47,332.29,14.12,52.54
+ORD-2022-00454,2022-09-30,2022-10-01,Electronics,Laptop,Europe,London,Consumer,3,323.82,889.4,8.45,15.27
+ORD-2022-00455,2022-05-11,2022-05-13,Clothing,Dress,Europe,Paris,Home Office,2,50.53,93.75,7.23,26.01
+ORD-2022-00456,2022-02-27,2022-03-06,Books,Fiction Novel,South America,Bogotá,Corporate,4,29.19,116.28,0.41,19.72
+ORD-2022-00457,2022-06-29,2022-07-06,Food & Beverages,Juice,North America,Toronto,Home Office,10,22.69,181.94,19.81,-7.18
+ORD-2022-00458,2022-09-20,2022-09-23,Electronics,Smartphone,Africa,Nairobi,Home Office,10,326.65,2815.75,13.8,115.66
+ORD-2022-00459,2022-02-15,2022-02-18,Books,Magazine,Europe,London,Home Office,6,33.53,178.64,11.21,25.25
+ORD-2022-00460,2022-11-28,2022-12-05,Sports,Dumbbells,Oceania,Melbourne,Consumer,9,258.52,2257.65,2.97,593.18
+ORD-2022-00461,2022-08-03,2022-08-07,Electronics,Camera,Africa,Lagos,Home Office,3,1040.28,2566.3,17.77,-235.31
+ORD-2022-00462,2022-09-21,2022-09-25,Clothing,Sneakers,Africa,Casablanca,Consumer,10,24.91,210.07,15.68,29.84
+ORD-2022-00463,2022-05-11,2022-05-15,Books,Biography,Europe,London,Home Office,10,44.02,401.13,8.88,40.45
+ORD-2022-00464,2022-10-11,2022-10-13,Sports,Bicycle,Europe,Madrid,Corporate,7,210.6,1291.87,12.37,212.26
+ORD-2022-00465,2022-07-23,2022-07-26,Clothing,Sneakers,Oceania,Melbourne,Corporate,7,125.32,766.48,12.63,176.07
+ORD-2022-00466,2022-03-29,2022-03-30,Clothing,Dress,South America,Buenos Aires,Consumer,2,107.63,207.51,3.6,68.93
+ORD-2022-00467,2022-03-07,2022-03-08,Food & Beverages,Tea,Europe,Paris,Consumer,8,25.57,198.33,3.06,14.73
+ORD-2022-00468,2022-05-17,2022-05-21,Home & Garden,Kitchen Set,South America,São Paulo,Corporate,3,361.19,986.28,8.98,147.28
+ORD-2022-00469,2022-06-23,2022-06-24,Clothing,Jeans,Europe,Madrid,Consumer,2,25.36,49.32,2.75,12.74
+ORD-2022-00470,2022-02-01,2022-02-08,Books,Biography,Oceania,Perth,Consumer,1,22.93,20.08,12.42,1.28
+ORD-2022-00471,2022-02-15,2022-02-18,Electronics,Headphones,Oceania,Perth,Corporate,1,1464.25,1452.66,0.79,139.01
+ORD-2022-00472,2022-12-31,2023-01-03,Food & Beverages,Tea,Oceania,Melbourne,Consumer,6,25.36,140.34,7.77,17.43
+ORD-2022-00473,2022-01-11,2022-01-18,Sports,Yoga Mat,Asia,Singapore,Corporate,3,289.98,781.52,10.16,94.35
+ORD-2022-00474,2022-06-17,2022-06-24,Books,Fiction Novel,Oceania,Auckland,Consumer,8,23.49,171.79,8.57,29.93
+ORD-2022-00475,2022-12-18,2022-12-22,Sports,Yoga Mat,Oceania,Melbourne,Consumer,7,46.94,316.55,3.66,65.59
+ORD-2022-00476,2022-07-12,2022-07-14,Food & Beverages,Chocolate,Oceania,Melbourne,Home Office,3,16.16,40.93,15.57,-1.92
+ORD-2022-00477,2022-10-30,2022-11-06,Books,Fiction Novel,Africa,Nairobi,Corporate,10,33.15,327.35,1.26,72.48
+ORD-2022-00478,2022-06-12,2022-06-14,Sports,Tennis Racket,Africa,Lagos,Corporate,7,235.27,1626.68,1.23,455.79
+ORD-2022-00479,2022-08-16,2022-08-18,Electronics,Smartphone,North America,Toronto,Corporate,3,580.61,1426.55,18.1,-126.93
+ORD-2022-00480,2022-02-07,2022-02-09,Clothing,Jacket,Oceania,Brisbane,Corporate,8,70.73,561.24,0.82,174.53
+ORD-2022-00481,2022-06-01,2022-06-05,Food & Beverages,Chocolate,Asia,Singapore,Corporate,6,10.72,60.94,5.21,5.74
+ORD-2022-00482,2022-02-28,2022-03-05,Electronics,Headphones,North America,New York,Consumer,9,342.49,2679.82,13.06,150.66
+ORD-2022-00483,2022-03-21,2022-03-26,Clothing,T-Shirt,Asia,Tokyo,Consumer,5,123.58,507.98,17.79,48.69
+ORD-2022-00484,2022-12-02,2022-12-05,Books,Magazine,Europe,Berlin,Consumer,9,38.2,284.98,17.11,0.29
+ORD-2022-00485,2022-02-13,2022-02-15,Books,Textbook,South America,Buenos Aires,Home Office,8,12.03,79.41,17.5,-1.06
+ORD-2022-00486,2022-09-04,2022-09-11,Home & Garden,Kitchen Set,South America,Bogotá,Corporate,2,485.54,817.99,15.77,176.82
+ORD-2022-00487,2022-07-13,2022-07-17,Home & Garden,Lamp,Oceania,Melbourne,Consumer,3,363.23,916.76,15.87,176.13
+ORD-2022-00488,2022-12-11,2022-12-16,Sports,Bicycle,South America,Bogotá,Consumer,5,212.05,873.03,17.66,33.99
+ORD-2022-00489,2022-09-25,2022-10-02,Electronics,Smartphone,Europe,Paris,Corporate,8,340.97,2476.69,9.21,165.6
+ORD-2022-00490,2022-09-04,2022-09-11,Clothing,Jeans,South America,Bogotá,Corporate,10,142.61,1397.96,1.98,483.98
+ORD-2022-00491,2022-05-21,2022-05-25,Clothing,Jeans,South America,Lima,Home Office,6,62.61,335.79,10.62,89.17
+ORD-2022-00492,2022-02-05,2022-02-09,Food & Beverages,Snacks,Europe,Madrid,Consumer,4,16.86,65.7,2.55,9.01
+ORD-2022-00493,2022-05-31,2022-06-05,Clothing,Dress,Africa,Lagos,Home Office,2,42.8,82.42,3.72,26.04
+ORD-2022-00494,2022-10-29,2022-11-03,Sports,Dumbbells,North America,Chicago,Corporate,10,187.18,1537.76,17.85,126.1
+ORD-2022-00495,2022-04-06,2022-04-11,Home & Garden,Kitchen Set,Africa,Johannesburg,Consumer,1,457.24,439.02,3.99,131.82
+ORD-2022-00496,2022-06-05,2022-06-12,Clothing,Jacket,Asia,Dubai,Home Office,2,44.69,89.16,0.24,23.91
+ORD-2022-00497,2022-01-05,2022-01-10,Electronics,Tablet,North America,Los Angeles,Corporate,9,313.43,2577.26,8.64,68.68
+ORD-2022-00498,2022-01-29,2022-02-03,Food & Beverages,Juice,Asia,Singapore,Corporate,9,5.73,49.12,4.81,4.48
+ORD-2022-00499,2022-12-15,2022-12-16,Sports,Dumbbells,Asia,Tokyo,Consumer,6,134.21,665.33,17.38,25.18
+ORD-2022-00500,2022-03-16,2022-03-18,Electronics,Camera,Africa,Lagos,Consumer,9,233.79,1733.34,17.62,12.7
+ORD-2022-00501,2022-12-11,2022-12-12,Electronics,Laptop,Oceania,Brisbane,Consumer,10,338.99,3214.78,5.17,348.58
+ORD-2022-00502,2022-04-16,2022-04-22,Electronics,Camera,Asia,Tokyo,Home Office,3,1315.01,3158.37,19.94,-287.79
+ORD-2022-00503,2022-04-30,2022-05-02,Books,Cookbook,Asia,Shanghai,Home Office,10,18.03,167.37,7.17,22.09
+ORD-2022-00504,2022-07-18,2022-07-19,Food & Beverages,Juice,Oceania,Auckland,Consumer,4,7.88,26.9,14.7,-1.2
+ORD-2022-00505,2022-09-07,2022-09-11,Home & Garden,Rug,South America,Santiago,Corporate,2,257.95,426.67,17.3,48.92
+ORD-2022-00506,2022-08-17,2022-08-19,Electronics,Tablet,Asia,Singapore,Corporate,7,1233.08,8001.06,7.3,725.33
+ORD-2022-00507,2022-07-22,2022-07-27,Electronics,Camera,South America,Buenos Aires,Corporate,8,1484.02,11756.55,0.97,1233.38
+ORD-2022-00508,2022-05-27,2022-05-30,Books,Fiction Novel,Oceania,Sydney,Corporate,10,39.48,366.07,7.28,35.84
+ORD-2022-00509,2022-11-08,2022-11-15,Home & Garden,Lamp,Asia,Tokyo,Corporate,10,291.4,2638.5,9.45,385.26
+ORD-2022-00510,2022-08-10,2022-08-14,Electronics,Camera,Europe,Rome,Consumer,1,1176.97,1041.95,11.47,69.79
+ORD-2022-00511,2022-01-08,2022-01-14,Sports,Yoga Mat,Oceania,Sydney,Home Office,7,151.38,905.65,14.54,107.03
+ORD-2022-00512,2022-04-29,2022-05-06,Clothing,Jacket,Asia,Shanghai,Consumer,1,30.57,30.2,1.2,11.66
+ORD-2022-00513,2022-03-05,2022-03-12,Electronics,Camera,North America,Los Angeles,Home Office,8,379.65,2738.31,9.84,297.29
+ORD-2022-00514,2022-01-23,2022-01-27,Books,Magazine,Europe,Berlin,Consumer,8,29.12,224.44,3.66,26.69
+ORD-2022-00515,2022-07-29,2022-07-30,Electronics,Headphones,Africa,Johannesburg,Home Office,10,813.59,6862.75,15.65,74.92
+ORD-2022-00516,2022-08-24,2022-08-29,Electronics,Laptop,Asia,Mumbai,Home Office,3,924.45,2561.23,7.65,257.65
+ORD-2022-00517,2022-09-04,2022-09-07,Clothing,Jacket,Oceania,Brisbane,Consumer,4,136.84,495.87,9.41,143.03
+ORD-2022-00518,2022-03-12,2022-03-13,Food & Beverages,Snacks,Africa,Casablanca,Home Office,4,9.73,35.98,7.57,1.04
+ORD-2022-00519,2022-07-25,2022-07-26,Home & Garden,Rug,South America,São Paulo,Consumer,6,281.56,1480.96,12.34,364.67
+ORD-2022-00520,2022-01-06,2022-01-07,Electronics,Laptop,South America,São Paulo,Corporate,6,355.08,2079.75,2.38,320.44
+ORD-2022-00521,2022-12-23,2022-12-30,Home & Garden,Kitchen Set,Africa,Lagos,Home Office,2,489.16,817.49,16.44,101.95
+ORD-2022-00522,2022-07-27,2022-07-28,Electronics,Laptop,South America,Buenos Aires,Home Office,5,1314.74,6394.63,2.72,928.39
+ORD-2022-00523,2022-11-15,2022-11-16,Electronics,Tablet,South America,Buenos Aires,Home Office,1,778.08,694.36,10.76,-2.02
+ORD-2022-00524,2022-04-02,2022-04-04,Electronics,Laptop,Europe,Berlin,Consumer,9,275.52,2160.96,12.85,126.37
+ORD-2022-00525,2022-09-13,2022-09-20,Clothing,Sneakers,Oceania,Perth,Home Office,6,69.18,370.74,10.68,89.99
+ORD-2022-00526,2022-08-09,2022-08-16,Electronics,Smartphone,Europe,Rome,Corporate,2,796.78,1374.32,13.76,55.38
+ORD-2022-00527,2022-08-09,2022-08-10,Books,Textbook,Africa,Cairo,Corporate,9,44.92,395.28,2.22,82.08
+ORD-2022-00528,2022-03-18,2022-03-25,Clothing,T-Shirt,North America,Toronto,Home Office,3,84.59,227.48,10.35,61.73
+ORD-2022-00529,2022-10-22,2022-10-23,Home & Garden,Furniture,Asia,Dubai,Home Office,3,406.39,1134.5,6.95,163.14
+ORD-2022-00530,2022-07-11,2022-07-13,Sports,Bicycle,Europe,Paris,Corporate,2,194.49,380.16,2.27,88.84
+ORD-2022-00531,2022-05-05,2022-05-10,Food & Beverages,Coffee,North America,New York,Consumer,1,12.29,10.73,12.68,0.04
+ORD-2022-00532,2022-01-14,2022-01-19,Clothing,Jacket,Europe,Paris,Home Office,4,140.79,497.21,11.71,76.25
+ORD-2022-00533,2022-12-14,2022-12-18,Clothing,T-Shirt,Europe,London,Corporate,6,34.43,200.52,2.93,60.26
+ORD-2022-00534,2022-08-12,2022-08-16,Clothing,Dress,North America,Los Angeles,Home Office,8,90.32,578.95,19.88,127.07
+ORD-2022-00535,2022-04-01,2022-04-08,Food & Beverages,Tea,North America,Toronto,Consumer,3,5.01,12.36,17.71,-0.75
+ORD-2022-00536,2022-06-29,2022-07-06,Home & Garden,Plant,North America,Los Angeles,Consumer,5,214.36,983.7,8.22,146.93
+ORD-2022-00537,2022-02-09,2022-02-14,Home & Garden,Plant,Asia,Singapore,Corporate,3,189.07,454.03,19.95,60.44
+ORD-2022-00538,2022-07-12,2022-07-17,Books,Magazine,Asia,Shanghai,Home Office,8,46.7,356.62,4.55,42.49
+ORD-2022-00539,2022-06-05,2022-06-10,Electronics,Laptop,Africa,Nairobi,Home Office,8,1306.75,10081.29,3.57,1696.49
+ORD-2022-00540,2022-01-10,2022-01-16,Clothing,T-Shirt,Oceania,Perth,Home Office,4,95.35,356.16,6.62,112.94
+ORD-2022-00541,2022-08-11,2022-08-13,Home & Garden,Kitchen Set,Asia,Tokyo,Consumer,2,297.74,512.97,13.86,116.33
+ORD-2022-00542,2022-04-02,2022-04-05,Home & Garden,Lamp,Asia,Shanghai,Home Office,2,112.67,219.3,2.69,59.77
+ORD-2022-00543,2022-09-03,2022-09-10,Home & Garden,Lamp,Europe,Berlin,Consumer,5,402.9,1629.08,19.13,97.94
+ORD-2022-00544,2022-07-07,2022-07-11,Food & Beverages,Tea,Oceania,Melbourne,Consumer,4,5.71,19.64,14.04,-0.34
+ORD-2022-00545,2022-12-04,2022-12-05,Home & Garden,Rug,Asia,Tokyo,Consumer,3,304.55,808.57,11.5,182.54
+ORD-2022-00546,2022-04-26,2022-05-01,Food & Beverages,Juice,Europe,Berlin,Corporate,2,11.72,21.99,6.21,3.2
+ORD-2022-00547,2022-12-21,2022-12-24,Clothing,T-Shirt,North America,Mexico City,Home Office,2,53.25,104.01,2.34,27.5
+ORD-2022-00548,2022-07-29,2022-08-02,Books,Magazine,South America,São Paulo,Corporate,3,45.23,112.67,16.96,1.45
+ORD-2022-00549,2022-10-26,2022-11-01,Food & Beverages,Coffee,South America,Lima,Consumer,10,5.66,50.53,10.8,4.0
+ORD-2022-00550,2022-01-21,2022-01-25,Sports,Bicycle,Oceania,Perth,Corporate,5,65.86,324.13,1.57,92.53
+ORD-2022-00551,2022-01-09,2022-01-14,Books,Biography,South America,Bogotá,Home Office,7,41.25,250.36,13.3,32.77
+ORD-2022-00552,2022-12-08,2022-12-12,Sports,Bicycle,Europe,Rome,Corporate,2,254.27,416.13,18.17,60.1
+ORD-2022-00553,2022-01-31,2022-02-04,Books,Textbook,North America,New York,Corporate,2,48.24,93.79,2.79,18.54
+ORD-2022-00554,2022-03-20,2022-03-22,Clothing,Sneakers,Africa,Nairobi,Home Office,8,121.05,967.28,0.11,282.27
+ORD-2022-00555,2022-12-03,2022-12-04,Sports,Yoga Mat,South America,Lima,Home Office,4,169.29,585.8,13.49,82.86
+ORD-2022-00556,2022-08-30,2022-08-31,Books,Magazine,North America,Los Angeles,Corporate,4,23.78,83.61,12.12,3.46
+ORD-2022-00557,2022-11-19,2022-11-26,Books,Magazine,North America,Mexico City,Home Office,4,18.12,64.87,10.51,6.02
+ORD-2022-00558,2022-08-06,2022-08-11,Electronics,Headphones,North America,Mexico City,Corporate,6,919.81,4539.56,17.74,-114.88
+ORD-2022-00559,2022-11-28,2022-12-01,Home & Garden,Rug,Europe,Paris,Corporate,5,346.81,1456.36,16.01,137.25
+ORD-2022-00560,2022-04-02,2022-04-04,Books,Fiction Novel,Europe,Berlin,Corporate,7,39.12,232.98,14.92,16.26
+ORD-2022-00561,2022-08-03,2022-08-09,Electronics,Tablet,South America,Lima,Corporate,9,1347.85,11322.37,6.66,580.15
+ORD-2022-00562,2022-11-14,2022-11-20,Food & Beverages,Coffee,Oceania,Melbourne,Consumer,8,21.32,147.66,13.43,10.99
+ORD-2022-00563,2022-06-25,2022-06-30,Food & Beverages,Tea,Europe,Rome,Corporate,10,12.67,126.04,0.49,16.67
+ORD-2022-00564,2022-08-12,2022-08-19,Electronics,Laptop,Oceania,Sydney,Corporate,5,1055.39,4373.48,17.12,135.55
+ORD-2022-00565,2022-10-15,2022-10-22,Home & Garden,Rug,Africa,Casablanca,Home Office,4,154.22,591.44,4.12,134.47
+ORD-2022-00566,2022-09-17,2022-09-21,Food & Beverages,Chocolate,Oceania,Auckland,Corporate,2,19.46,32.64,16.12,-2.32
+ORD-2022-00567,2022-11-28,2022-12-04,Home & Garden,Plant,Asia,Singapore,Corporate,1,217.21,213.83,1.55,54.27
+ORD-2022-00568,2022-08-19,2022-08-20,Sports,Dumbbells,Africa,Lagos,Consumer,7,237.84,1398.75,15.99,211.26
+ORD-2022-00569,2022-05-10,2022-05-14,Electronics,Tablet,Africa,Lagos,Corporate,6,1181.48,5736.18,19.08,-200.31
+ORD-2022-00570,2022-01-18,2022-01-21,Clothing,Jeans,South America,Lima,Corporate,1,136.89,122.45,10.55,28.41
+ORD-2022-00571,2022-03-12,2022-03-18,Sports,Bicycle,Asia,Tokyo,Home Office,7,64.12,438.43,2.33,96.83
+ORD-2022-00572,2022-08-30,2022-09-02,Home & Garden,Lamp,Asia,Mumbai,Corporate,7,484.16,3077.82,9.19,561.37
+ORD-2022-00573,2022-04-03,2022-04-04,Home & Garden,Plant,Europe,Berlin,Corporate,10,56.27,528.91,6.0,132.76
+ORD-2022-00574,2022-05-09,2022-05-10,Books,Magazine,Asia,Shanghai,Corporate,8,17.29,119.65,13.49,4.02
+ORD-2022-00575,2022-01-27,2022-01-29,Food & Beverages,Tea,Oceania,Auckland,Consumer,4,15.38,54.29,11.76,0.33
+ORD-2022-00576,2022-10-25,2022-10-28,Electronics,Laptop,Asia,Singapore,Home Office,8,1260.53,8634.96,14.37,86.72
+ORD-2022-00577,2022-06-13,2022-06-20,Sports,Yoga Mat,Africa,Cairo,Corporate,1,80.52,75.32,6.46,18.06
+ORD-2022-00578,2022-10-11,2022-10-13,Sports,Yoga Mat,Europe,Rome,Consumer,5,60.83,290.22,4.58,47.63
+ORD-2022-00579,2022-03-04,2022-03-10,Electronics,Smartphone,South America,Santiago,Corporate,2,829.17,1405.55,15.24,14.91
+ORD-2022-00580,2022-02-28,2022-03-04,Electronics,Tablet,North America,Mexico City,Corporate,1,661.73,592.64,10.44,5.81
+ORD-2022-00581,2022-11-17,2022-11-19,Clothing,Jeans,North America,Toronto,Consumer,1,97.07,89.55,7.75,18.76
+ORD-2022-00582,2022-05-26,2022-05-31,Home & Garden,Rug,South America,Buenos Aires,Corporate,7,435.26,2894.23,5.01,640.2
+ORD-2022-00583,2022-09-23,2022-09-30,Food & Beverages,Chocolate,Asia,Shanghai,Corporate,2,24.74,46.19,6.67,4.64
+ORD-2022-00584,2022-07-15,2022-07-22,Sports,Bicycle,Asia,Singapore,Corporate,1,191.01,154.76,18.98,6.79
+ORD-2022-00585,2022-03-03,2022-03-09,Home & Garden,Kitchen Set,Oceania,Perth,Home Office,9,412.77,3092.42,16.76,562.81
+ORD-2022-00586,2022-06-29,2022-07-04,Food & Beverages,Snacks,Oceania,Auckland,Home Office,6,14.75,72.66,17.91,-3.32
+ORD-2022-00587,2022-08-10,2022-08-13,Sports,Football,Asia,Mumbai,Home Office,6,40.91,221.14,9.92,46.54
+ORD-2022-00588,2022-05-14,2022-05-20,Electronics,Laptop,Europe,Berlin,Consumer,8,805.73,5604.3,13.06,-48.98
+ORD-2022-00589,2022-06-06,2022-06-07,Home & Garden,Furniture,South America,Buenos Aires,Corporate,8,91.51,586.15,19.93,97.02
+ORD-2022-00590,2022-10-16,2022-10-20,Sports,Bicycle,Africa,Johannesburg,Home Office,6,90.49,452.46,16.66,18.84
+ORD-2022-00591,2022-08-14,2022-08-19,Books,Magazine,Africa,Nairobi,Corporate,10,21.94,218.1,0.61,45.81
+ORD-2022-00592,2022-12-18,2022-12-20,Sports,Bicycle,Asia,Mumbai,Home Office,3,31.59,87.89,7.28,20.92
+ORD-2022-00593,2022-08-30,2022-09-03,Books,Biography,Europe,London,Consumer,7,47.33,320.36,3.3,55.76
+ORD-2022-00594,2022-07-23,2022-07-26,Home & Garden,Rug,Asia,Singapore,Corporate,3,300.96,803.57,11.0,184.89
+ORD-2022-00595,2022-12-25,2022-12-27,Home & Garden,Lamp,Europe,Madrid,Corporate,3,183.95,503.95,8.68,104.73
+ORD-2022-00596,2022-08-05,2022-08-12,Books,Magazine,Europe,Berlin,Corporate,4,41.89,150.27,10.32,18.53
+ORD-2022-00597,2022-08-17,2022-08-22,Clothing,Jeans,Europe,Berlin,Corporate,6,37.3,211.0,5.73,74.3
+ORD-2022-00598,2022-01-17,2022-01-22,Electronics,Smartphone,North America,Toronto,Home Office,2,1257.57,2059.63,18.11,-53.16
+ORD-2022-00599,2022-06-18,2022-06-24,Clothing,Jacket,Africa,Lagos,Consumer,4,69.45,242.37,12.76,45.87
+ORD-2022-00600,2022-12-23,2022-12-26,Electronics,Tablet,Asia,Dubai,Home Office,4,1241.59,4274.01,13.94,254.61
+ORD-2022-00601,2022-10-17,2022-10-24,Electronics,Camera,North America,Toronto,Home Office,1,236.49,189.87,19.72,-15.69
+ORD-2022-00602,2022-11-18,2022-11-22,Food & Beverages,Tea,Asia,Dubai,Home Office,3,22.88,63.64,7.27,2.88
+ORD-2022-00603,2022-10-15,2022-10-19,Books,Fiction Novel,North America,Los Angeles,Home Office,5,23.43,112.59,3.9,16.36
+ORD-2022-00604,2022-11-24,2022-11-28,Sports,Bicycle,Africa,Johannesburg,Corporate,9,107.18,838.18,13.1,85.02
+ORD-2022-00605,2022-03-15,2022-03-21,Electronics,Tablet,North America,Chicago,Home Office,8,216.39,1718.98,0.7,247.32
+ORD-2022-00606,2022-11-13,2022-11-19,Books,Cookbook,North America,New York,Corporate,6,30.49,181.97,0.53,30.39
+ORD-2022-00607,2022-04-18,2022-04-25,Clothing,Dress,Europe,Berlin,Corporate,4,144.91,475.61,17.94,107.16
+ORD-2022-00608,2022-12-15,2022-12-21,Electronics,Headphones,North America,Toronto,Corporate,2,948.15,1711.99,9.72,143.18
+ORD-2022-00609,2022-02-15,2022-02-20,Books,Biography,Oceania,Melbourne,Home Office,10,40.97,381.15,6.96,60.54
+ORD-2022-00610,2022-01-11,2022-01-12,Sports,Dumbbells,North America,Toronto,Home Office,4,195.48,737.48,5.68,130.42
+ORD-2022-00611,2022-10-10,2022-10-16,Clothing,Jacket,North America,Chicago,Home Office,5,108.72,475.66,12.5,130.75
+ORD-2022-00612,2022-09-11,2022-09-18,Clothing,Jeans,Asia,Tokyo,Consumer,9,141.86,1152.84,9.7,359.72
+ORD-2022-00613,2022-08-06,2022-08-12,Food & Beverages,Tea,Asia,Mumbai,Consumer,8,12.77,87.49,14.35,5.6
+ORD-2022-00614,2022-01-16,2022-01-17,Clothing,Jacket,Asia,Mumbai,Home Office,4,147.44,479.02,18.78,109.9
+ORD-2022-00615,2022-06-19,2022-06-23,Sports,Tennis Racket,Asia,Shanghai,Corporate,2,46.69,93.15,0.25,23.78
+ORD-2022-00616,2022-08-05,2022-08-09,Clothing,Dress,North America,Los Angeles,Home Office,1,78.82,78.66,0.21,19.59
+ORD-2022-00617,2022-12-11,2022-12-18,Clothing,Jeans,Asia,Dubai,Consumer,7,56.12,351.05,10.64,115.19
+ORD-2022-00618,2022-12-07,2022-12-09,Home & Garden,Lamp,Africa,Lagos,Home Office,9,417.64,3123.55,16.9,371.85
+ORD-2022-00619,2022-03-04,2022-03-05,Home & Garden,Rug,Africa,Nairobi,Corporate,6,176.1,966.11,8.57,126.17
+ORD-2022-00620,2022-11-15,2022-11-22,Books,Fiction Novel,Europe,London,Home Office,10,27.74,257.95,7.01,42.26
+ORD-2022-00621,2022-10-11,2022-10-15,Electronics,Headphones,North America,Toronto,Corporate,8,1130.5,7920.97,12.42,152.56
+ORD-2022-00622,2022-06-07,2022-06-12,Home & Garden,Kitchen Set,South America,Bogotá,Corporate,10,147.51,1196.13,18.91,191.28
+ORD-2022-00623,2022-10-13,2022-10-14,Home & Garden,Plant,Europe,Rome,Corporate,8,483.44,3234.56,16.37,461.88
+ORD-2022-00624,2022-11-26,2022-11-30,Books,Cookbook,Asia,Dubai,Consumer,2,34.93,63.9,8.54,10.46
+ORD-2022-00625,2022-07-09,2022-07-13,Home & Garden,Rug,North America,Los Angeles,Home Office,10,312.19,2861.34,8.35,686.27
+ORD-2022-00626,2022-01-30,2022-02-05,Books,Cookbook,Africa,Nairobi,Consumer,7,45.46,310.43,2.45,51.8
+ORD-2022-00627,2022-04-03,2022-04-09,Books,Fiction Novel,Asia,Shanghai,Home Office,9,39.58,330.08,7.34,57.67
+ORD-2022-00628,2022-06-05,2022-06-07,Electronics,Camera,Africa,Johannesburg,Corporate,4,1133.73,3973.05,12.39,134.64
+ORD-2022-00629,2022-03-09,2022-03-16,Books,Cookbook,Oceania,Melbourne,Corporate,4,25.09,81.91,18.38,6.38
+ORD-2022-00630,2022-08-15,2022-08-20,Food & Beverages,Tea,North America,Chicago,Corporate,3,26.16,76.55,2.47,8.79
+ORD-2022-00631,2022-01-18,2022-01-22,Sports,Tennis Racket,Europe,Madrid,Corporate,3,269.3,776.1,3.94,186.22
+ORD-2022-00632,2022-11-10,2022-11-13,Electronics,Smartphone,Europe,Madrid,Consumer,7,1090.24,6913.12,9.42,668.54
+ORD-2022-00633,2022-11-04,2022-11-06,Electronics,Camera,Asia,Shanghai,Home Office,4,437.04,1610.86,7.85,81.22
+ORD-2022-00634,2022-10-30,2022-11-01,Sports,Tennis Racket,Europe,London,Home Office,5,137.54,575.34,16.34,51.17
+ORD-2022-00635,2022-06-10,2022-06-14,Clothing,Jacket,North America,Los Angeles,Consumer,6,70.96,407.08,4.39,97.94
+ORD-2022-00636,2022-01-15,2022-01-16,Electronics,Headphones,North America,Los Angeles,Corporate,2,820.86,1545.42,5.87,167.9
+ORD-2022-00637,2022-08-14,2022-08-16,Food & Beverages,Snacks,Europe,London,Corporate,9,5.52,47.65,4.17,5.09
+ORD-2022-00638,2022-12-01,2022-12-04,Sports,Yoga Mat,Africa,Johannesburg,Corporate,2,271.43,482.04,11.2,92.62
+ORD-2022-00639,2022-06-10,2022-06-13,Books,Cookbook,North America,Mexico City,Consumer,5,29.61,122.39,17.33,1.8
+ORD-2022-00640,2022-03-01,2022-03-04,Home & Garden,Rug,Asia,Shanghai,Home Office,6,416.29,2461.51,1.45,751.76
+ORD-2022-00641,2022-10-04,2022-10-10,Electronics,Headphones,Asia,Shanghai,Corporate,9,1104.83,8979.33,9.7,533.89
+ORD-2022-00642,2022-10-09,2022-10-15,Books,Biography,Asia,Mumbai,Corporate,5,27.05,115.33,14.73,1.63
+ORD-2022-00643,2022-02-27,2022-03-06,Electronics,Laptop,Africa,Nairobi,Home Office,6,487.44,2720.74,6.97,115.05
+ORD-2022-00644,2022-10-17,2022-10-21,Books,Textbook,Oceania,Auckland,Corporate,2,20.52,36.14,11.95,3.9
+ORD-2022-00645,2022-03-27,2022-03-31,Electronics,Tablet,Africa,Lagos,Consumer,9,878.77,6658.81,15.81,319.01
+ORD-2022-00646,2022-10-16,2022-10-21,Home & Garden,Plant,Asia,Shanghai,Consumer,1,401.52,334.33,16.73,50.66
+ORD-2022-00647,2022-04-17,2022-04-21,Clothing,Jeans,Europe,Rome,Home Office,4,84.36,280.37,16.91,28.09
+ORD-2022-00648,2022-08-10,2022-08-17,Home & Garden,Lamp,Oceania,Perth,Consumer,4,223.57,796.17,10.97,108.22
+ORD-2022-00649,2022-10-27,2022-10-30,Food & Beverages,Tea,Asia,Dubai,Corporate,4,11.37,41.19,9.45,4.51
+ORD-2022-00650,2022-04-24,2022-04-28,Home & Garden,Lamp,Europe,Rome,Corporate,4,356.81,1274.17,10.72,299.66
+ORD-2022-00651,2022-02-14,2022-02-21,Books,Textbook,South America,Santiago,Consumer,10,13.6,115.26,15.27,9.66
+ORD-2022-00652,2022-04-11,2022-04-15,Books,Cookbook,South America,Santiago,Home Office,10,20.19,192.76,4.52,39.86
+ORD-2022-00653,2022-05-02,2022-05-08,Home & Garden,Kitchen Set,North America,Mexico City,Home Office,3,338.72,880.85,13.32,208.92
+ORD-2022-00654,2022-08-01,2022-08-07,Electronics,Smartphone,South America,Santiago,Consumer,2,385.01,722.62,6.16,38.35
+ORD-2022-00655,2022-08-12,2022-08-19,Sports,Football,South America,Santiago,Consumer,6,52.97,259.98,18.2,34.98
+ORD-2022-00656,2022-05-04,2022-05-09,Books,Textbook,Africa,Casablanca,Home Office,6,27.62,163.55,1.32,29.18
+ORD-2022-00657,2022-01-22,2022-01-27,Books,Textbook,Africa,Casablanca,Home Office,8,21.88,147.34,15.84,5.97
+ORD-2022-00658,2022-05-11,2022-05-16,Electronics,Laptop,Europe,Madrid,Consumer,1,326.05,267.52,17.95,-10.97
+ORD-2022-00659,2022-06-27,2022-07-01,Home & Garden,Kitchen Set,Oceania,Sydney,Consumer,3,416.93,1205.47,3.62,232.02
+ORD-2022-00660,2022-05-06,2022-05-07,Electronics,Headphones,Asia,Tokyo,Home Office,1,811.87,764.49,5.84,40.64
+ORD-2022-00661,2022-09-15,2022-09-19,Food & Beverages,Chocolate,North America,Los Angeles,Consumer,5,17.86,84.9,4.92,5.9
+ORD-2022-00662,2022-06-16,2022-06-17,Clothing,Jacket,Oceania,Sydney,Corporate,1,46.05,42.83,6.98,11.89
+ORD-2022-00663,2022-08-30,2022-08-31,Clothing,Sneakers,Europe,Rome,Home Office,7,21.1,121.11,18.01,11.3
+ORD-2022-00664,2022-06-11,2022-06-17,Sports,Yoga Mat,South America,Santiago,Consumer,3,279.54,802.61,4.3,139.12
+ORD-2022-00665,2022-12-15,2022-12-18,Books,Fiction Novel,Oceania,Brisbane,Corporate,3,27.4,65.99,19.73,-0.36
+ORD-2022-00666,2022-08-13,2022-08-16,Home & Garden,Furniture,Asia,Singapore,Consumer,9,188.42,1399.08,17.5,143.11
+ORD-2022-00667,2022-01-10,2022-01-15,Sports,Bicycle,Asia,Dubai,Home Office,7,152.63,1059.61,0.82,239.23
+ORD-2022-00668,2022-12-22,2022-12-25,Clothing,Dress,Africa,Cairo,Home Office,9,43.42,366.4,6.23,86.2
+ORD-2022-00669,2022-05-26,2022-06-01,Home & Garden,Kitchen Set,Africa,Johannesburg,Corporate,5,80.49,376.19,6.52,85.17
+ORD-2022-00670,2022-12-31,2023-01-02,Food & Beverages,Tea,Europe,London,Consumer,9,28.96,219.53,15.77,7.25
+ORD-2022-00671,2022-10-28,2022-11-02,Sports,Yoga Mat,North America,Toronto,Consumer,2,264.53,443.01,16.26,40.24
+ORD-2022-00672,2022-05-23,2022-05-30,Food & Beverages,Snacks,Oceania,Perth,Home Office,9,24.77,202.51,9.16,3.66
+ORD-2022-00673,2022-03-14,2022-03-21,Electronics,Headphones,South America,Bogotá,Corporate,9,606.63,4705.01,13.82,231.97
+ORD-2022-00674,2022-08-27,2022-08-31,Home & Garden,Lamp,Oceania,Brisbane,Consumer,10,126.87,1215.19,4.22,202.07
+ORD-2022-00675,2022-12-21,2022-12-22,Home & Garden,Furniture,North America,Los Angeles,Corporate,8,84.08,669.2,0.52,213.7
+ORD-2022-00676,2022-01-14,2022-01-19,Clothing,Jeans,Oceania,Auckland,Home Office,6,103.0,614.19,0.61,180.83
+ORD-2022-00677,2022-06-21,2022-06-28,Food & Beverages,Tea,North America,Los Angeles,Corporate,1,20.89,18.67,10.62,0.72
+ORD-2022-00678,2022-03-20,2022-03-22,Books,Fiction Novel,Asia,Singapore,Home Office,10,11.63,114.25,1.73,22.82
+ORD-2022-00679,2022-01-06,2022-01-11,Sports,Dumbbells,South America,Lima,Consumer,2,107.56,202.92,5.67,45.96
+ORD-2022-00680,2022-12-10,2022-12-11,Food & Beverages,Juice,South America,Buenos Aires,Consumer,2,20.15,38.48,4.5,2.41
+ORD-2022-00681,2022-05-06,2022-05-12,Sports,Yoga Mat,Africa,Cairo,Corporate,1,84.08,68.8,18.16,8.07
+ORD-2022-00682,2022-01-05,2022-01-12,Clothing,Jeans,Africa,Nairobi,Corporate,6,92.3,547.38,1.16,196.5
+ORD-2022-00683,2022-03-08,2022-03-10,Electronics,Smartphone,Africa,Lagos,Consumer,8,439.81,3443.43,2.13,541.86
+ORD-2022-00684,2022-12-25,2022-12-29,Home & Garden,Kitchen Set,Europe,London,Home Office,1,79.02,70.55,10.72,19.17
+ORD-2022-00685,2022-04-27,2022-05-04,Books,Biography,Africa,Johannesburg,Consumer,3,19.27,47.44,17.91,1.62
+ORD-2022-00686,2022-12-01,2022-12-05,Food & Beverages,Juice,Oceania,Melbourne,Home Office,9,13.2,100.94,15.07,5.5
+ORD-2022-00687,2022-07-08,2022-07-10,Home & Garden,Rug,Oceania,Auckland,Consumer,4,72.48,263.35,9.17,50.85
+ORD-2022-00688,2022-11-01,2022-11-06,Books,Fiction Novel,Europe,London,Home Office,8,31.1,227.56,8.54,31.19
+ORD-2022-00689,2022-04-27,2022-05-04,Home & Garden,Furniture,Europe,Madrid,Corporate,3,227.5,567.4,16.86,24.47
+ORD-2022-00690,2022-09-04,2022-09-10,Food & Beverages,Snacks,Europe,Madrid,Corporate,3,29.45,79.49,10.04,0.96
+ORD-2022-00691,2022-06-20,2022-06-21,Home & Garden,Kitchen Set,Oceania,Auckland,Corporate,8,278.72,1904.19,14.6,339.15
+ORD-2022-00692,2022-07-06,2022-07-13,Books,Textbook,North America,Mexico City,Corporate,2,46.53,79.94,14.1,9.02
+ORD-2022-00693,2022-03-23,2022-03-30,Books,Textbook,Europe,Rome,Consumer,5,20.77,101.96,1.82,15.47
+ORD-2022-00694,2022-12-02,2022-12-03,Food & Beverages,Chocolate,Asia,Mumbai,Home Office,8,15.15,115.07,5.04,7.7
+ORD-2022-00695,2022-01-05,2022-01-11,Clothing,Dress,Europe,Paris,Corporate,6,101.07,573.43,5.44,168.73
+ORD-2022-00696,2022-10-02,2022-10-04,Home & Garden,Plant,Europe,Berlin,Corporate,9,266.76,2042.1,14.94,281.78
+ORD-2022-00697,2022-10-18,2022-10-24,Sports,Yoga Mat,South America,Bogotá,Consumer,1,52.59,43.21,17.84,1.48
+ORD-2022-00698,2022-09-02,2022-09-06,Food & Beverages,Snacks,Europe,Berlin,Home Office,10,20.42,164.85,19.25,0.78
+ORD-2022-00699,2022-12-10,2022-12-14,Home & Garden,Rug,Asia,Shanghai,Consumer,8,366.71,2847.67,2.93,576.61
+ORD-2022-00700,2022-11-02,2022-11-08,Clothing,Jacket,North America,Los Angeles,Consumer,7,20.57,122.19,15.16,20.31
+ORD-2022-00701,2022-09-12,2022-09-19,Electronics,Tablet,North America,New York,Corporate,1,926.01,756.83,18.27,8.1
+ORD-2022-00702,2022-11-29,2022-12-01,Food & Beverages,Coffee,Europe,London,Corporate,9,8.23,68.13,8.0,6.82
+ORD-2022-00703,2022-07-30,2022-08-05,Food & Beverages,Snacks,Europe,London,Home Office,10,17.2,166.76,3.06,24.45
+ORD-2022-00704,2022-10-13,2022-10-19,Home & Garden,Lamp,Africa,Johannesburg,Home Office,3,342.03,972.77,5.2,180.36
+ORD-2022-00705,2022-03-04,2022-03-08,Clothing,Sneakers,Asia,Tokyo,Consumer,2,94.33,157.77,16.37,22.38
+ORD-2022-00706,2022-08-29,2022-09-04,Clothing,Sneakers,Africa,Cairo,Consumer,1,65.14,58.94,9.52,16.18
+ORD-2022-00707,2022-08-23,2022-08-26,Sports,Tennis Racket,Europe,Paris,Consumer,8,230.7,1491.84,19.17,58.98
+ORD-2022-00708,2022-09-15,2022-09-20,Sports,Bicycle,Oceania,Sydney,Home Office,3,166.58,474.69,5.01,97.43
+ORD-2022-00709,2022-01-12,2022-01-16,Home & Garden,Rug,Asia,Shanghai,Consumer,9,59.79,524.89,2.46,163.57
+ORD-2022-00710,2022-11-30,2022-12-03,Books,Fiction Novel,Europe,Madrid,Consumer,3,40.57,111.36,8.49,17.65
+ORD-2022-00711,2022-12-23,2022-12-27,Food & Beverages,Chocolate,North America,Mexico City,Corporate,9,22.27,191.11,4.65,17.36
+ORD-2022-00712,2022-09-16,2022-09-18,Home & Garden,Furniture,Asia,Mumbai,Consumer,2,494.86,968.89,2.1,267.55
+ORD-2022-00713,2022-04-07,2022-04-09,Electronics,Camera,Asia,Shanghai,Home Office,5,618.4,3082.55,0.31,320.72
+ORD-2022-00714,2022-12-12,2022-12-15,Electronics,Laptop,Oceania,Sydney,Home Office,3,1301.15,3256.34,16.58,-167.45
+ORD-2022-00715,2022-03-26,2022-03-31,Clothing,Jeans,Asia,Dubai,Home Office,10,69.1,612.27,11.39,99.78
+ORD-2022-00716,2022-06-29,2022-07-01,Books,Cookbook,Africa,Johannesburg,Corporate,8,21.45,152.41,11.19,16.27
+ORD-2022-00717,2022-01-12,2022-01-18,Food & Beverages,Tea,Oceania,Auckland,Consumer,8,5.75,39.54,13.99,1.9
+ORD-2022-00718,2022-04-22,2022-04-28,Sports,Yoga Mat,South America,São Paulo,Corporate,2,89.89,159.27,11.41,23.17
+ORD-2022-00719,2022-01-15,2022-01-17,Books,Cookbook,Africa,Nairobi,Home Office,1,23.22,21.37,7.98,3.89
+ORD-2022-00720,2022-03-03,2022-03-04,Sports,Football,North America,Los Angeles,Corporate,5,36.74,182.5,0.65,44.21
+ORD-2022-00721,2022-08-03,2022-08-10,Electronics,Camera,Oceania,Sydney,Home Office,6,1205.64,6800.81,5.99,719.03
+ORD-2022-00722,2022-10-11,2022-10-17,Books,Fiction Novel,Africa,Johannesburg,Home Office,2,37.65,62.81,16.59,2.01
+ORD-2022-00723,2022-05-27,2022-06-03,Home & Garden,Kitchen Set,Oceania,Sydney,Home Office,8,138.84,1090.93,1.78,278.7
+ORD-2022-00724,2022-05-31,2022-06-05,Electronics,Laptop,Africa,Nairobi,Corporate,9,258.88,2022.27,13.2,32.51
+ORD-2022-00725,2022-12-16,2022-12-23,Electronics,Tablet,Africa,Cairo,Corporate,6,1367.31,7396.31,9.84,375.56
+ORD-2022-00726,2022-07-07,2022-07-11,Books,Fiction Novel,Asia,Singapore,Home Office,2,30.08,56.95,5.34,9.2
+ORD-2022-00727,2022-09-23,2022-09-30,Electronics,Headphones,North America,New York,Home Office,4,232.69,914.0,1.8,156.6
+ORD-2022-00728,2022-09-08,2022-09-12,Home & Garden,Kitchen Set,Asia,Shanghai,Corporate,5,304.64,1384.61,9.1,167.81
+ORD-2022-00729,2022-07-12,2022-07-17,Clothing,T-Shirt,Oceania,Sydney,Consumer,1,147.19,128.04,13.01,37.24
+ORD-2022-00730,2022-10-08,2022-10-09,Food & Beverages,Snacks,Africa,Lagos,Corporate,3,6.9,18.39,11.17,1.29
+ORD-2022-00731,2022-02-24,2022-02-28,Clothing,Sneakers,Africa,Lagos,Home Office,6,74.86,436.33,2.86,134.84
+ORD-2022-00732,2022-07-16,2022-07-18,Books,Biography,Oceania,Melbourne,Consumer,3,12.5,37.05,1.17,6.62
+ORD-2022-00733,2022-11-16,2022-11-20,Clothing,Jeans,North America,New York,Corporate,3,78.7,224.34,4.99,52.55
+ORD-2022-00734,2022-05-17,2022-05-22,Home & Garden,Rug,North America,Toronto,Home Office,9,143.86,1116.24,13.78,143.4
+ORD-2022-00735,2022-01-20,2022-01-23,Books,Fiction Novel,Asia,Mumbai,Consumer,9,35.36,294.34,7.51,42.92
+ORD-2022-00736,2022-03-07,2022-03-14,Clothing,Sneakers,Africa,Lagos,Home Office,9,75.79,649.36,4.8,222.47
+ORD-2022-00737,2022-02-04,2022-02-11,Electronics,Headphones,Oceania,Auckland,Corporate,2,1440.35,2585.91,10.23,204.91
+ORD-2022-00738,2022-09-28,2022-10-01,Home & Garden,Plant,South America,Buenos Aires,Corporate,7,484.6,3163.16,6.75,666.71
+ORD-2022-00739,2022-12-29,2023-01-04,Sports,Dumbbells,Asia,Tokyo,Consumer,10,34.71,329.81,4.97,85.09
+ORD-2022-00740,2022-09-01,2022-09-08,Clothing,Dress,Africa,Casablanca,Corporate,9,61.2,529.75,3.82,161.02
+ORD-2022-00741,2022-12-31,2023-01-01,Clothing,Jacket,North America,Toronto,Consumer,3,129.54,348.77,10.25,101.62
+ORD-2022-00742,2022-06-29,2022-07-01,Electronics,Headphones,Europe,Paris,Home Office,7,393.42,2466.51,10.44,80.25
+ORD-2022-00743,2022-11-11,2022-11-16,Books,Magazine,Asia,Shanghai,Home Office,6,40.75,237.85,2.72,48.39
+ORD-2022-00744,2022-09-25,2022-10-01,Sports,Football,Asia,Tokyo,Corporate,1,276.51,265.96,3.81,61.32
+ORD-2022-00745,2022-03-22,2022-03-23,Electronics,Tablet,Africa,Nairobi,Consumer,4,1289.93,5036.35,2.39,497.36
+ORD-2022-00746,2022-11-15,2022-11-21,Electronics,Camera,Oceania,Brisbane,Corporate,9,1497.28,13267.17,1.55,1624.07
+ORD-2022-00747,2022-04-15,2022-04-18,Food & Beverages,Coffee,Europe,Madrid,Consumer,9,19.94,149.95,16.44,-3.86
+ORD-2022-00748,2022-07-29,2022-08-02,Electronics,Camera,South America,Bogotá,Home Office,5,235.66,994.23,15.62,51.14
+ORD-2022-00749,2022-04-18,2022-04-24,Sports,Football,Oceania,Auckland,Corporate,7,87.09,523.45,14.13,57.94
+ORD-2022-00750,2022-10-02,2022-10-06,Clothing,Dress,South America,Lima,Corporate,6,120.29,623.35,13.63,162.22
+ORD-2022-00751,2022-10-11,2022-10-14,Sports,Yoga Mat,South America,Bogotá,Consumer,10,146.26,1423.95,2.64,394.43
+ORD-2022-00752,2022-12-16,2022-12-17,Food & Beverages,Coffee,North America,Los Angeles,Corporate,8,19.51,143.43,8.08,3.2
+ORD-2022-00753,2022-06-14,2022-06-17,Sports,Dumbbells,Europe,Paris,Consumer,6,40.45,220.24,9.26,27.23
+ORD-2022-00754,2022-05-24,2022-05-27,Books,Textbook,South America,Bogotá,Home Office,2,49.71,84.28,15.23,5.71
+ORD-2022-00755,2022-07-07,2022-07-10,Food & Beverages,Juice,Asia,Tokyo,Home Office,8,12.49,95.97,3.96,8.43
+ORD-2022-00756,2022-12-31,2023-01-06,Home & Garden,Lamp,Asia,Dubai,Home Office,10,74.85,726.36,2.96,182.21
+ORD-2022-00757,2022-03-12,2022-03-14,Clothing,T-Shirt,Asia,Dubai,Home Office,1,63.46,52.64,17.06,12.15
+ORD-2022-00758,2022-04-23,2022-04-24,Food & Beverages,Snacks,North America,Toronto,Corporate,8,9.56,64.93,15.08,-1.21
+ORD-2022-00759,2022-05-24,2022-05-30,Clothing,Dress,North America,New York,Corporate,2,65.83,122.4,7.03,36.96
+ORD-2022-00760,2022-02-27,2022-03-06,Home & Garden,Rug,Africa,Cairo,Home Office,4,412.03,1570.04,4.74,378.54
+ORD-2022-00761,2022-04-30,2022-05-07,Food & Beverages,Juice,Asia,Singapore,Corporate,9,29.27,234.09,11.13,3.89
+ORD-2022-00762,2022-05-07,2022-05-08,Food & Beverages,Snacks,Europe,London,Consumer,10,22.01,192.72,12.42,4.89
+ORD-2022-00763,2022-06-28,2022-07-01,Clothing,T-Shirt,Africa,Lagos,Consumer,3,98.5,245.33,16.98,56.35
+ORD-2022-00764,2022-08-18,2022-08-22,Electronics,Laptop,Asia,Shanghai,Corporate,10,1356.78,12896.09,4.95,1270.6
+ORD-2022-00765,2022-04-24,2022-04-30,Home & Garden,Rug,North America,Los Angeles,Consumer,6,412.46,2225.3,10.08,475.42
+ORD-2022-00766,2022-04-03,2022-04-09,Clothing,Jeans,Europe,Paris,Consumer,8,147.82,1092.57,7.61,380.77
+ORD-2022-00767,2022-11-12,2022-11-17,Home & Garden,Kitchen Set,Oceania,Sydney,Home Office,3,310.13,891.75,4.15,215.19
+ORD-2022-00768,2022-05-06,2022-05-12,Books,Magazine,Oceania,Brisbane,Corporate,5,23.44,109.69,6.41,11.85
+ORD-2022-00769,2022-11-04,2022-11-08,Clothing,Jeans,Africa,Johannesburg,Consumer,9,103.93,764.35,18.28,136.76
+ORD-2022-00770,2022-05-04,2022-05-07,Books,Textbook,Asia,Shanghai,Home Office,5,20.32,94.97,6.5,13.76
+ORD-2022-00771,2022-09-22,2022-09-24,Food & Beverages,Tea,North America,Toronto,Corporate,2,9.27,16.22,12.48,-0.08
+ORD-2022-00772,2022-05-15,2022-05-16,Electronics,Laptop,Europe,Paris,Consumer,4,938.97,3131.43,16.63,82.71
+ORD-2022-00773,2022-07-31,2022-08-02,Food & Beverages,Snacks,Africa,Lagos,Home Office,4,25.93,95.01,8.41,4.1
+ORD-2022-00774,2022-12-17,2022-12-23,Clothing,Jacket,North America,Los Angeles,Home Office,10,125.05,1031.06,17.55,123.33
+ORD-2022-00775,2022-07-31,2022-08-04,Food & Beverages,Tea,Oceania,Auckland,Consumer,7,12.35,80.34,7.03,2.7
+ORD-2022-00776,2022-11-30,2022-12-05,Clothing,Jeans,Oceania,Perth,Home Office,7,91.63,606.75,5.4,177.78
+ORD-2022-00777,2022-10-09,2022-10-11,Clothing,T-Shirt,Africa,Lagos,Consumer,5,117.46,546.75,6.91,111.05
+ORD-2022-00778,2022-06-28,2022-07-01,Electronics,Headphones,North America,Toronto,Home Office,10,1079.7,9705.8,10.11,339.03
+ORD-2022-00779,2022-04-06,2022-04-10,Home & Garden,Lamp,South America,Santiago,Consumer,9,340.06,2455.22,19.78,413.45
+ORD-2022-00780,2022-07-04,2022-07-10,Home & Garden,Lamp,Africa,Johannesburg,Consumer,6,473.12,2431.44,14.35,300.69
+ORD-2022-00781,2022-03-31,2022-04-03,Sports,Dumbbells,Europe,London,Home Office,4,207.74,685.27,17.53,45.59
+ORD-2022-00782,2022-03-26,2022-04-01,Electronics,Smartphone,Europe,Berlin,Consumer,10,435.65,3789.4,13.02,191.66
+ORD-2022-00783,2022-01-18,2022-01-25,Food & Beverages,Chocolate,North America,New York,Home Office,4,24.83,87.95,11.46,3.19
+ORD-2022-00784,2022-12-11,2022-12-12,Home & Garden,Kitchen Set,Africa,Lagos,Home Office,8,269.55,1910.21,11.42,499.92
+ORD-2022-00785,2022-04-29,2022-05-03,Books,Biography,Asia,Dubai,Home Office,1,26.55,23.73,10.61,1.65
+ORD-2022-00786,2022-12-03,2022-12-04,Home & Garden,Furniture,Asia,Mumbai,Consumer,5,429.01,2142.89,0.1,481.23
+ORD-2022-00787,2022-05-27,2022-06-02,Books,Cookbook,Africa,Casablanca,Consumer,6,33.23,162.54,18.47,7.95
+ORD-2022-00788,2022-01-10,2022-01-17,Food & Beverages,Coffee,Oceania,Perth,Consumer,4,21.38,75.0,12.31,-1.75
+ORD-2022-00789,2022-02-14,2022-02-17,Home & Garden,Plant,Asia,Shanghai,Consumer,4,389.34,1526.62,1.97,340.18
+ORD-2022-00790,2022-09-12,2022-09-13,Electronics,Tablet,Asia,Shanghai,Consumer,5,1473.19,6588.29,10.56,536.52
+ORD-2022-00791,2022-12-10,2022-12-16,Books,Cookbook,Asia,Mumbai,Corporate,4,26.92,91.31,15.19,9.94
+ORD-2022-00792,2022-10-10,2022-10-11,Home & Garden,Furniture,South America,São Paulo,Consumer,10,338.51,3017.93,10.85,674.98
+ORD-2022-00793,2022-11-13,2022-11-20,Home & Garden,Lamp,Africa,Nairobi,Corporate,2,272.99,544.06,0.35,135.4
+ORD-2022-00794,2022-02-15,2022-02-17,Clothing,Dress,Asia,Tokyo,Home Office,6,29.24,147.21,16.09,18.73
+ORD-2022-00795,2022-01-15,2022-01-21,Clothing,T-Shirt,Africa,Nairobi,Consumer,6,88.76,441.7,17.06,43.83
+ORD-2022-00796,2022-01-12,2022-01-19,Food & Beverages,Tea,Oceania,Auckland,Corporate,4,11.16,37.32,16.37,1.07
+ORD-2022-00797,2022-10-31,2022-11-04,Sports,Tennis Racket,Asia,Tokyo,Home Office,2,118.1,231.91,1.81,56.27
+ORD-2022-00798,2022-06-28,2022-06-30,Books,Cookbook,Africa,Casablanca,Corporate,10,48.66,419.9,13.7,11.52
+ORD-2022-00799,2022-05-16,2022-05-20,Clothing,Sneakers,North America,Mexico City,Corporate,6,90.58,512.75,5.66,174.66
+ORD-2022-00800,2022-05-13,2022-05-20,Electronics,Camera,North America,Los Angeles,Home Office,6,1465.1,8109.67,7.75,1026.77
+ORD-2022-00801,2022-12-08,2022-12-14,Food & Beverages,Chocolate,Europe,London,Corporate,8,12.03,82.35,14.44,1.44
+ORD-2022-00802,2022-11-13,2022-11-14,Food & Beverages,Tea,Africa,Cairo,Home Office,3,23.25,58.23,16.52,-4.46
+ORD-2022-00803,2022-02-27,2022-03-02,Clothing,Sneakers,Europe,London,Consumer,8,34.68,261.26,5.84,54.25
+ORD-2022-00804,2022-09-15,2022-09-21,Sports,Bicycle,Oceania,Brisbane,Corporate,3,124.88,349.51,6.71,64.84
+ORD-2022-00805,2022-04-04,2022-04-07,Clothing,T-Shirt,South America,Lima,Consumer,3,48.61,120.3,17.51,22.63
+ORD-2022-00806,2022-11-13,2022-11-17,Electronics,Laptop,North America,Los Angeles,Home Office,9,274.7,2456.43,0.64,349.55
+ORD-2022-00807,2022-12-17,2022-12-22,Sports,Dumbbells,South America,Lima,Corporate,6,191.69,1029.06,10.53,122.88
+ORD-2022-00808,2022-02-26,2022-03-01,Books,Textbook,Asia,Mumbai,Corporate,1,11.95,10.89,8.87,1.86
+ORD-2022-00809,2022-12-17,2022-12-20,Sports,Dumbbells,South America,Lima,Home Office,5,204.73,995.08,2.79,277.41
+ORD-2022-00810,2022-05-18,2022-05-21,Clothing,Jacket,Europe,Madrid,Home Office,1,134.74,114.74,14.84,29.16
+ORD-2022-00811,2022-04-02,2022-04-09,Sports,Dumbbells,Africa,Casablanca,Home Office,2,190.47,354.74,6.88,53.73
+ORD-2022-00812,2022-12-07,2022-12-10,Sports,Tennis Racket,North America,Toronto,Corporate,7,85.11,532.73,10.58,113.85
+ORD-2022-00813,2022-10-27,2022-10-31,Sports,Bicycle,Europe,Rome,Home Office,10,82.01,707.83,13.69,91.45
+ORD-2022-00814,2022-08-02,2022-08-09,Sports,Yoga Mat,Africa,Lagos,Home Office,9,108.21,832.81,14.48,80.23
+ORD-2022-00815,2022-01-24,2022-01-27,Sports,Tennis Racket,North America,New York,Consumer,4,131.28,448.82,14.53,72.83
+ORD-2022-00816,2022-07-06,2022-07-13,Electronics,Smartphone,Asia,Dubai,Corporate,9,1113.09,8418.72,15.96,-7.61
+ORD-2022-00817,2022-12-09,2022-12-15,Sports,Football,Asia,Mumbai,Corporate,1,233.93,197.2,15.7,21.48
+ORD-2022-00818,2022-11-12,2022-11-14,Sports,Dumbbells,North America,Mexico City,Consumer,3,51.73,133.57,13.93,18.56
+ORD-2022-00819,2022-11-23,2022-11-29,Sports,Tennis Racket,Oceania,Melbourne,Corporate,7,187.41,1258.92,4.04,323.6
+ORD-2022-00820,2022-01-24,2022-01-25,Books,Magazine,Asia,Dubai,Consumer,1,15.4,14.65,4.82,1.8
+ORD-2022-00821,2022-05-03,2022-05-09,Books,Fiction Novel,South America,Buenos Aires,Consumer,10,31.64,306.86,3.0,48.99
+ORD-2022-00822,2022-05-15,2022-05-16,Home & Garden,Plant,South America,Buenos Aires,Home Office,1,158.33,152.03,3.98,30.45
+ORD-2022-00823,2022-02-14,2022-02-17,Clothing,Jeans,Asia,Tokyo,Consumer,2,70.01,132.09,5.67,40.49
+ORD-2022-00824,2022-01-16,2022-01-17,Electronics,Headphones,Europe,Madrid,Corporate,9,773.06,5656.63,18.7,-145.93
+ORD-2022-00825,2022-07-13,2022-07-17,Sports,Bicycle,Africa,Johannesburg,Consumer,9,199.26,1711.91,4.54,326.23
+ORD-2022-00826,2022-04-17,2022-04-20,Food & Beverages,Tea,North America,Chicago,Corporate,6,18.31,90.23,17.88,-4.56
+ORD-2022-00827,2022-06-10,2022-06-12,Books,Textbook,Africa,Johannesburg,Home Office,6,43.16,247.45,4.45,47.04
+ORD-2022-00828,2022-03-08,2022-03-11,Books,Biography,Oceania,Sydney,Consumer,1,44.27,36.83,16.82,1.66
+ORD-2022-00829,2022-07-17,2022-07-20,Sports,Tennis Racket,Africa,Nairobi,Home Office,4,162.68,648.45,0.35,144.1
+ORD-2022-00830,2022-06-14,2022-06-18,Clothing,Jacket,Africa,Casablanca,Corporate,3,87.3,246.63,5.84,88.36
+ORD-2022-00831,2022-12-03,2022-12-10,Books,Magazine,Asia,Mumbai,Corporate,10,25.77,246.04,4.51,47.36
+ORD-2022-00832,2022-10-04,2022-10-08,Books,Cookbook,Europe,London,Corporate,10,45.78,403.44,11.87,16.43
+ORD-2022-00833,2022-07-30,2022-07-31,Clothing,Jeans,Oceania,Melbourne,Home Office,6,127.95,704.89,8.18,189.66
+ORD-2022-00834,2022-11-06,2022-11-10,Books,Textbook,Africa,Cairo,Consumer,2,39.67,69.64,12.23,4.27
+ORD-2022-00835,2022-02-21,2022-02-24,Food & Beverages,Tea,North America,Mexico City,Home Office,6,21.53,120.91,6.42,15.74
+ORD-2022-00836,2022-03-30,2022-04-06,Books,Magazine,Europe,Madrid,Consumer,8,32.18,218.01,15.33,19.24
+ORD-2022-00837,2022-08-15,2022-08-16,Electronics,Tablet,Oceania,Sydney,Corporate,7,561.65,3607.43,8.24,297.38
+ORD-2022-00838,2022-02-17,2022-02-18,Sports,Dumbbells,Asia,Tokyo,Corporate,3,143.81,380.38,11.84,73.09
+ORD-2022-00839,2022-05-21,2022-05-22,Home & Garden,Kitchen Set,Europe,Paris,Home Office,2,363.0,704.05,3.02,130.9
+ORD-2022-00840,2022-01-13,2022-01-19,Food & Beverages,Snacks,Oceania,Auckland,Corporate,7,24.23,168.78,0.49,24.58
+ORD-2022-00841,2022-12-10,2022-12-15,Sports,Football,Oceania,Melbourne,Consumer,10,106.58,986.48,7.44,147.45
+ORD-2022-00842,2022-08-11,2022-08-16,Books,Magazine,North America,Mexico City,Consumer,4,19.6,67.38,14.05,4.04
+ORD-2022-00843,2022-06-28,2022-07-02,Electronics,Camera,Europe,Berlin,Corporate,1,947.26,789.11,16.7,-20.25
+ORD-2022-00844,2022-01-04,2022-01-06,Food & Beverages,Snacks,South America,Lima,Corporate,1,28.68,27.71,3.35,3.66
+ORD-2022-00845,2022-08-23,2022-08-26,Sports,Football,North America,Chicago,Corporate,8,256.72,1972.75,3.94,362.32
+ORD-2022-00846,2022-07-09,2022-07-16,Sports,Football,South America,Buenos Aires,Consumer,6,219.29,1179.83,10.33,233.59
+ORD-2022-00847,2022-01-24,2022-01-25,Food & Beverages,Coffee,Europe,Madrid,Corporate,10,25.55,223.69,12.44,10.47
+ORD-2022-00848,2022-04-23,2022-04-30,Books,Textbook,Asia,Mumbai,Home Office,8,27.82,207.39,6.82,27.52
+ORD-2022-00849,2022-09-20,2022-09-27,Clothing,T-Shirt,Europe,Berlin,Consumer,9,130.09,1055.06,9.89,227.72
+ORD-2022-00850,2022-11-04,2022-11-05,Home & Garden,Rug,Africa,Johannesburg,Home Office,9,226.87,1671.67,18.13,254.37
+ORD-2022-00851,2022-03-17,2022-03-22,Sports,Football,Africa,Cairo,Corporate,10,267.45,2658.63,0.59,750.14
+ORD-2022-00852,2022-10-19,2022-10-23,Books,Textbook,North America,New York,Corporate,9,30.8,235.2,15.14,6.53
+ORD-2022-00853,2022-04-03,2022-04-07,Electronics,Smartphone,South America,Bogotá,Consumer,1,780.6,627.24,19.65,-44.87
+ORD-2022-00854,2022-10-18,2022-10-19,Food & Beverages,Chocolate,Africa,Cairo,Consumer,8,22.71,150.9,16.94,-11.39
+ORD-2022-00855,2022-08-02,2022-08-03,Books,Biography,Asia,Dubai,Corporate,3,27.5,80.46,2.48,17.71
+ORD-2022-00856,2022-01-24,2022-01-31,Books,Fiction Novel,Europe,Berlin,Consumer,4,25.51,82.27,19.39,0.1
+ORD-2022-00857,2022-07-21,2022-07-26,Home & Garden,Furniture,Africa,Johannesburg,Corporate,2,263.26,522.43,0.78,130.92
+ORD-2022-00858,2022-02-06,2022-02-12,Food & Beverages,Tea,Asia,Singapore,Home Office,7,23.14,134.64,16.88,2.48
+ORD-2022-00859,2022-09-06,2022-09-09,Home & Garden,Furniture,South America,Bogotá,Consumer,2,255.12,439.9,13.78,44.67
+ORD-2022-00860,2022-01-21,2022-01-27,Sports,Bicycle,Asia,Mumbai,Consumer,9,98.88,814.48,8.48,149.21
+ORD-2022-00861,2022-10-06,2022-10-12,Electronics,Laptop,Oceania,Brisbane,Corporate,8,480.35,3789.61,1.38,453.03
+ORD-2022-00862,2022-07-13,2022-07-16,Sports,Yoga Mat,Asia,Shanghai,Home Office,10,178.52,1709.75,4.23,289.27
+ORD-2022-00863,2022-12-25,2022-12-29,Electronics,Laptop,Asia,Singapore,Consumer,10,1225.93,10754.65,12.27,-21.38
+ORD-2022-00864,2022-09-15,2022-09-16,Food & Beverages,Chocolate,North America,Los Angeles,Corporate,8,18.16,117.63,19.04,-8.04
+ORD-2022-00865,2022-07-21,2022-07-22,Electronics,Camera,Oceania,Sydney,Corporate,8,240.68,1689.06,12.27,90.67
+ORD-2022-00866,2022-07-30,2022-08-05,Clothing,Sneakers,Oceania,Sydney,Consumer,8,60.87,443.61,8.91,84.41
+ORD-2022-00867,2022-03-01,2022-03-08,Home & Garden,Plant,North America,Chicago,Consumer,7,319.62,2176.01,2.74,576.19
+ORD-2022-00868,2022-03-11,2022-03-15,Electronics,Headphones,Africa,Casablanca,Home Office,1,1188.82,1057.91,11.01,105.6
+ORD-2022-00869,2022-10-19,2022-10-21,Books,Textbook,Europe,London,Home Office,10,28.33,229.93,18.83,5.62
+ORD-2022-00870,2022-05-02,2022-05-05,Home & Garden,Rug,Africa,Cairo,Consumer,2,157.44,301.61,4.22,56.52
+ORD-2022-00871,2022-08-09,2022-08-13,Clothing,Dress,South America,Buenos Aires,Consumer,10,83.71,769.22,8.11,182.78
+ORD-2022-00872,2022-04-25,2022-04-26,Books,Textbook,North America,New York,Consumer,8,24.46,159.45,18.51,0.22
+ORD-2022-00873,2022-12-04,2022-12-10,Food & Beverages,Snacks,Oceania,Auckland,Consumer,6,29.11,144.06,17.53,-11.64
+ORD-2022-00874,2022-04-12,2022-04-19,Food & Beverages,Chocolate,South America,Lima,Corporate,6,7.37,36.08,18.38,-1.0
+ORD-2022-00875,2022-04-16,2022-04-23,Food & Beverages,Tea,Africa,Lagos,Consumer,4,17.37,60.66,12.68,4.73
+ORD-2022-00876,2022-03-23,2022-03-24,Books,Magazine,Oceania,Brisbane,Consumer,5,27.9,124.28,10.91,12.42
+ORD-2022-00877,2022-08-07,2022-08-14,Sports,Bicycle,Europe,Rome,Corporate,4,30.03,107.09,10.85,16.01
+ORD-2022-00878,2022-07-23,2022-07-30,Clothing,Dress,North America,Chicago,Consumer,8,69.31,549.17,0.95,141.2
+ORD-2022-00879,2022-05-17,2022-05-24,Food & Beverages,Snacks,South America,São Paulo,Corporate,5,8.88,40.8,8.12,4.62
+ORD-2022-00880,2022-02-16,2022-02-17,Clothing,Jeans,South America,São Paulo,Home Office,5,23.49,108.81,7.36,22.38
+ORD-2022-00881,2022-02-21,2022-02-24,Clothing,Sneakers,Oceania,Auckland,Home Office,6,111.81,639.68,4.65,236.22
+ORD-2022-00882,2022-01-28,2022-02-03,Sports,Yoga Mat,Africa,Johannesburg,Consumer,8,31.21,205.98,17.5,19.24
+ORD-2022-00883,2022-07-11,2022-07-12,Books,Textbook,Oceania,Sydney,Consumer,8,19.05,126.9,16.73,2.23
+ORD-2022-00884,2022-01-17,2022-01-22,Home & Garden,Plant,Oceania,Brisbane,Home Office,7,476.71,2824.64,15.35,453.91
+ORD-2022-00885,2022-05-09,2022-05-10,Electronics,Smartphone,Europe,Berlin,Consumer,8,1371.61,10264.01,6.46,517.19
+ORD-2022-00886,2022-05-12,2022-05-15,Sports,Football,South America,Santiago,Corporate,6,96.78,487.25,16.09,56.81
+ORD-2022-00887,2022-08-14,2022-08-19,Sports,Bicycle,Europe,London,Home Office,4,93.59,331.31,11.5,36.43
+ORD-2022-00888,2022-03-05,2022-03-12,Home & Garden,Plant,Asia,Mumbai,Corporate,10,253.05,2075.25,17.99,253.68
+ORD-2022-00889,2022-09-06,2022-09-08,Home & Garden,Kitchen Set,Europe,Berlin,Home Office,10,413.21,3680.52,10.93,969.89
+ORD-2022-00890,2022-10-27,2022-10-30,Home & Garden,Furniture,Africa,Casablanca,Corporate,1,404.87,382.22,5.6,70.95
+ORD-2022-00891,2022-05-28,2022-05-31,Clothing,T-Shirt,Oceania,Brisbane,Corporate,1,100.5,89.07,11.37,20.49
+ORD-2022-00892,2022-11-12,2022-11-16,Electronics,Laptop,Europe,Rome,Corporate,7,585.5,3916.61,4.44,536.1
+ORD-2022-00893,2022-03-02,2022-03-03,Home & Garden,Rug,Oceania,Perth,Home Office,6,481.18,2383.16,17.45,429.31
+ORD-2022-00894,2022-02-02,2022-02-03,Sports,Bicycle,Oceania,Auckland,Consumer,3,171.85,501.08,2.8,93.49
+ORD-2022-00895,2022-01-22,2022-01-26,Clothing,Dress,Africa,Johannesburg,Consumer,9,43.99,347.99,12.11,79.67
+ORD-2022-00896,2022-01-24,2022-01-26,Home & Garden,Kitchen Set,Oceania,Perth,Corporate,5,425.67,1966.66,7.6,460.82
+ORD-2022-00897,2022-07-23,2022-07-26,Books,Biography,Asia,Tokyo,Consumer,1,10.34,8.66,16.31,0.68
+ORD-2022-00898,2022-11-02,2022-11-08,Books,Magazine,Asia,Tokyo,Home Office,1,49.45,49.4,0.09,7.95
+ORD-2022-00899,2022-08-10,2022-08-13,Electronics,Tablet,Oceania,Auckland,Consumer,9,1310.87,11025.28,6.55,421.08
+ORD-2022-00900,2022-09-03,2022-09-08,Clothing,T-Shirt,North America,Mexico City,Corporate,5,56.13,226.31,19.37,24.07
+ORD-2022-00901,2022-05-05,2022-05-07,Home & Garden,Lamp,North America,Los Angeles,Consumer,3,406.31,1140.59,6.43,260.39
+ORD-2022-00902,2022-01-14,2022-01-19,Sports,Yoga Mat,North America,Mexico City,Consumer,4,163.68,549.0,16.15,80.31
+ORD-2022-00903,2022-01-31,2022-02-06,Books,Biography,Europe,Madrid,Home Office,1,26.13,23.3,10.82,1.99
+ORD-2022-00904,2022-02-20,2022-02-27,Food & Beverages,Juice,Africa,Lagos,Corporate,7,10.98,73.61,4.24,5.93
+ORD-2022-00905,2022-07-16,2022-07-18,Clothing,Jacket,North America,Toronto,Corporate,1,136.34,130.07,4.6,43.05
+ORD-2022-00906,2022-09-02,2022-09-03,Books,Magazine,Europe,Berlin,Home Office,6,37.39,187.16,16.56,15.78
+ORD-2022-00907,2022-02-23,2022-02-25,Electronics,Laptop,North America,Chicago,Consumer,1,447.12,368.42,17.6,-8.54
+ORD-2022-00908,2022-07-30,2022-08-02,Books,Fiction Novel,Europe,Berlin,Consumer,8,40.74,313.67,3.76,51.92
+ORD-2022-00909,2022-02-14,2022-02-19,Sports,Yoga Mat,Oceania,Brisbane,Home Office,10,186.12,1813.14,2.58,403.73
+ORD-2022-00910,2022-01-14,2022-01-15,Food & Beverages,Snacks,Asia,Mumbai,Consumer,6,19.73,117.77,0.52,15.83
+ORD-2022-00911,2022-01-08,2022-01-14,Sports,Yoga Mat,Asia,Mumbai,Consumer,4,244.47,928.9,5.01,156.39
+ORD-2022-00912,2022-03-06,2022-03-12,Home & Garden,Kitchen Set,Asia,Singapore,Consumer,9,203.91,1720.05,6.27,423.35
+ORD-2022-00913,2022-03-30,2022-04-06,Sports,Football,Europe,London,Corporate,4,251.35,995.29,1.01,192.47
+ORD-2022-00914,2022-10-15,2022-10-19,Sports,Yoga Mat,Africa,Cairo,Consumer,8,160.5,1210.24,5.74,207.68
+ORD-2022-00915,2022-01-06,2022-01-09,Books,Biography,Oceania,Perth,Corporate,8,26.88,198.39,7.75,16.56
+ORD-2022-00916,2022-12-25,2022-12-31,Clothing,Jacket,Oceania,Brisbane,Home Office,3,136.27,347.8,14.92,95.88
+ORD-2022-00917,2022-08-19,2022-08-23,Sports,Yoga Mat,Africa,Johannesburg,Consumer,4,242.89,880.67,9.35,165.41
+ORD-2022-00918,2022-08-07,2022-08-12,Electronics,Smartphone,Asia,Dubai,Consumer,9,1425.83,12098.68,5.72,1181.75
+ORD-2022-00919,2022-10-09,2022-10-10,Electronics,Tablet,North America,Mexico City,Home Office,7,274.81,1563.64,18.72,-46.7
+ORD-2022-00920,2022-02-05,2022-02-10,Clothing,T-Shirt,South America,Buenos Aires,Consumer,9,68.56,498.95,19.14,45.16
+ORD-2022-00921,2022-09-08,2022-09-11,Electronics,Laptop,Asia,Shanghai,Corporate,4,961.3,3425.05,10.93,152.04
+ORD-2022-00922,2022-08-09,2022-08-10,Clothing,T-Shirt,Africa,Johannesburg,Corporate,4,58.58,190.94,18.51,15.68
+ORD-2022-00923,2022-12-01,2022-12-07,Clothing,Jacket,Oceania,Melbourne,Corporate,10,50.74,481.11,5.19,119.76
+ORD-2022-00924,2022-10-23,2022-10-26,Food & Beverages,Snacks,North America,New York,Corporate,10,8.0,77.57,3.07,9.87
+ORD-2022-00925,2022-11-02,2022-11-04,Clothing,Jacket,North America,Toronto,Consumer,7,56.48,336.45,14.9,92.52
+ORD-2022-00926,2022-10-26,2022-10-29,Food & Beverages,Tea,Europe,Paris,Corporate,5,12.31,56.02,8.97,6.55
+ORD-2022-00927,2022-10-10,2022-10-13,Sports,Bicycle,Europe,Rome,Home Office,1,170.19,164.72,3.21,31.1
+ORD-2022-00928,2022-08-02,2022-08-04,Electronics,Laptop,Africa,Johannesburg,Corporate,6,1026.32,5021.21,18.46,-517.23
+ORD-2022-00929,2022-05-21,2022-05-23,Sports,Dumbbells,Europe,Berlin,Home Office,9,229.28,1933.14,6.32,328.11
+ORD-2022-00930,2022-10-19,2022-10-20,Food & Beverages,Coffee,North America,Toronto,Consumer,7,19.46,117.84,13.49,1.75
+ORD-2022-00931,2022-09-26,2022-09-27,Sports,Bicycle,South America,São Paulo,Consumer,4,236.49,813.35,14.02,71.93
+ORD-2022-00932,2022-10-31,2022-11-06,Books,Magazine,Africa,Cairo,Home Office,4,43.67,164.56,5.8,17.12
+ORD-2022-00933,2022-07-07,2022-07-12,Home & Garden,Furniture,Africa,Casablanca,Consumer,6,263.53,1454.33,8.02,326.04
+ORD-2022-00934,2022-08-25,2022-08-31,Sports,Tennis Racket,South America,Buenos Aires,Corporate,2,265.18,483.37,8.86,75.11
+ORD-2022-00935,2022-05-11,2022-05-18,Books,Fiction Novel,Asia,Singapore,Consumer,3,11.05,30.38,8.37,2.91
+ORD-2022-00936,2022-12-21,2022-12-25,Food & Beverages,Coffee,South America,Buenos Aires,Corporate,5,27.75,138.21,0.4,23.14
+ORD-2022-00937,2022-08-30,2022-09-06,Books,Fiction Novel,Africa,Johannesburg,Corporate,5,32.87,145.36,11.56,7.55
+ORD-2022-00938,2022-11-02,2022-11-07,Clothing,Jeans,Asia,Singapore,Consumer,1,59.23,53.76,9.23,10.21
+ORD-2022-00939,2022-07-10,2022-07-16,Books,Textbook,Asia,Tokyo,Home Office,3,44.9,132.55,1.59,21.72
+ORD-2022-00940,2022-05-24,2022-05-25,Home & Garden,Plant,Europe,London,Home Office,2,445.26,834.24,6.32,196.53
+ORD-2022-00941,2022-07-27,2022-07-28,Clothing,T-Shirt,South America,Buenos Aires,Home Office,5,42.1,168.61,19.91,21.35
+ORD-2022-00942,2022-10-30,2022-11-06,Home & Garden,Plant,Oceania,Sydney,Corporate,1,493.53,471.43,4.48,144.6
+ORD-2022-00943,2022-10-30,2022-11-06,Clothing,T-Shirt,South America,Buenos Aires,Home Office,4,49.14,169.19,13.93,46.15
+ORD-2022-00944,2022-05-21,2022-05-28,Clothing,T-Shirt,Europe,Berlin,Home Office,4,134.68,511.89,4.98,134.03
+ORD-2022-00945,2022-06-14,2022-06-16,Books,Textbook,Asia,Singapore,Consumer,10,36.85,368.47,0.02,79.1
+ORD-2022-00946,2022-01-15,2022-01-19,Home & Garden,Furniture,Africa,Cairo,Home Office,8,383.84,2580.72,15.96,462.74
+ORD-2022-00947,2022-03-08,2022-03-10,Books,Textbook,Asia,Dubai,Consumer,5,25.14,114.58,8.85,7.78
+ORD-2022-00948,2022-06-06,2022-06-11,Home & Garden,Furniture,Africa,Lagos,Consumer,7,108.5,725.45,4.48,153.92
+ORD-2022-00949,2022-07-24,2022-07-26,Clothing,T-Shirt,Europe,Paris,Corporate,5,101.94,491.0,3.67,179.63
+ORD-2022-00950,2022-11-13,2022-11-20,Books,Biography,Africa,Nairobi,Corporate,1,10.37,10.07,2.85,1.42
+ORD-2022-00951,2022-08-07,2022-08-14,Sports,Tennis Racket,Africa,Cairo,Corporate,6,226.08,1279.03,5.71,242.21
+ORD-2022-00952,2022-01-19,2022-01-22,Books,Biography,South America,Bogotá,Home Office,7,11.44,67.16,16.17,1.76
+ORD-2022-00953,2022-02-16,2022-02-19,Home & Garden,Furniture,Europe,Paris,Corporate,5,434.28,2103.86,3.11,427.43
+ORD-2022-00954,2022-08-08,2022-08-13,Home & Garden,Plant,North America,Los Angeles,Consumer,6,361.62,2004.22,7.63,542.89
+ORD-2022-00955,2022-04-25,2022-04-26,Food & Beverages,Juice,Africa,Lagos,Home Office,3,12.68,31.25,17.86,-0.54
+ORD-2022-00956,2022-02-25,2022-02-28,Electronics,Camera,Asia,Shanghai,Corporate,9,1004.18,7474.97,17.29,-642.72
+ORD-2022-00957,2022-10-10,2022-10-17,Clothing,T-Shirt,North America,Chicago,Corporate,1,104.67,103.07,1.52,27.78
+ORD-2022-00958,2022-02-12,2022-02-13,Electronics,Camera,Europe,Rome,Consumer,8,665.78,5147.65,3.35,858.23
+ORD-2022-00959,2022-10-17,2022-10-18,Electronics,Tablet,North America,Chicago,Home Office,6,1498.57,8475.44,5.74,883.11
+ORD-2022-00960,2022-09-26,2022-10-01,Clothing,Dress,Oceania,Perth,Home Office,10,109.09,1048.66,3.87,230.91
+ORD-2022-00961,2022-06-13,2022-06-19,Electronics,Tablet,Africa,Casablanca,Home Office,7,1252.22,7230.54,17.51,-200.99
+ORD-2022-00962,2022-12-31,2023-01-02,Sports,Yoga Mat,Oceania,Brisbane,Home Office,6,112.4,639.37,5.19,102.71
+ORD-2022-00963,2022-10-01,2022-10-02,Sports,Dumbbells,South America,São Paulo,Corporate,5,260.53,1278.55,1.85,300.42
+ORD-2022-00964,2022-10-02,2022-10-04,Clothing,Dress,Europe,Rome,Corporate,6,120.43,654.18,9.47,138.42
+ORD-2022-00965,2022-06-14,2022-06-21,Books,Fiction Novel,Asia,Shanghai,Home Office,7,40.72,266.02,6.66,27.68
+ORD-2022-00966,2022-07-10,2022-07-17,Clothing,Jacket,Asia,Tokyo,Home Office,7,102.54,697.93,2.76,219.78
+ORD-2022-00967,2022-01-15,2022-01-17,Sports,Yoga Mat,Europe,Madrid,Home Office,2,119.18,222.27,6.75,32.6
+ORD-2022-00968,2022-09-30,2022-10-05,Clothing,Jeans,Africa,Lagos,Home Office,10,130.85,1130.24,13.62,327.42
+ORD-2022-00969,2022-09-10,2022-09-15,Sports,Tennis Racket,North America,Chicago,Consumer,6,222.26,1126.63,15.52,153.5
+ORD-2022-00970,2022-05-05,2022-05-08,Electronics,Laptop,South America,São Paulo,Consumer,3,1326.5,3490.4,12.29,151.35
+ORD-2022-00971,2022-06-20,2022-06-23,Sports,Bicycle,Africa,Cairo,Home Office,5,94.87,443.62,6.48,94.14
+ORD-2022-00972,2022-07-08,2022-07-14,Electronics,Laptop,North America,Los Angeles,Consumer,10,1250.0,10074.22,19.41,-962.56
+ORD-2022-00973,2022-04-27,2022-04-29,Home & Garden,Furniture,Europe,Paris,Home Office,7,474.6,2773.76,16.51,297.16
+ORD-2022-00974,2022-01-17,2022-01-24,Clothing,T-Shirt,Africa,Cairo,Home Office,1,133.54,124.03,7.12,40.11
+ORD-2022-00975,2022-12-30,2023-01-02,Books,Biography,North America,Mexico City,Corporate,4,41.39,146.87,11.28,10.34
+ORD-2022-00976,2022-12-31,2023-01-04,Food & Beverages,Tea,South America,Buenos Aires,Corporate,7,16.58,107.55,7.31,5.3
+ORD-2022-00977,2022-06-16,2022-06-21,Food & Beverages,Chocolate,Europe,Rome,Consumer,1,12.45,12.11,2.68,1.49
+ORD-2022-00978,2022-05-08,2022-05-13,Home & Garden,Furniture,Africa,Cairo,Home Office,5,126.76,613.98,3.13,121.39
+ORD-2022-00979,2022-11-28,2022-12-02,Sports,Football,South America,Bogotá,Consumer,3,261.55,779.57,0.65,194.28
+ORD-2022-00980,2022-05-28,2022-06-03,Books,Biography,Africa,Cairo,Consumer,10,36.73,342.98,6.62,50.22
+ORD-2022-00981,2022-11-03,2022-11-06,Clothing,Jacket,Europe,Rome,Consumer,4,54.54,197.25,9.59,48.71
+ORD-2022-00982,2022-02-13,2022-02-15,Books,Cookbook,North America,Chicago,Home Office,5,32.86,160.78,2.16,35.16
+ORD-2022-00983,2022-08-07,2022-08-10,Home & Garden,Lamp,Africa,Casablanca,Corporate,4,298.87,991.35,17.08,90.14
+ORD-2022-00984,2022-03-18,2022-03-23,Clothing,Jeans,Asia,Singapore,Consumer,1,28.01,25.54,8.83,6.15
+ORD-2022-00985,2022-05-07,2022-05-14,Sports,Dumbbells,Oceania,Brisbane,Consumer,1,117.02,108.28,7.47,19.09
+ORD-2022-00986,2022-01-29,2022-02-01,Home & Garden,Kitchen Set,Oceania,Perth,Consumer,3,299.25,764.84,14.8,102.42
+ORD-2022-00987,2022-05-08,2022-05-09,Electronics,Tablet,South America,Santiago,Consumer,5,1474.54,6648.31,9.83,387.37
+ORD-2022-00988,2022-09-13,2022-09-20,Electronics,Camera,South America,São Paulo,Consumer,1,1250.11,1159.1,7.28,81.42
+ORD-2022-00989,2022-07-30,2022-07-31,Electronics,Laptop,Asia,Shanghai,Consumer,6,709.99,4063.67,4.61,636.79
+ORD-2022-00990,2022-03-21,2022-03-28,Clothing,Jeans,Africa,Nairobi,Corporate,4,136.63,499.61,8.59,146.71
+ORD-2022-00991,2022-09-28,2022-10-03,Food & Beverages,Tea,North America,Los Angeles,Corporate,10,15.46,125.9,18.58,-10.03
+ORD-2022-00992,2022-09-27,2022-10-04,Home & Garden,Kitchen Set,Europe,Paris,Home Office,6,317.63,1655.48,13.13,339.71
+ORD-2022-00993,2022-09-07,2022-09-08,Home & Garden,Kitchen Set,Oceania,Auckland,Corporate,6,269.23,1292.53,19.98,90.9
+ORD-2022-00994,2022-08-05,2022-08-06,Home & Garden,Rug,North America,Los Angeles,Consumer,1,151.65,138.86,8.43,32.06
+ORD-2022-00995,2022-06-01,2022-06-08,Home & Garden,Plant,North America,Los Angeles,Consumer,8,179.87,1262.88,12.24,253.11
+ORD-2022-00996,2022-05-27,2022-05-29,Sports,Yoga Mat,Oceania,Brisbane,Home Office,3,192.05,518.84,9.95,69.14
+ORD-2022-00997,2022-05-01,2022-05-07,Electronics,Headphones,Oceania,Sydney,Home Office,10,1068.0,9778.47,8.44,603.37
+ORD-2022-00998,2022-12-04,2022-12-11,Home & Garden,Plant,Oceania,Brisbane,Corporate,7,400.0,2337.08,16.53,146.29
+ORD-2022-00999,2022-06-29,2022-06-30,Sports,Tennis Racket,North America,Toronto,Consumer,6,98.32,531.82,9.85,77.47
+ORD-2022-01000,2022-09-06,2022-09-07,Food & Beverages,Tea,Africa,Cairo,Consumer,7,18.57,125.17,3.72,10.15

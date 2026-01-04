@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,Ship_Date,Category,Product,Region,City,Customer_Segment,Quantity,Unit_Price,Sales,Discount,Profit
+ORD-2023-00001,2023-07-16,2023-07-18,Food & Beverages,Juice,South America,Lima,Home Office,10,18.29,180.38,1.4,19.59
+ORD-2023-00002,2023-12-27,2024-01-02,Electronics,Smartphone,Europe,Madrid,Corporate,9,643.83,5344.86,7.76,266.95
+ORD-2023-00003,2023-04-15,2023-04-17,Books,Cookbook,Africa,Lagos,Corporate,5,28.99,121.39,16.26,2.74
+ORD-2023-00004,2023-08-13,2023-08-19,Electronics,Tablet,Africa,Lagos,Consumer,9,651.05,5362.24,8.49,172.36
+ORD-2023-00005,2023-09-08,2023-09-09,Food & Beverages,Juice,North America,Chicago,Corporate,2,14.7,28.82,1.96,2.47
+ORD-2023-00006,2023-12-03,2023-12-04,Home & Garden,Lamp,Asia,Mumbai,Home Office,10,221.22,1877.46,15.13,190.85
+ORD-2023-00007,2023-05-23,2023-05-25,Home & Garden,Furniture,Europe,Rome,Consumer,6,454.0,2395.76,12.05,568.69
+ORD-2023-00008,2023-12-19,2023-12-24,Home & Garden,Plant,South America,Lima,Home Office,8,67.97,469.21,13.71,45.15
+ORD-2023-00009,2023-04-08,2023-04-10,Food & Beverages,Coffee,North America,Mexico City,Corporate,2,16.41,29.2,11.02,-0.15
+ORD-2023-00010,2023-07-24,2023-07-29,Sports,Bicycle,South America,Bogotá,Home Office,5,67.17,296.62,11.68,61.01
+ORD-2023-00011,2023-12-02,2023-12-05,Food & Beverages,Juice,Asia,Tokyo,Consumer,5,20.41,98.54,3.44,12.68
+ORD-2023-00012,2023-02-01,2023-02-06,Books,Biography,Oceania,Auckland,Consumer,7,20.78,120.68,17.02,-1.28
+ORD-2023-00013,2023-10-28,2023-11-02,Clothing,Jacket,South America,Santiago,Corporate,5,56.46,251.53,10.9,49.63
+ORD-2023-00014,2023-12-20,2023-12-24,Clothing,Jacket,Europe,Rome,Corporate,8,41.59,270.57,18.67,39.62
+ORD-2023-00015,2023-06-25,2023-06-30,Books,Fiction Novel,South America,Santiago,Consumer,6,47.46,275.31,3.31,47.53
+ORD-2023-00016,2023-11-11,2023-11-17,Food & Beverages,Juice,South America,Santiago,Corporate,3,10.44,29.62,5.44,4.13
+ORD-2023-00017,2023-06-20,2023-06-24,Food & Beverages,Snacks,Oceania,Sydney,Home Office,10,8.72,86.61,0.67,11.96
+ORD-2023-00018,2023-05-09,2023-05-11,Books,Fiction Novel,Africa,Casablanca,Corporate,6,29.61,155.77,12.31,10.66
+ORD-2023-00019,2023-06-23,2023-06-27,Food & Beverages,Chocolate,Africa,Lagos,Corporate,5,10.37,48.2,7.05,3.92
+ORD-2023-00020,2023-06-11,2023-06-14,Home & Garden,Plant,Oceania,Melbourne,Consumer,9,430.03,3782.05,2.28,1107.56
+ORD-2023-00021,2023-01-02,2023-01-03,Food & Beverages,Chocolate,South America,Buenos Aires,Consumer,4,29.35,113.06,3.71,17.16
+ORD-2023-00022,2023-12-17,2023-12-18,Electronics,Tablet,Europe,Berlin,Home Office,8,967.28,7271.69,6.03,412.9
+ORD-2023-00023,2023-06-25,2023-06-29,Electronics,Camera,Oceania,Melbourne,Home Office,9,1080.32,8191.54,15.75,336.69
+ORD-2023-00024,2023-07-15,2023-07-17,Food & Beverages,Chocolate,Africa,Nairobi,Consumer,8,22.86,172.01,5.96,14.56
+ORD-2023-00025,2023-11-10,2023-11-16,Clothing,Sneakers,Asia,Tokyo,Consumer,2,37.52,71.98,4.08,19.71
+ORD-2023-00026,2023-10-30,2023-11-06,Books,Fiction Novel,Oceania,Melbourne,Corporate,5,10.42,42.13,19.09,-0.4
+ORD-2023-00027,2023-03-28,2023-04-01,Home & Garden,Furniture,Africa,Cairo,Home Office,6,213.02,1275.92,0.17,373.51
+ORD-2023-00028,2023-08-26,2023-08-27,Clothing,Jeans,Africa,Nairobi,Corporate,6,103.1,549.24,11.21,87.84
+ORD-2023-00029,2023-06-07,2023-06-08,Home & Garden,Kitchen Set,Europe,London,Consumer,7,61.31,351.35,18.13,54.5
+ORD-2023-00030,2023-07-02,2023-07-09,Sports,Tennis Racket,Europe,Berlin,Home Office,5,65.32,287.32,12.02,43.87
+ORD-2023-00031,2023-03-06,2023-03-13,Electronics,Tablet,Africa,Casablanca,Home Office,8,1402.73,10258.31,8.59,1260.89
+ORD-2023-00032,2023-04-27,2023-05-02,Books,Biography,Asia,Shanghai,Consumer,3,20.66,52.44,15.4,5.3
+ORD-2023-00033,2023-09-18,2023-09-19,Electronics,Camera,North America,Toronto,Home Office,6,1127.21,5748.19,15.01,186.44
+ORD-2023-00034,2023-08-02,2023-08-07,Food & Beverages,Snacks,South America,Lima,Consumer,6,21.81,125.45,4.15,16.92
+ORD-2023-00035,2023-06-01,2023-06-04,Books,Fiction Novel,North America,New York,Home Office,4,19.02,68.81,9.55,7.44
+ORD-2023-00036,2023-12-02,2023-12-03,Electronics,Tablet,Oceania,Brisbane,Home Office,1,689.05,607.84,11.79,40.79
+ORD-2023-00037,2023-02-28,2023-03-06,Books,Magazine,Asia,Mumbai,Consumer,7,41.45,241.61,16.73,7.43
+ORD-2023-00038,2023-08-18,2023-08-25,Electronics,Smartphone,South America,Buenos Aires,Corporate,9,487.7,4015.73,8.51,329.06
+ORD-2023-00039,2023-07-29,2023-08-04,Books,Biography,Oceania,Melbourne,Corporate,2,23.58,45.87,2.73,9.62
+ORD-2023-00040,2023-08-02,2023-08-03,Food & Beverages,Snacks,North America,Mexico City,Corporate,8,27.8,196.09,11.84,2.25
+ORD-2023-00041,2023-05-29,2023-05-31,Books,Fiction Novel,North America,Mexico City,Home Office,1,40.58,36.12,10.98,2.4
+ORD-2023-00042,2023-03-12,2023-03-18,Electronics,Tablet,Africa,Casablanca,Corporate,10,882.46,8700.2,1.41,1000.44
+ORD-2023-00043,2023-07-07,2023-07-10,Books,Textbook,Europe,Rome,Corporate,6,15.8,89.46,5.65,11.67
+ORD-2023-00044,2023-11-02,2023-11-04,Sports,Tennis Racket,Europe,Paris,Home Office,4,297.31,979.88,17.61,39.38
+ORD-2023-00045,2023-04-29,2023-05-03,Clothing,Jacket,Europe,Madrid,Consumer,1,88.11,85.33,3.16,26.54
+ORD-2023-00046,2023-11-30,2023-12-03,Electronics,Smartphone,Asia,Dubai,Corporate,7,628.86,3801.51,13.64,79.68
+ORD-2023-00047,2023-11-14,2023-11-19,Sports,Football,Europe,Madrid,Corporate,9,108.84,800.91,18.24,80.57
+ORD-2023-00048,2023-10-06,2023-10-12,Food & Beverages,Tea,Africa,Cairo,Corporate,9,14.5,118.79,8.97,13.36
+ORD-2023-00049,2023-09-16,2023-09-21,Food & Beverages,Chocolate,Asia,Dubai,Consumer,9,29.2,251.29,4.39,30.02
+ORD-2023-00050,2023-11-27,2023-12-02,Sports,Dumbbells,Oceania,Perth,Corporate,5,192.39,832.2,13.49,97.18
+ORD-2023-00051,2023-04-26,2023-04-30,Clothing,T-Shirt,North America,New York,Home Office,1,56.92,49.42,13.18,7.3
+ORD-2023-00052,2023-11-25,2023-11-30,Books,Cookbook,North America,Toronto,Home Office,9,41.26,371.33,0.01,92.06
+ORD-2023-00053,2023-07-25,2023-07-30,Clothing,Jacket,Europe,Paris,Consumer,8,20.94,155.32,7.29,35.24
+ORD-2023-00054,2023-01-04,2023-01-08,Books,Cookbook,Asia,Shanghai,Corporate,7,44.54,286.59,8.08,41.86
+ORD-2023-00055,2023-02-06,2023-02-09,Electronics,Laptop,Asia,Singapore,Home Office,9,795.01,6842.44,4.37,702.2
+ORD-2023-00056,2023-05-13,2023-05-15,Home & Garden,Plant,South America,Buenos Aires,Consumer,4,160.87,516.51,19.73,31.69
+ORD-2023-00057,2023-03-17,2023-03-24,Food & Beverages,Coffee,South America,Santiago,Home Office,5,25.72,106.6,17.11,1.3
+ORD-2023-00058,2023-09-03,2023-09-08,Electronics,Laptop,Asia,Shanghai,Corporate,8,1078.35,7914.08,8.26,757.8
+ORD-2023-00059,2023-11-03,2023-11-07,Books,Textbook,South America,Buenos Aires,Consumer,3,36.13,90.62,16.4,7.88
+ORD-2023-00060,2023-02-24,2023-03-01,Clothing,T-Shirt,South America,Lima,Home Office,7,113.56,704.17,11.41,108.9
+ORD-2023-00061,2023-09-04,2023-09-11,Home & Garden,Furniture,North America,Los Angeles,Corporate,3,247.3,656.26,11.54,126.82
+ORD-2023-00062,2023-09-11,2023-09-16,Food & Beverages,Chocolate,Asia,Singapore,Home Office,3,6.19,16.4,11.68,1.25
+ORD-2023-00063,2023-08-03,2023-08-08,Sports,Dumbbells,North America,New York,Corporate,10,258.93,2406.45,7.06,433.96
+ORD-2023-00064,2023-11-11,2023-11-18,Sports,Football,Oceania,Perth,Home Office,1,243.75,213.11,12.57,32.51
+ORD-2023-00065,2023-01-19,2023-01-21,Electronics,Laptop,North America,Chicago,Corporate,4,1401.97,4516.1,19.47,-291.68
+ORD-2023-00066,2023-09-05,2023-09-06,Sports,Tennis Racket,Asia,Dubai,Home Office,10,178.7,1494.54,16.37,88.52
+ORD-2023-00067,2023-03-12,2023-03-17,Books,Biography,Africa,Cairo,Consumer,5,45.28,219.35,3.11,33.41
+ORD-2023-00068,2023-04-07,2023-04-10,Food & Beverages,Coffee,South America,Bogotá,Consumer,1,12.03,9.89,17.82,-0.88
+ORD-2023-00069,2023-02-21,2023-02-25,Clothing,Jacket,South America,Lima,Consumer,8,91.34,668.96,8.45,179.35
+ORD-2023-00070,2023-11-01,2023-11-03,Food & Beverages,Snacks,Asia,Mumbai,Consumer,1,12.53,11.18,10.76,0.69
+ORD-2023-00071,2023-07-31,2023-08-03,Sports,Tennis Racket,Europe,Berlin,Home Office,6,232.09,1264.24,9.21,169.18
+ORD-2023-00072,2023-07-10,2023-07-11,Food & Beverages,Juice,South America,Buenos Aires,Corporate,2,13.08,23.35,10.73,-0.01
+ORD-2023-00073,2023-04-17,2023-04-22,Electronics,Tablet,South America,Santiago,Consumer,9,1272.39,9526.63,16.81,191.23
+ORD-2023-00074,2023-12-10,2023-12-17,Sports,Tennis Racket,North America,New York,Home Office,1,229.14,184.91,19.3,4.11
+ORD-2023-00075,2023-04-06,2023-04-08,Books,Fiction Novel,North America,Chicago,Corporate,3,34.01,100.56,1.44,20.48
+ORD-2023-00076,2023-09-06,2023-09-07,Food & Beverages,Juice,North America,New York,Consumer,10,8.47,75.25,11.12,3.42
+ORD-2023-00077,2023-08-08,2023-08-14,Clothing,T-Shirt,South America,Lima,Home Office,4,136.28,496.29,8.96,121.55
+ORD-2023-00078,2023-02-18,2023-02-24,Books,Fiction Novel,Asia,Mumbai,Corporate,2,39.32,66.53,15.41,5.97
+ORD-2023-00079,2023-08-08,2023-08-12,Books,Magazine,Europe,Berlin,Corporate,4,19.36,65.28,15.68,2.4
+ORD-2023-00080,2023-04-11,2023-04-13,Electronics,Smartphone,North America,New York,Consumer,9,929.46,7926.25,5.25,838.8
+ORD-2023-00081,2023-03-07,2023-03-14,Home & Garden,Plant,Europe,Paris,Consumer,5,144.46,634.29,12.18,87.99
+ORD-2023-00082,2023-07-10,2023-07-13,Electronics,Tablet,Oceania,Perth,Consumer,1,969.35,821.02,15.3,-27.43
+ORD-2023-00083,2023-11-25,2023-12-02,Books,Magazine,South America,Buenos Aires,Home Office,8,29.38,233.3,0.75,47.87
+ORD-2023-00084,2023-07-15,2023-07-21,Clothing,Jeans,Oceania,Brisbane,Home Office,8,59.16,462.49,2.28,136.9
+ORD-2023-00085,2023-04-21,2023-04-23,Electronics,Headphones,Africa,Casablanca,Corporate,10,1449.67,12539.17,13.5,-295.07
+ORD-2023-00086,2023-02-17,2023-02-21,Home & Garden,Lamp,Oceania,Auckland,Consumer,2,244.42,422.12,13.65,58.58
+ORD-2023-00087,2023-01-15,2023-01-18,Food & Beverages,Coffee,South America,Santiago,Consumer,7,13.65,78.37,17.96,1.26
+ORD-2023-00088,2023-05-27,2023-05-30,Sports,Yoga Mat,Europe,Rome,Home Office,2,120.93,221.59,8.38,36.16
+ORD-2023-00089,2023-04-04,2023-04-11,Food & Beverages,Coffee,Europe,Rome,Corporate,8,10.06,77.27,4.03,9.55
+ORD-2023-00090,2023-05-23,2023-05-27,Food & Beverages,Chocolate,Asia,Singapore,Corporate,8,20.31,147.11,9.44,8.29
+ORD-2023-00091,2023-09-10,2023-09-14,Books,Fiction Novel,South America,Buenos Aires,Corporate,5,20.89,103.6,0.81,23.65
+ORD-2023-00092,2023-07-05,2023-07-06,Home & Garden,Plant,Oceania,Melbourne,Corporate,5,366.68,1735.04,5.36,465.07
+ORD-2023-00093,2023-06-21,2023-06-25,Electronics,Laptop,Europe,Berlin,Corporate,4,508.61,1681.97,17.33,-68.35
+ORD-2023-00094,2023-10-01,2023-10-02,Sports,Bicycle,Africa,Casablanca,Corporate,1,178.05,167.28,6.05,25.4
+ORD-2023-00095,2023-02-19,2023-02-26,Food & Beverages,Coffee,Oceania,Auckland,Corporate,1,18.94,18.08,4.57,1.79
+ORD-2023-00096,2023-06-13,2023-06-18,Electronics,Tablet,Europe,Madrid,Corporate,2,939.51,1820.95,3.09,252.8
+ORD-2023-00097,2023-03-23,2023-03-28,Books,Magazine,Oceania,Melbourne,Consumer,1,40.19,36.05,10.31,5.19
+ORD-2023-00098,2023-02-10,2023-02-15,Sports,Yoga Mat,Asia,Mumbai,Corporate,6,97.98,477.6,18.76,8.54
+ORD-2023-00099,2023-05-03,2023-05-06,Electronics,Headphones,Africa,Johannesburg,Home Office,2,1037.64,1875.41,9.63,16.8
+ORD-2023-00100,2023-09-30,2023-10-07,Electronics,Laptop,Europe,Rome,Corporate,4,550.48,2159.05,1.95,261.05
+ORD-2023-00101,2023-08-08,2023-08-11,Electronics,Tablet,South America,Lima,Home Office,9,945.06,7672.21,9.8,746.18
+ORD-2023-00102,2023-02-07,2023-02-08,Electronics,Smartphone,Africa,Lagos,Consumer,8,842.5,6153.22,8.71,587.83
+ORD-2023-00103,2023-01-20,2023-01-26,Sports,Football,Europe,Rome,Home Office,2,59.51,104.47,12.22,19.26
+ORD-2023-00104,2023-06-30,2023-07-05,Clothing,Jacket,North America,Chicago,Corporate,9,87.69,771.53,2.24,198.16
+ORD-2023-00105,2023-06-28,2023-06-29,Sports,Tennis Racket,Asia,Tokyo,Corporate,2,163.03,311.9,4.34,77.63
+ORD-2023-00106,2023-03-23,2023-03-29,Books,Biography,Europe,Madrid,Corporate,5,30.52,127.85,16.22,-0.93
+ORD-2023-00107,2023-03-25,2023-03-29,Electronics,Headphones,Oceania,Perth,Corporate,3,439.7,1162.37,11.88,-0.55
+ORD-2023-00108,2023-04-17,2023-04-18,Books,Biography,North America,Chicago,Corporate,9,40.1,358.65,0.62,82.65
+ORD-2023-00109,2023-10-05,2023-10-06,Books,Cookbook,Oceania,Perth,Home Office,4,49.06,170.1,13.31,20.91
+ORD-2023-00110,2023-05-29,2023-06-05,Electronics,Tablet,Oceania,Sydney,Consumer,6,939.37,4678.15,17.0,20.87
+ORD-2023-00111,2023-11-01,2023-11-02,Food & Beverages,Snacks,South America,Buenos Aires,Consumer,10,7.01,61.06,12.89,2.67
+ORD-2023-00112,2023-06-07,2023-06-12,Food & Beverages,Juice,Africa,Nairobi,Consumer,3,23.51,63.24,10.32,2.56
+ORD-2023-00113,2023-03-23,2023-03-27,Food & Beverages,Coffee,Africa,Nairobi,Home Office,2,13.8,23.05,16.52,0.28
+ORD-2023-00114,2023-11-03,2023-11-04,Sports,Bicycle,Oceania,Auckland,Consumer,6,245.66,1319.97,10.45,159.24
+ORD-2023-00115,2023-02-03,2023-02-10,Electronics,Tablet,Europe,Berlin,Home Office,5,545.36,2392.27,12.27,35.33
+ORD-2023-00116,2023-03-24,2023-03-27,Clothing,Jeans,Oceania,Auckland,Consumer,5,91.17,374.54,17.84,77.38
+ORD-2023-00117,2023-05-02,2023-05-07,Home & Garden,Lamp,South America,Bogotá,Corporate,7,475.61,2913.91,12.48,742.17
+ORD-2023-00118,2023-12-14,2023-12-15,Clothing,Jacket,South America,Lima,Home Office,6,123.47,677.99,8.48,152.69
+ORD-2023-00119,2023-07-09,2023-07-14,Food & Beverages,Snacks,South America,Bogotá,Consumer,6,25.85,151.27,2.48,23.48
+ORD-2023-00120,2023-06-20,2023-06-24,Food & Beverages,Chocolate,Oceania,Auckland,Consumer,6,24.82,130.45,12.39,-1.51
+ORD-2023-00121,2023-09-29,2023-10-02,Books,Cookbook,Oceania,Perth,Consumer,4,43.91,145.11,17.38,-0.28
+ORD-2023-00122,2023-07-13,2023-07-16,Food & Beverages,Chocolate,Europe,Madrid,Corporate,8,26.87,186.51,13.25,3.03
+ORD-2023-00123,2023-04-16,2023-04-20,Electronics,Laptop,Africa,Cairo,Home Office,8,1198.7,8895.38,7.24,380.69
+ORD-2023-00124,2023-07-01,2023-07-03,Home & Garden,Furniture,Oceania,Sydney,Consumer,10,284.93,2831.96,0.61,916.35
+ORD-2023-00125,2023-09-25,2023-09-28,Electronics,Camera,Africa,Johannesburg,Consumer,1,423.33,419.59,0.88,48.49
+ORD-2023-00126,2023-07-25,2023-07-30,Food & Beverages,Snacks,Asia,Mumbai,Corporate,9,7.49,63.08,6.42,3.14
+ORD-2023-00127,2023-07-20,2023-07-27,Food & Beverages,Snacks,North America,Los Angeles,Corporate,1,15.59,12.87,17.45,-0.57
+ORD-2023-00128,2023-05-14,2023-05-21,Clothing,Jeans,Oceania,Sydney,Corporate,10,132.76,1176.63,11.37,323.74
+ORD-2023-00129,2023-12-13,2023-12-16,Clothing,T-Shirt,Oceania,Perth,Corporate,3,139.89,412.87,1.62,149.88
+ORD-2023-00130,2023-05-17,2023-05-22,Sports,Dumbbells,Asia,Dubai,Corporate,1,197.89,184.36,6.84,35.83
+ORD-2023-00131,2023-08-30,2023-08-31,Home & Garden,Lamp,North America,Chicago,Home Office,4,261.4,1022.73,2.19,298.06
+ORD-2023-00132,2023-04-28,2023-04-30,Home & Garden,Kitchen Set,Asia,Tokyo,Corporate,6,281.56,1481.63,12.3,151.27
+ORD-2023-00133,2023-12-20,2023-12-22,Home & Garden,Kitchen Set,Africa,Lagos,Home Office,1,338.7,309.22,8.7,84.36
+ORD-2023-00134,2023-11-14,2023-11-18,Food & Beverages,Tea,Africa,Cairo,Consumer,3,6.62,18.51,6.86,2.18
+ORD-2023-00135,2023-04-04,2023-04-06,Books,Textbook,Oceania,Brisbane,Corporate,5,31.66,136.71,13.63,9.15
+ORD-2023-00136,2023-03-22,2023-03-25,Food & Beverages,Chocolate,North America,Chicago,Home Office,9,21.39,159.1,17.35,4.99
+ORD-2023-00137,2023-11-17,2023-11-19,Sports,Yoga Mat,Oceania,Sydney,Corporate,9,59.35,451.22,15.52,58.11
+ORD-2023-00138,2023-09-10,2023-09-14,Sports,Football,South America,São Paulo,Consumer,9,166.28,1207.6,19.31,71.15
+ORD-2023-00139,2023-10-09,2023-10-10,Sports,Tennis Racket,South America,Buenos Aires,Home Office,5,82.09,403.58,1.68,84.74
+ORD-2023-00140,2023-05-03,2023-05-05,Electronics,Smartphone,North America,Toronto,Consumer,9,368.99,3162.45,4.77,461.25
+ORD-2023-00141,2023-03-30,2023-04-01,Home & Garden,Furniture,North America,Chicago,Consumer,9,81.72,608.86,17.22,91.33
+ORD-2023-00142,2023-04-30,2023-05-07,Electronics,Tablet,Asia,Tokyo,Consumer,2,573.73,966.27,15.79,30.51
+ORD-2023-00143,2023-08-07,2023-08-11,Sports,Dumbbells,Oceania,Perth,Home Office,8,228.21,1685.82,7.66,392.3
+ORD-2023-00144,2023-12-20,2023-12-23,Electronics,Tablet,South America,Buenos Aires,Home Office,1,1337.23,1208.23,9.65,94.79
+ORD-2023-00145,2023-10-23,2023-10-26,Home & Garden,Plant,Europe,Paris,Consumer,8,251.64,1715.69,14.77,164.23
+ORD-2023-00146,2023-03-04,2023-03-08,Clothing,Jacket,Asia,Dubai,Corporate,8,84.34,648.05,3.96,215.02
+ORD-2023-00147,2023-04-15,2023-04-19,Books,Cookbook,South America,Santiago,Home Office,4,32.84,128.46,2.2,21.13
+ORD-2023-00148,2023-12-14,2023-12-17,Books,Cookbook,Africa,Nairobi,Corporate,9,30.45,248.52,9.32,37.77
+ORD-2023-00149,2023-08-03,2023-08-10,Books,Biography,Asia,Tokyo,Consumer,7,30.71,197.59,8.09,19.04
+ORD-2023-00150,2023-10-22,2023-10-24,Electronics,Camera,North America,Mexico City,Consumer,3,1100.1,3013.35,8.69,79.77
+ORD-2023-00151,2023-12-22,2023-12-29,Clothing,Dress,North America,Toronto,Consumer,4,66.72,216.55,18.86,34.01
+ORD-2023-00152,2023-01-15,2023-01-17,Sports,Bicycle,South America,Buenos Aires,Corporate,1,243.37,204.5,15.97,25.63
+ORD-2023-00153,2023-05-17,2023-05-22,Books,Magazine,South America,Lima,Consumer,9,13.0,97.88,16.36,4.9
+ORD-2023-00154,2023-06-15,2023-06-19,Food & Beverages,Chocolate,South America,São Paulo,Consumer,3,6.99,18.91,9.84,1.01
+ORD-2023-00155,2023-03-10,2023-03-12,Books,Cookbook,Oceania,Perth,Home Office,8,19.2,127.5,16.97,0.66
+ORD-2023-00156,2023-07-25,2023-07-31,Books,Biography,Oceania,Melbourne,Corporate,10,18.1,150.32,16.96,8.53
+ORD-2023-00157,2023-05-22,2023-05-26,Home & Garden,Rug,Oceania,Melbourne,Consumer,5,418.84,2057.11,1.77,694.51
+ORD-2023-00158,2023-05-04,2023-05-10,Clothing,Sneakers,Europe,Rome,Home Office,7,76.27,530.86,0.57,203.5
+ORD-2023-00159,2023-07-17,2023-07-21,Clothing,Sneakers,North America,New York,Corporate,8,82.43,556.92,15.55,81.8
+ORD-2023-00160,2023-04-13,2023-04-20,Food & Beverages,Snacks,Oceania,Perth,Consumer,9,26.54,199.37,16.53,-7.68
+ORD-2023-00161,2023-02-27,2023-02-28,Food & Beverages,Snacks,Oceania,Perth,Home Office,9,18.67,136.39,18.82,-7.28
+ORD-2023-00162,2023-03-21,2023-03-26,Books,Fiction Novel,Africa,Lagos,Corporate,5,12.36,50.14,18.85,-1.78
+ORD-2023-00163,2023-10-25,2023-10-28,Sports,Bicycle,Africa,Nairobi,Consumer,2,79.68,138.28,13.23,11.62
+ORD-2023-00164,2023-08-24,2023-08-27,Food & Beverages,Juice,Oceania,Brisbane,Consumer,2,7.63,15.12,0.87,1.81
+ORD-2023-00165,2023-10-17,2023-10-20,Clothing,T-Shirt,Europe,Berlin,Consumer,10,142.07,1413.06,0.54,365.13
+ORD-2023-00166,2023-06-20,2023-06-21,Books,Magazine,Asia,Singapore,Corporate,9,30.85,251.69,9.34,20.1
+ORD-2023-00167,2023-07-06,2023-07-08,Clothing,T-Shirt,Asia,Singapore,Corporate,2,106.17,171.34,19.31,26.86
+ORD-2023-00168,2023-04-13,2023-04-18,Sports,Dumbbells,North America,Mexico City,Corporate,4,259.39,920.29,11.3,140.73
+ORD-2023-00169,2023-08-07,2023-08-13,Clothing,Jeans,Asia,Shanghai,Corporate,7,92.1,572.21,11.24,106.81
+ORD-2023-00170,2023-04-07,2023-04-08,Electronics,Camera,Europe,Madrid,Consumer,1,515.8,487.42,5.5,55.95
+ORD-2023-00171,2023-08-26,2023-09-01,Sports,Yoga Mat,North America,Los Angeles,Consumer,1,92.3,89.16,3.41,17.14
+ORD-2023-00172,2023-08-23,2023-08-26,Books,Biography,Africa,Johannesburg,Home Office,9,47.04,349.87,17.35,-3.9
+ORD-2023-00173,2023-03-19,2023-03-23,Home & Garden,Rug,Asia,Mumbai,Consumer,9,190.22,1702.04,0.58,445.52
+ORD-2023-00174,2023-01-13,2023-01-19,Food & Beverages,Snacks,South America,São Paulo,Corporate,3,15.87,44.51,6.51,5.23
+ORD-2023-00175,2023-07-30,2023-07-31,Home & Garden,Lamp,Oceania,Brisbane,Corporate,6,389.67,2094.94,10.4,363.96
+ORD-2023-00176,2023-08-15,2023-08-22,Clothing,T-Shirt,Oceania,Perth,Corporate,5,122.72,544.8,11.21,108.83
+ORD-2023-00177,2023-03-07,2023-03-12,Books,Fiction Novel,Europe,London,Consumer,5,30.75,149.29,2.89,25.39
+ORD-2023-00178,2023-04-21,2023-04-26,Clothing,Dress,Europe,Rome,Corporate,1,28.25,27.25,3.55,9.72
+ORD-2023-00179,2023-04-16,2023-04-20,Food & Beverages,Coffee,Europe,Madrid,Consumer,4,24.98,88.68,11.25,1.64
+ORD-2023-00180,2023-08-31,2023-09-06,Books,Biography,South America,Santiago,Corporate,8,47.56,361.98,4.87,57.29
+ORD-2023-00181,2023-06-27,2023-07-04,Books,Textbook,Asia,Singapore,Home Office,8,22.47,168.39,6.31,21.25
+ORD-2023-00182,2023-11-11,2023-11-12,Home & Garden,Furniture,South America,São Paulo,Consumer,8,260.56,1936.6,7.09,451.04
+ORD-2023-00183,2023-03-29,2023-04-04,Home & Garden,Kitchen Set,South America,Lima,Home Office,7,89.07,574.86,7.8,107.49
+ORD-2023-00184,2023-07-29,2023-08-05,Home & Garden,Plant,North America,Mexico City,Consumer,6,482.84,2720.34,6.1,826.54
+ORD-2023-00185,2023-03-08,2023-03-09,Food & Beverages,Snacks,North America,Toronto,Consumer,4,11.17,40.7,8.91,2.06
+ORD-2023-00186,2023-06-07,2023-06-11,Food & Beverages,Snacks,North America,Chicago,Home Office,4,9.18,30.19,17.82,-1.83
+ORD-2023-00187,2023-05-14,2023-05-15,Home & Garden,Lamp,Europe,Paris,Corporate,8,123.69,842.63,14.84,132.91
+ORD-2023-00188,2023-11-24,2023-11-27,Electronics,Laptop,Europe,Paris,Corporate,3,641.93,1587.89,17.55,-109.47
+ORD-2023-00189,2023-03-05,2023-03-08,Electronics,Camera,South America,Buenos Aires,Home Office,4,1164.26,4249.66,8.75,319.55
+ORD-2023-00190,2023-12-19,2023-12-21,Books,Fiction Novel,South America,Lima,Corporate,9,41.39,327.94,11.97,28.36
+ORD-2023-00191,2023-09-06,2023-09-07,Books,Cookbook,South America,Buenos Aires,Corporate,4,45.4,178.5,1.71,25.69
+ORD-2023-00192,2023-08-07,2023-08-12,Electronics,Laptop,Oceania,Melbourne,Consumer,8,1263.59,9562.62,5.4,987.23
+ORD-2023-00193,2023-06-19,2023-06-20,Sports,Tennis Racket,Africa,Cairo,Consumer,7,203.06,1350.76,4.97,257.68
+ORD-2023-00194,2023-01-23,2023-01-28,Home & Garden,Plant,Europe,Berlin,Home Office,6,58.26,325.8,6.8,52.8
+ORD-2023-00195,2023-03-11,2023-03-18,Electronics,Headphones,Europe,London,Consumer,8,296.75,2293.92,3.37,230.13
+ORD-2023-00196,2023-07-24,2023-07-25,Food & Beverages,Coffee,Asia,Mumbai,Consumer,7,28.44,191.1,4.02,20.15
+ORD-2023-00197,2023-05-26,2023-05-31,Food & Beverages,Snacks,Asia,Tokyo,Home Office,3,23.72,67.74,4.8,5.51
+ORD-2023-00198,2023-07-20,2023-07-26,Sports,Tennis Racket,Asia,Tokyo,Home Office,2,61.47,114.43,6.93,24.82
+ORD-2023-00199,2023-09-13,2023-09-14,Books,Magazine,South America,Lima,Corporate,4,18.95,62.98,16.91,5.85
+ORD-2023-00200,2023-10-12,2023-10-13,Home & Garden,Kitchen Set,Europe,Madrid,Home Office,8,274.06,1965.39,10.36,279.74
+ORD-2023-00201,2023-10-18,2023-10-20,Clothing,T-Shirt,Oceania,Sydney,Home Office,5,103.68,455.33,12.17,124.96
+ORD-2023-00202,2023-05-27,2023-05-28,Clothing,Sneakers,North America,Mexico City,Consumer,9,58.91,525.1,0.95,187.65
+ORD-2023-00203,2023-06-30,2023-07-03,Home & Garden,Kitchen Set,Oceania,Melbourne,Consumer,2,433.81,850.61,1.96,169.79
+ORD-2023-00204,2023-09-13,2023-09-19,Clothing,Jeans,Africa,Cairo,Consumer,3,20.19,55.18,8.89,13.38
+ORD-2023-00205,2023-10-11,2023-10-15,Food & Beverages,Tea,North America,Toronto,Consumer,3,15.25,38.32,16.23,-2.49
+ORD-2023-00206,2023-05-08,2023-05-09,Food & Beverages,Juice,Asia,Mumbai,Home Office,1,5.53,5.44,1.67,1.0
+ORD-2023-00207,2023-01-27,2023-02-02,Food & Beverages,Tea,South America,Buenos Aires,Corporate,4,23.4,88.65,5.3,10.57
+ORD-2023-00208,2023-05-21,2023-05-23,Books,Textbook,Africa,Nairobi,Home Office,8,17.21,129.54,5.91,17.72
+ORD-2023-00209,2023-07-20,2023-07-25,Books,Magazine,North America,Los Angeles,Consumer,10,16.33,148.71,8.95,21.8
+ORD-2023-00210,2023-04-27,2023-05-04,Clothing,Dress,South America,Santiago,Consumer,10,123.1,1189.04,3.41,271.53
+ORD-2023-00211,2023-12-30,2023-12-31,Clothing,Sneakers,North America,Toronto,Home Office,5,42.14,178.51,15.28,25.97
+ORD-2023-00212,2023-11-30,2023-12-07,Books,Textbook,North America,Mexico City,Home Office,1,31.6,31.45,0.47,7.11
+ORD-2023-00213,2023-05-17,2023-05-21,Sports,Dumbbells,North America,Los Angeles,Home Office,7,251.45,1624.91,7.68,291.22
+ORD-2023-00214,2023-02-03,2023-02-10,Clothing,Dress,Asia,Dubai,Home Office,7,54.98,380.7,1.07,109.17
+ORD-2023-00215,2023-11-24,2023-11-25,Books,Fiction Novel,Oceania,Perth,Corporate,6,41.88,237.5,5.49,39.36
+ORD-2023-00216,2023-06-12,2023-06-17,Sports,Bicycle,Europe,Berlin,Home Office,10,275.87,2620.99,4.99,675.6
+ORD-2023-00217,2023-02-10,2023-02-11,Books,Cookbook,Europe,Berlin,Home Office,8,16.56,108.19,18.34,6.3
+ORD-2023-00218,2023-04-14,2023-04-21,Books,Fiction Novel,Oceania,Brisbane,Corporate,5,42.07,175.31,16.65,3.93
+ORD-2023-00219,2023-09-07,2023-09-14,Food & Beverages,Coffee,Oceania,Brisbane,Home Office,3,9.16,22.01,19.89,-2.48
+ORD-2023-00220,2023-01-03,2023-01-07,Books,Fiction Novel,Oceania,Melbourne,Corporate,1,10.44,9.76,6.49,1.54
+ORD-2023-00221,2023-01-31,2023-02-03,Electronics,Headphones,Asia,Mumbai,Consumer,2,753.58,1282.39,14.91,73.35
+ORD-2023-00222,2023-11-14,2023-11-21,Clothing,Jacket,Asia,Dubai,Corporate,5,20.75,83.6,19.42,17.79
+ORD-2023-00223,2023-08-27,2023-08-30,Food & Beverages,Snacks,Africa,Casablanca,Home Office,3,15.24,38.85,15.04,0.35
+ORD-2023-00224,2023-05-11,2023-05-16,Food & Beverages,Tea,Asia,Tokyo,Home Office,2,5.59,9.29,16.9,0.07
+ORD-2023-00225,2023-12-24,2023-12-26,Food & Beverages,Tea,Asia,Mumbai,Consumer,5,8.58,37.76,11.96,-0.17
+ORD-2023-00226,2023-04-15,2023-04-18,Sports,Football,Oceania,Melbourne,Corporate,9,135.51,1036.11,15.05,88.5
+ORD-2023-00227,2023-10-18,2023-10-20,Clothing,Sneakers,Asia,Dubai,Consumer,10,124.1,1126.79,9.21,257.62
+ORD-2023-00228,2023-09-02,2023-09-06,Home & Garden,Lamp,Asia,Dubai,Consumer,4,473.54,1863.95,1.6,455.42
+ORD-2023-00229,2023-07-09,2023-07-14,Clothing,Jacket,North America,Los Angeles,Home Office,9,136.59,1007.56,18.04,212.32
+ORD-2023-00230,2023-05-31,2023-06-01,Home & Garden,Rug,Asia,Dubai,Consumer,3,443.56,1124.35,15.51,169.17
+ORD-2023-00231,2023-01-10,2023-01-13,Food & Beverages,Coffee,Asia,Singapore,Corporate,10,26.65,236.02,11.45,-3.51
+ORD-2023-00232,2023-09-15,2023-09-22,Clothing,T-Shirt,Oceania,Melbourne,Home Office,2,74.69,141.69,5.15,31.35
+ORD-2023-00233,2023-04-10,2023-04-17,Clothing,Sneakers,North America,Mexico City,Corporate,7,126.87,729.48,17.86,115.03
+ORD-2023-00234,2023-03-02,2023-03-08,Sports,Yoga Mat,North America,Chicago,Corporate,10,160.63,1493.76,7.01,278.83
+ORD-2023-00235,2023-08-15,2023-08-16,Home & Garden,Plant,North America,Chicago,Consumer,6,473.71,2771.31,2.5,625.24
+ORD-2023-00236,2023-11-05,2023-11-07,Food & Beverages,Tea,Asia,Mumbai,Consumer,10,27.99,248.44,11.24,13.1
+ORD-2023-00237,2023-12-04,2023-12-10,Clothing,Dress,South America,Santiago,Home Office,5,110.46,459.58,16.79,107.06
+ORD-2023-00238,2023-04-07,2023-04-09,Home & Garden,Furniture,South America,Buenos Aires,Corporate,4,361.69,1372.24,5.15,265.12
+ORD-2023-00239,2023-04-19,2023-04-22,Books,Magazine,Europe,Paris,Home Office,4,24.73,93.2,5.77,16.24
+ORD-2023-00240,2023-04-25,2023-04-30,Sports,Dumbbells,Europe,Berlin,Consumer,8,104.04,722.99,13.13,95.82
+ORD-2023-00241,2023-01-24,2023-01-31,Food & Beverages,Coffee,Europe,Berlin,Corporate,9,29.45,237.22,10.49,4.1
+ORD-2023-00242,2023-07-15,2023-07-16,Food & Beverages,Chocolate,Africa,Johannesburg,Home Office,3,19.51,57.98,0.96,7.27
+ORD-2023-00243,2023-11-20,2023-11-23,Electronics,Camera,Europe,Madrid,Corporate,3,948.34,2315.58,18.61,-136.71
+ORD-2023-00244,2023-02-09,2023-02-11,Home & Garden,Lamp,North America,New York,Consumer,7,144.97,852.53,15.99,129.01
+ORD-2023-00245,2023-02-16,2023-02-20,Food & Beverages,Snacks,Oceania,Sydney,Home Office,6,18.93,102.93,9.36,11.34
+ORD-2023-00246,2023-12-18,2023-12-19,Home & Garden,Lamp,Africa,Johannesburg,Corporate,1,137.46,121.12,11.88,14.76
+ORD-2023-00247,2023-02-25,2023-02-27,Clothing,Sneakers,Oceania,Brisbane,Home Office,6,84.51,487.11,3.94,109.82
+ORD-2023-00248,2023-03-21,2023-03-22,Electronics,Laptop,North America,Toronto,Corporate,9,1024.96,8293.54,10.09,495.59
+ORD-2023-00249,2023-12-24,2023-12-27,Sports,Football,Europe,Paris,Corporate,7,269.15,1611.02,14.49,219.44
+ORD-2023-00250,2023-04-25,2023-04-28,Home & Garden,Rug,North America,Toronto,Consumer,4,433.08,1560.26,9.93,288.94
+ORD-2023-00251,2023-10-01,2023-10-04,Electronics,Laptop,South America,São Paulo,Consumer,6,1453.07,7222.86,17.15,-450.59
+ORD-2023-00252,2023-09-14,2023-09-15,Home & Garden,Furniture,Asia,Mumbai,Home Office,9,186.81,1477.73,12.11,144.6
+ORD-2023-00253,2023-06-09,2023-06-16,Home & Garden,Lamp,North America,New York,Corporate,7,383.67,2186.42,18.59,347.89
+ORD-2023-00254,2023-07-01,2023-07-03,Electronics,Smartphone,Africa,Lagos,Home Office,10,1437.58,12501.34,13.04,285.16
+ORD-2023-00255,2023-03-09,2023-03-14,Clothing,Jacket,Europe,London,Corporate,10,48.82,405.58,16.93,98.8
+ORD-2023-00256,2023-03-07,2023-03-14,Sports,Bicycle,Oceania,Perth,Consumer,5,40.82,197.22,3.36,44.91
+ORD-2023-00257,2023-09-16,2023-09-18,Books,Magazine,Africa,Lagos,Corporate,7,43.45,280.38,7.82,49.45
+ORD-2023-00258,2023-06-09,2023-06-15,Books,Cookbook,South America,Buenos Aires,Consumer,1,27.23,24.79,8.96,2.83
+ORD-2023-00259,2023-09-25,2023-09-28,Home & Garden,Plant,Europe,Rome,Home Office,9,307.69,2446.68,11.65,252.5
+ORD-2023-00260,2023-10-29,2023-11-05,Electronics,Smartphone,Oceania,Sydney,Home Office,7,251.15,1622.25,7.73,60.69
+ORD-2023-00261,2023-01-21,2023-01-26,Home & Garden,Plant,South America,Lima,Corporate,1,373.34,352.59,5.56,82.97
+ORD-2023-00262,2023-10-08,2023-10-11,Food & Beverages,Tea,Oceania,Melbourne,Corporate,6,12.43,60.12,19.4,-1.79
+ORD-2023-00263,2023-12-25,2023-12-31,Home & Garden,Kitchen Set,Asia,Singapore,Corporate,9,240.41,2067.2,4.46,354.76
+ORD-2023-00264,2023-09-09,2023-09-14,Books,Fiction Novel,Oceania,Auckland,Home Office,3,49.27,124.59,15.7,9.26
+ORD-2023-00265,2023-01-22,2023-01-23,Home & Garden,Rug,South America,São Paulo,Home Office,2,193.5,317.7,17.91,23.43
+ORD-2023-00266,2023-02-14,2023-02-19,Food & Beverages,Snacks,Africa,Nairobi,Consumer,5,14.67,59.6,18.76,-2.34
+ORD-2023-00267,2023-01-09,2023-01-10,Electronics,Laptop,South America,Lima,Consumer,5,1437.88,6474.35,9.95,404.8
+ORD-2023-00268,2023-01-25,2023-01-27,Home & Garden,Furniture,Asia,Dubai,Home Office,4,154.28,579.9,6.03,110.31
+ORD-2023-00269,2023-10-31,2023-11-06,Home & Garden,Plant,North America,New York,Corporate,5,344.36,1678.62,2.51,511.0
+ORD-2023-00270,2023-08-16,2023-08-17,Food & Beverages,Snacks,North America,Mexico City,Consumer,2,9.61,18.35,4.53,2.12
+ORD-2023-00271,2023-08-06,2023-08-12,Food & Beverages,Chocolate,South America,Buenos Aires,Consumer,10,28.28,245.54,13.18,7.05
+ORD-2023-00272,2023-05-16,2023-05-17,Books,Textbook,North America,Chicago,Consumer,2,10.24,20.15,1.61,3.15
+ORD-2023-00273,2023-03-10,2023-03-15,Home & Garden,Lamp,North America,Toronto,Consumer,3,151.81,378.8,16.82,34.08
+ORD-2023-00274,2023-03-15,2023-03-16,Food & Beverages,Coffee,Oceania,Auckland,Corporate,4,12.17,42.13,13.47,2.41
+ORD-2023-00275,2023-10-17,2023-10-22,Clothing,Jeans,North America,Los Angeles,Home Office,7,47.03,311.12,5.49,83.95
+ORD-2023-00276,2023-03-25,2023-04-01,Home & Garden,Lamp,North America,Toronto,Corporate,3,354.81,1041.16,2.19,271.37
+ORD-2023-00277,2023-11-30,2023-12-07,Sports,Tennis Racket,Asia,Tokyo,Corporate,9,242.3,1859.24,14.74,320.48
+ORD-2023-00278,2023-07-12,2023-07-15,Clothing,Jacket,South America,Bogotá,Corporate,5,135.7,547.5,19.31,131.85
+ORD-2023-00279,2023-10-30,2023-11-03,Food & Beverages,Snacks,South America,São Paulo,Corporate,3,21.46,59.55,7.5,5.87
+ORD-2023-00280,2023-12-03,2023-12-06,Home & Garden,Rug,Asia,Singapore,Corporate,5,143.43,606.61,15.41,112.22
+ORD-2023-00281,2023-04-01,2023-04-08,Books,Fiction Novel,South America,Buenos Aires,Home Office,6,20.63,103.42,16.44,5.37
+ORD-2023-00282,2023-07-23,2023-07-26,Home & Garden,Lamp,North America,Toronto,Consumer,7,332.28,2071.81,10.93,343.42
+ORD-2023-00283,2023-09-21,2023-09-25,Home & Garden,Rug,Africa,Cairo,Consumer,8,441.82,3412.1,3.46,657.93
+ORD-2023-00284,2023-05-31,2023-06-06,Books,Textbook,Africa,Lagos,Home Office,10,23.11,220.21,4.73,28.53
+ORD-2023-00285,2023-02-20,2023-02-22,Clothing,Jeans,Asia,Shanghai,Home Office,3,70.6,176.64,16.6,41.67
+ORD-2023-00286,2023-09-18,2023-09-20,Clothing,Sneakers,South America,Bogotá,Consumer,5,132.3,568.12,14.12,142.75
+ORD-2023-00287,2023-03-26,2023-03-27,Sports,Yoga Mat,North America,Mexico City,Consumer,7,186.64,1278.57,2.13,234.09
+ORD-2023-00288,2023-12-14,2023-12-20,Books,Biography,Asia,Mumbai,Home Office,2,23.52,45.11,4.13,6.23
+ORD-2023-00289,2023-03-03,2023-03-07,Clothing,T-Shirt,Oceania,Sydney,Home Office,10,95.07,785.94,17.33,165.21
+ORD-2023-00290,2023-08-15,2023-08-19,Sports,Football,Europe,Paris,Corporate,3,270.1,705.97,12.87,126.9
+ORD-2023-00291,2023-11-29,2023-12-04,Food & Beverages,Tea,Asia,Dubai,Corporate,6,23.73,120.64,15.27,-2.7
+ORD-2023-00292,2023-04-28,2023-04-29,Books,Magazine,Oceania,Brisbane,Home Office,9,17.23,141.85,8.52,10.23
+ORD-2023-00293,2023-09-20,2023-09-23,Food & Beverages,Chocolate,Africa,Johannesburg,Corporate,7,16.45,102.6,10.88,9.2
+ORD-2023-00294,2023-04-18,2023-04-25,Books,Fiction Novel,South America,Lima,Consumer,2,22.71,39.04,14.05,3.21
+ORD-2023-00295,2023-10-13,2023-10-19,Sports,Dumbbells,Asia,Singapore,Home Office,10,174.9,1652.52,5.52,322.26
+ORD-2023-00296,2023-03-28,2023-04-01,Home & Garden,Furniture,South America,Buenos Aires,Consumer,5,425.5,1823.56,14.29,124.71
+ORD-2023-00297,2023-05-22,2023-05-27,Books,Textbook,Europe,Paris,Corporate,5,47.82,233.14,2.5,50.9
+ORD-2023-00298,2023-09-13,2023-09-19,Food & Beverages,Chocolate,South America,Santiago,Corporate,1,21.27,17.08,19.69,-1.98
+ORD-2023-00299,2023-08-02,2023-08-05,Home & Garden,Lamp,Europe,Berlin,Corporate,9,353.95,2921.69,8.28,565.5
+ORD-2023-00300,2023-10-04,2023-10-08,Sports,Football,Africa,Casablanca,Corporate,2,67.78,125.45,7.46,24.91
+ORD-2023-00301,2023-06-17,2023-06-21,Home & Garden,Rug,Europe,Paris,Home Office,8,119.25,774.92,18.77,98.59
+ORD-2023-00302,2023-02-01,2023-02-08,Food & Beverages,Snacks,North America,Chicago,Corporate,1,16.4,15.84,3.41,1.08
+ORD-2023-00303,2023-04-22,2023-04-27,Sports,Football,Europe,Madrid,Corporate,5,95.67,436.48,8.76,78.22
+ORD-2023-00304,2023-01-24,2023-01-25,Food & Beverages,Chocolate,Asia,Mumbai,Consumer,6,14.3,78.49,8.55,9.53
+ORD-2023-00305,2023-12-22,2023-12-25,Food & Beverages,Chocolate,Europe,Berlin,Home Office,6,15.67,90.56,3.7,13.61
+ORD-2023-00306,2023-12-15,2023-12-20,Food & Beverages,Tea,Oceania,Brisbane,Home Office,6,23.41,127.35,9.33,2.17
+ORD-2023-00307,2023-01-06,2023-01-10,Food & Beverages,Coffee,South America,Buenos Aires,Consumer,3,28.31,77.69,8.55,6.12
+ORD-2023-00308,2023-11-12,2023-11-14,Sports,Bicycle,Europe,Madrid,Corporate,6,176.86,949.02,10.57,126.7
+ORD-2023-00309,2023-04-07,2023-04-12,Sports,Dumbbells,Europe,Berlin,Consumer,5,274.05,1251.2,8.69,161.46
+ORD-2023-00310,2023-05-08,2023-05-09,Sports,Football,Asia,Shanghai,Corporate,8,185.37,1279.97,13.69,111.28
+ORD-2023-00311,2023-12-07,2023-12-09,Home & Garden,Plant,North America,Toronto,Consumer,3,474.18,1333.44,6.26,346.27
+ORD-2023-00312,2023-07-16,2023-07-23,Sports,Football,Oceania,Perth,Corporate,7,243.42,1697.04,0.41,428.18
+ORD-2023-00313,2023-01-12,2023-01-19,Home & Garden,Kitchen Set,Oceania,Melbourne,Corporate,6,394.04,1931.75,18.29,259.86
+ORD-2023-00314,2023-11-01,2023-11-03,Sports,Yoga Mat,Europe,Rome,Consumer,1,69.65,65.82,5.51,12.59
+ORD-2023-00315,2023-11-01,2023-11-04,Clothing,Dress,South America,Santiago,Consumer,10,95.41,864.18,9.43,225.8
+ORD-2023-00316,2023-02-19,2023-02-26,Clothing,Sneakers,Oceania,Auckland,Home Office,4,129.06,495.07,4.1,134.87
+ORD-2023-00317,2023-02-23,2023-02-28,Clothing,T-Shirt,South America,Santiago,Home Office,2,62.83,100.59,19.95,17.11
+ORD-2023-00318,2023-12-01,2023-12-04,Food & Beverages,Tea,Europe,Berlin,Consumer,5,11.97,58.46,2.34,9.64
+ORD-2023-00319,2023-01-08,2023-01-11,Clothing,Jacket,Africa,Johannesburg,Corporate,9,29.69,245.47,8.14,60.97
+ORD-2023-00320,2023-05-19,2023-05-20,Food & Beverages,Tea,Oceania,Perth,Corporate,6,29.1,140.84,19.34,0.72
+ORD-2023-00321,2023-02-05,2023-02-11,Food & Beverages,Juice,South America,Santiago,Corporate,1,15.29,14.2,7.1,0.5
+ORD-2023-00322,2023-03-04,2023-03-05,Clothing,Jacket,Asia,Singapore,Home Office,7,64.35,406.89,9.67,135.5
+ORD-2023-00323,2023-02-26,2023-03-05,Books,Cookbook,South America,São Paulo,Consumer,7,15.39,87.9,18.39,-0.73
+ORD-2023-00324,2023-10-11,2023-10-12,Home & Garden,Plant,Europe,Madrid,Home Office,6,130.63,716.87,8.54,195.96
+ORD-2023-00325,2023-04-11,2023-04-12,Home & Garden,Furniture,Africa,Johannesburg,Corporate,7,113.22,663.27,16.31,30.05
+ORD-2023-00326,2023-05-25,2023-05-27,Electronics,Tablet,Africa,Lagos,Home Office,7,542.4,3309.89,12.82,-60.04
+ORD-2023-00327,2023-11-27,2023-12-01,Food & Beverages,Snacks,South America,São Paulo,Home Office,6,27.98,137.31,18.2,-12.27
+ORD-2023-00328,2023-09-12,2023-09-14,Home & Garden,Kitchen Set,Oceania,Sydney,Consumer,1,413.7,398.23,3.74,102.01
+ORD-2023-00329,2023-08-16,2023-08-23,Food & Beverages,Tea,Oceania,Auckland,Home Office,6,27.38,133.94,18.46,-12.83
+ORD-2023-00330,2023-03-17,2023-03-24,Books,Cookbook,South America,Bogotá,Home Office,7,26.8,160.52,14.44,16.03
+ORD-2023-00331,2023-04-19,2023-04-25,Books,Fiction Novel,North America,New York,Corporate,1,27.67,25.84,6.59,4.89
+ORD-2023-00332,2023-09-15,2023-09-19,Sports,Dumbbells,Oceania,Melbourne,Corporate,6,136.96,735.72,10.47,111.9
+ORD-2023-00333,2023-02-24,2023-03-01,Clothing,Dress,North America,Los Angeles,Corporate,3,119.75,353.43,1.62,132.98
+ORD-2023-00334,2023-02-03,2023-02-06,Electronics,Tablet,Oceania,Brisbane,Corporate,10,425.02,3442.36,19.01,-1.88
+ORD-2023-00335,2023-10-17,2023-10-21,Clothing,Jacket,North America,Mexico City,Consumer,6,38.39,224.51,2.53,85.53
+ORD-2023-00336,2023-01-21,2023-01-22,Food & Beverages,Coffee,Asia,Mumbai,Corporate,10,28.31,259.61,8.31,13.01
+ORD-2023-00337,2023-03-09,2023-03-11,Food & Beverages,Coffee,Europe,London,Consumer,6,28.32,146.53,13.76,-4.53
+ORD-2023-00338,2023-01-16,2023-01-21,Food & Beverages,Coffee,Europe,Paris,Consumer,2,29.61,52.08,12.05,-0.63
+ORD-2023-00339,2023-11-13,2023-11-14,Electronics,Camera,Asia,Singapore,Corporate,7,1235.08,7848.2,9.22,537.64
+ORD-2023-00340,2023-08-11,2023-08-12,Food & Beverages,Juice,Africa,Cairo,Consumer,1,6.29,6.2,1.48,1.05
+ORD-2023-00341,2023-12-28,2024-01-03,Books,Cookbook,South America,Bogotá,Corporate,1,44.44,42.63,4.07,6.69
+ORD-2023-00342,2023-08-13,2023-08-19,Sports,Yoga Mat,North America,Los Angeles,Corporate,7,89.6,539.02,14.06,66.44
+ORD-2023-00343,2023-10-01,2023-10-06,Books,Fiction Novel,South America,Lima,Home Office,5,49.33,198.53,19.51,10.24
+ORD-2023-00344,2023-07-25,2023-07-27,Food & Beverages,Snacks,North America,Los Angeles,Consumer,5,29.53,134.92,8.61,14.86
+ORD-2023-00345,2023-03-27,2023-03-31,Home & Garden,Kitchen Set,Europe,Berlin,Consumer,1,202.86,163.67,19.32,15.42
+ORD-2023-00346,2023-06-21,2023-06-22,Home & Garden,Lamp,Oceania,Auckland,Home Office,8,181.05,1296.38,10.49,154.29
+ORD-2023-00347,2023-07-05,2023-07-12,Electronics,Tablet,Asia,Shanghai,Consumer,9,616.55,5257.32,5.26,306.02
+ORD-2023-00348,2023-02-08,2023-02-12,Books,Fiction Novel,Oceania,Auckland,Consumer,10,44.25,405.85,8.29,57.82
+ORD-2023-00349,2023-12-19,2023-12-26,Sports,Tennis Racket,Oceania,Perth,Corporate,4,160.84,539.52,16.14,47.6
+ORD-2023-00350,2023-05-21,2023-05-28,Food & Beverages,Juice,Europe,London,Consumer,4,8.14,31.32,3.82,5.12
+ORD-2023-00351,2023-06-20,2023-06-25,Electronics,Camera,North America,New York,Home Office,8,1439.54,11088.44,3.72,1298.13
+ORD-2023-00352,2023-12-22,2023-12-26,Books,Biography,Asia,Dubai,Home Office,6,47.88,274.11,4.58,55.67
+ORD-2023-00353,2023-01-18,2023-01-19,Food & Beverages,Snacks,North America,Chicago,Corporate,2,11.1,21.05,5.15,1.52
+ORD-2023-00354,2023-11-17,2023-11-19,Electronics,Laptop,Africa,Casablanca,Consumer,10,691.77,5954.9,13.92,251.65
+ORD-2023-00355,2023-11-14,2023-11-18,Clothing,Jacket,Africa,Cairo,Consumer,1,46.7,42.84,8.27,9.7
+ORD-2023-00356,2023-12-18,2023-12-23,Home & Garden,Plant,Asia,Mumbai,Corporate,7,102.4,656.31,8.44,173.91
+ORD-2023-00357,2023-03-08,2023-03-15,Books,Textbook,Europe,Berlin,Corporate,8,22.31,154.14,13.64,3.31
+ORD-2023-00358,2023-04-02,2023-04-06,Electronics,Laptop,South America,Bogotá,Corporate,10,311.05,2824.16,9.21,323.96
+ORD-2023-00359,2023-10-10,2023-10-16,Clothing,T-Shirt,Africa,Lagos,Home Office,10,106.31,859.98,19.1,219.38
+ORD-2023-00360,2023-01-12,2023-01-14,Books,Fiction Novel,Asia,Mumbai,Home Office,2,13.12,21.39,18.48,0.09
+ORD-2023-00361,2023-08-27,2023-08-30,Clothing,Dress,Asia,Tokyo,Corporate,6,137.64,752.88,8.83,227.49
+ORD-2023-00362,2023-07-05,2023-07-06,Clothing,Sneakers,North America,New York,Corporate,7,52.37,293.55,19.93,68.99
+ORD-2023-00363,2023-12-08,2023-12-14,Clothing,T-Shirt,Europe,London,Corporate,3,94.25,230.57,18.45,49.99
+ORD-2023-00364,2023-07-09,2023-07-12,Home & Garden,Rug,North America,Chicago,Home Office,9,426.09,3744.97,2.34,871.84
+ORD-2023-00365,2023-07-12,2023-07-15,Food & Beverages,Coffee,Oceania,Melbourne,Home Office,2,23.04,46.02,0.14,7.41
+ORD-2023-00366,2023-02-16,2023-02-20,Food & Beverages,Coffee,South America,São Paulo,Home Office,1,19.75,18.87,4.44,1.17
+ORD-2023-00367,2023-08-03,2023-08-08,Electronics,Headphones,Europe,Madrid,Consumer,3,878.21,2502.83,5.0,135.8
+ORD-2023-00368,2023-11-11,2023-11-16,Clothing,Dress,South America,Buenos Aires,Consumer,4,74.37,276.16,7.16,64.25
+ORD-2023-00369,2023-02-18,2023-02-24,Books,Fiction Novel,North America,Mexico City,Home Office,4,27.34,98.73,9.71,7.24
+ORD-2023-00370,2023-12-24,2023-12-28,Sports,Tennis Racket,Oceania,Sydney,Home Office,10,113.66,1002.48,11.8,117.9
+ORD-2023-00371,2023-07-24,2023-07-28,Books,Fiction Novel,Africa,Lagos,Corporate,6,30.42,177.23,2.9,26.66
+ORD-2023-00372,2023-01-30,2023-02-02,Sports,Dumbbells,Africa,Lagos,Home Office,1,128.39,121.03,5.73,20.1
+ORD-2023-00373,2023-12-24,2023-12-30,Electronics,Camera,North America,Los Angeles,Home Office,8,1110.75,8493.02,4.42,1196.53
+ORD-2023-00374,2023-10-13,2023-10-15,Home & Garden,Furniture,South America,Santiago,Consumer,7,214.67,1405.09,6.49,207.9
+ORD-2023-00375,2023-08-19,2023-08-26,Books,Magazine,Africa,Nairobi,Home Office,1,35.51,28.55,19.6,-0.65
+ORD-2023-00376,2023-08-29,2023-08-30,Food & Beverages,Coffee,Asia,Shanghai,Corporate,4,14.34,50.53,11.93,1.44
+ORD-2023-00377,2023-03-29,2023-04-03,Home & Garden,Kitchen Set,Europe,Madrid,Home Office,6,274.74,1429.02,13.31,128.67
+ORD-2023-00378,2023-11-05,2023-11-10,Home & Garden,Furniture,Asia,Singapore,Home Office,8,245.17,1868.11,4.75,438.44
+ORD-2023-00379,2023-10-30,2023-11-04,Sports,Bicycle,Asia,Dubai,Home Office,10,112.92,1066.66,5.54,177.6
+ORD-2023-00380,2023-05-13,2023-05-19,Books,Magazine,South America,Buenos Aires,Home Office,7,23.2,136.04,16.25,8.96
+ORD-2023-00381,2023-05-11,2023-05-13,Clothing,Jacket,South America,Santiago,Consumer,1,102.33,83.85,18.06,11.35
+ORD-2023-00382,2023-07-21,2023-07-23,Books,Biography,South America,São Paulo,Home Office,4,18.68,64.17,14.12,1.09
+ORD-2023-00383,2023-01-21,2023-01-23,Food & Beverages,Coffee,Oceania,Auckland,Home Office,10,18.1,147.39,18.56,1.96
+ORD-2023-00384,2023-03-31,2023-04-04,Home & Garden,Rug,Asia,Dubai,Home Office,6,272.35,1589.94,2.7,359.09
+ORD-2023-00385,2023-05-26,2023-05-27,Sports,Tennis Racket,Asia,Tokyo,Consumer,8,94.05,641.43,14.75,94.77
+ORD-2023-00386,2023-09-20,2023-09-21,Books,Textbook,Europe,Madrid,Consumer,7,46.71,265.53,18.79,-6.6
+ORD-2023-00387,2023-08-22,2023-08-27,Electronics,Tablet,Africa,Nairobi,Corporate,4,1376.31,5136.6,6.7,625.41
+ORD-2023-00388,2023-09-05,2023-09-11,Electronics,Tablet,Asia,Tokyo,Home Office,1,715.12,654.27,8.51,27.22
+ORD-2023-00389,2023-06-27,2023-06-28,Books,Biography,Oceania,Sydney,Home Office,6,21.95,120.13,8.79,8.35
+ORD-2023-00390,2023-02-05,2023-02-06,Clothing,T-Shirt,North America,Toronto,Corporate,5,109.01,462.85,15.08,106.88
+ORD-2023-00391,2023-04-15,2023-04-22,Books,Magazine,South America,São Paulo,Consumer,8,15.19,117.93,2.96,22.45
+ORD-2023-00392,2023-01-17,2023-01-18,Clothing,T-Shirt,North America,Toronto,Consumer,8,54.97,434.95,1.09,117.05
+ORD-2023-00393,2023-04-23,2023-04-24,Sports,Tennis Racket,Europe,Rome,Corporate,8,192.02,1397.66,9.02,230.6
+ORD-2023-00394,2023-07-20,2023-07-23,Food & Beverages,Tea,North America,Chicago,Home Office,4,20.1,77.07,4.14,5.37
+ORD-2023-00395,2023-07-28,2023-08-02,Food & Beverages,Juice,South America,São Paulo,Consumer,7,5.4,35.43,6.31,4.51
+ORD-2023-00396,2023-08-11,2023-08-18,Books,Fiction Novel,South America,Buenos Aires,Consumer,10,38.25,326.65,14.6,30.24
+ORD-2023-00397,2023-02-15,2023-02-19,Food & Beverages,Coffee,Africa,Nairobi,Consumer,8,16.86,125.26,7.13,4.56
+ORD-2023-00398,2023-11-15,2023-11-18,Home & Garden,Kitchen Set,North America,Toronto,Consumer,1,241.77,234.3,3.09,42.22
+ORD-2023-00399,2023-04-30,2023-05-07,Sports,Tennis Racket,Africa,Lagos,Consumer,10,115.21,1096.79,4.8,262.2
+ORD-2023-00400,2023-02-20,2023-02-21,Clothing,T-Shirt,South America,Santiago,Consumer,1,26.04,22.5,13.57,5.02
+ORD-2023-00401,2023-08-06,2023-08-12,Clothing,Dress,Africa,Casablanca,Home Office,10,46.68,443.09,5.08,151.42
+ORD-2023-00402,2023-01-14,2023-01-21,Electronics,Smartphone,North America,New York,Corporate,1,461.71,404.15,12.47,32.13
+ORD-2023-00403,2023-12-16,2023-12-22,Clothing,T-Shirt,North America,Toronto,Consumer,5,149.26,630.83,15.47,101.72
+ORD-2023-00404,2023-06-16,2023-06-23,Food & Beverages,Coffee,North America,Chicago,Corporate,6,22.48,132.24,1.94,14.37
+ORD-2023-00405,2023-05-15,2023-05-16,Books,Biography,South America,Buenos Aires,Corporate,7,21.66,151.54,0.07,30.94
+ORD-2023-00406,2023-04-18,2023-04-24,Home & Garden,Lamp,North America,Los Angeles,Home Office,6,411.04,2097.32,14.96,446.63
+ORD-2023-00407,2023-05-18,2023-05-20,Books,Fiction Novel,South America,Buenos Aires,Home Office,1,20.39,18.78,7.91,2.35
+ORD-2023-00408,2023-12-08,2023-12-11,Sports,Dumbbells,Europe,Madrid,Corporate,2,263.12,428.46,18.58,40.14
+ORD-2023-00409,2023-11-14,2023-11-21,Books,Biography,North America,Mexico City,Consumer,7,17.08,102.19,14.54,8.87
+ORD-2023-00410,2023-04-04,2023-04-10,Food & Beverages,Chocolate,South America,Bogotá,Consumer,8,5.2,37.19,10.64,2.75
+ORD-2023-00411,2023-10-16,2023-10-17,Home & Garden,Lamp,South America,Buenos Aires,Consumer,2,99.35,160.75,19.1,5.83
+ORD-2023-00412,2023-11-14,2023-11-16,Books,Fiction Novel,North America,Mexico City,Home Office,6,41.88,206.84,17.69,11.43
+ORD-2023-00413,2023-04-07,2023-04-12,Clothing,Jeans,Oceania,Auckland,Consumer,3,143.16,363.68,15.32,65.34
+ORD-2023-00414,2023-10-20,2023-10-21,Books,Cookbook,Europe,Rome,Consumer,7,33.67,213.57,9.4,26.48
+ORD-2023-00415,2023-09-02,2023-09-07,Home & Garden,Lamp,Oceania,Sydney,Corporate,10,384.46,3675.07,4.41,646.55
+ORD-2023-00416,2023-01-14,2023-01-16,Food & Beverages,Snacks,Oceania,Brisbane,Home Office,2,7.97,13.67,14.26,0.08
+ORD-2023-00417,2023-01-30,2023-01-31,Sports,Dumbbells,Oceania,Melbourne,Corporate,7,194.02,1354.39,0.28,311.73
+ORD-2023-00418,2023-02-02,2023-02-07,Food & Beverages,Chocolate,Africa,Casablanca,Home Office,10,28.0,244.28,12.75,18.62
+ORD-2023-00419,2023-02-25,2023-02-27,Electronics,Smartphone,Oceania,Auckland,Corporate,8,1141.84,7409.35,18.89,-329.77
+ORD-2023-00420,2023-10-12,2023-10-13,Food & Beverages,Tea,North America,New York,Home Office,6,20.21,108.12,10.84,4.99
+ORD-2023-00421,2023-08-10,2023-08-17,Home & Garden,Rug,South America,Buenos Aires,Home Office,3,250.32,724.7,3.5,139.39
+ORD-2023-00422,2023-11-16,2023-11-22,Electronics,Camera,Oceania,Melbourne,Consumer,3,1131.51,3252.36,4.19,440.95
+ORD-2023-00423,2023-02-11,2023-02-17,Clothing,Jacket,Oceania,Melbourne,Corporate,8,145.42,1064.91,8.46,348.96
+ORD-2023-00424,2023-11-12,2023-11-13,Electronics,Headphones,North America,Chicago,Corporate,6,1156.41,6538.12,5.77,586.84
+ORD-2023-00425,2023-03-12,2023-03-14,Electronics,Camera,Asia,Mumbai,Home Office,9,1477.67,10844.21,18.46,-1097.77
+ORD-2023-00426,2023-12-27,2023-12-30,Electronics,Smartphone,North America,Chicago,Home Office,4,1185.42,4196.1,11.51,352.7
+ORD-2023-00427,2023-01-21,2023-01-24,Home & Garden,Plant,Asia,Singapore,Consumer,4,125.23,415.63,17.03,49.87
+ORD-2023-00428,2023-05-27,2023-06-03,Clothing,Jeans,South America,Santiago,Home Office,1,78.09,62.71,19.7,9.87
+ORD-2023-00429,2023-07-30,2023-08-05,Food & Beverages,Tea,Europe,Madrid,Corporate,2,25.32,45.65,9.84,4.18
+ORD-2023-00430,2023-06-25,2023-07-02,Home & Garden,Furniture,Asia,Tokyo,Home Office,3,261.14,727.6,7.13,109.86
+ORD-2023-00431,2023-05-10,2023-05-17,Home & Garden,Kitchen Set,Europe,Berlin,Home Office,8,181.64,1277.41,12.09,303.88
+ORD-2023-00432,2023-03-27,2023-03-31,Clothing,Jacket,Africa,Casablanca,Consumer,5,57.94,263.17,9.16,46.42
+ORD-2023-00433,2023-04-16,2023-04-17,Books,Magazine,Asia,Singapore,Consumer,1,43.79,35.82,18.2,-0.46
+ORD-2023-00434,2023-09-14,2023-09-16,Electronics,Smartphone,South America,São Paulo,Home Office,4,524.5,1918.4,8.56,162.27
+ORD-2023-00435,2023-11-22,2023-11-26,Electronics,Laptop,North America,New York,Home Office,8,230.34,1630.48,11.52,153.67
+ORD-2023-00436,2023-07-13,2023-07-18,Sports,Tennis Racket,Africa,Casablanca,Corporate,1,82.61,72.18,12.62,10.17
+ORD-2023-00437,2023-04-21,2023-04-24,Clothing,Jeans,South America,Bogotá,Corporate,10,56.43,529.32,6.2,158.04
+ORD-2023-00438,2023-06-19,2023-06-24,Food & Beverages,Coffee,Asia,Singapore,Corporate,4,16.57,62.58,5.59,8.92
+ORD-2023-00439,2023-09-20,2023-09-23,Books,Fiction Novel,South America,Santiago,Home Office,10,21.45,196.24,8.51,18.49
+ORD-2023-00440,2023-11-04,2023-11-05,Home & Garden,Furniture,Europe,Madrid,Consumer,6,389.22,2310.41,1.07,724.55
+ORD-2023-00441,2023-10-26,2023-11-02,Electronics,Camera,Asia,Dubai,Corporate,1,1135.36,971.44,14.44,19.33
+ORD-2023-00442,2023-03-27,2023-03-31,Sports,Bicycle,Europe,Rome,Corporate,8,193.19,1261.88,18.35,106.66
+ORD-2023-00443,2023-09-29,2023-10-03,Home & Garden,Plant,South America,Lima,Corporate,8,435.49,3203.48,8.05,877.77
+ORD-2023-00444,2023-06-15,2023-06-17,Sports,Tennis Racket,Africa,Johannesburg,Consumer,3,152.09,423.94,7.09,64.44
+ORD-2023-00445,2023-09-22,2023-09-29,Food & Beverages,Coffee,Africa,Lagos,Corporate,1,23.94,19.4,18.95,-1.97
+ORD-2023-00446,2023-01-27,2023-02-01,Sports,Yoga Mat,North America,Chicago,Home Office,2,213.62,393.93,7.8,53.74
+ORD-2023-00447,2023-07-16,2023-07-19,Clothing,T-Shirt,North America,Mexico City,Corporate,2,35.26,57.38,18.62,9.84
+ORD-2023-00448,2023-01-14,2023-01-18,Food & Beverages,Juice,Oceania,Melbourne,Corporate,8,23.74,181.76,4.3,19.24
+ORD-2023-00449,2023-02-24,2023-02-26,Electronics,Laptop,South America,Lima,Corporate,1,690.94,561.96,18.67,-38.76
+ORD-2023-00450,2023-05-08,2023-05-12,Electronics,Camera,North America,Toronto,Corporate,3,1167.22,2983.4,14.8,152.1
+ORD-2023-00451,2023-06-14,2023-06-17,Books,Biography,Europe,Rome,Consumer,1,19.59,18.79,4.11,2.88
+ORD-2023-00452,2023-08-09,2023-08-13,Clothing,T-Shirt,North America,New York,Home Office,7,21.15,146.86,0.79,39.21
+ORD-2023-00453,2023-12-01,2023-12-06,Home & Garden,Furniture,Oceania,Sydney,Home Office,2,318.92,517.77,18.82,88.81
+ORD-2023-00454,2023-08-21,2023-08-23,Books,Textbook,Africa,Cairo,Consumer,10,15.77,149.96,4.9,29.47
+ORD-2023-00455,2023-04-25,2023-04-27,Food & Beverages,Snacks,South America,Bogotá,Consumer,1,11.67,10.03,14.03,0.08
+ORD-2023-00456,2023-04-02,2023-04-06,Food & Beverages,Tea,Asia,Dubai,Corporate,2,16.39,30.69,6.36,3.76
+ORD-2023-00457,2023-07-13,2023-07-19,Clothing,T-Shirt,South America,Bogotá,Corporate,1,66.54,64.06,3.72,18.78
+ORD-2023-00458,2023-09-17,2023-09-22,Food & Beverages,Chocolate,South America,Bogotá,Home Office,8,29.27,228.74,2.3,19.2
+ORD-2023-00459,2023-12-04,2023-12-10,Home & Garden,Lamp,North America,Mexico City,Consumer,3,266.11,781.27,2.14,215.85
+ORD-2023-00460,2023-08-24,2023-08-30,Electronics,Tablet,Oceania,Perth,Home Office,1,1421.12,1245.85,12.33,35.47
+ORD-2023-00461,2023-08-16,2023-08-17,Home & Garden,Lamp,Africa,Cairo,Consumer,3,349.35,842.28,19.63,122.52
+ORD-2023-00462,2023-10-06,2023-10-13,Food & Beverages,Snacks,Africa,Johannesburg,Consumer,2,16.27,29.99,7.83,1.29
+ORD-2023-00463,2023-01-18,2023-01-23,Books,Fiction Novel,Africa,Nairobi,Consumer,7,21.95,144.27,6.11,27.18
+ORD-2023-00464,2023-05-26,2023-05-27,Electronics,Smartphone,North America,Chicago,Home Office,9,626.08,5189.09,7.91,386.95
+ORD-2023-00465,2023-05-29,2023-05-30,Food & Beverages,Coffee,South America,São Paulo,Consumer,7,23.57,152.34,7.67,8.68
+ORD-2023-00466,2023-11-21,2023-11-26,Electronics,Laptop,Europe,London,Consumer,10,864.27,7971.64,7.76,731.22
+ORD-2023-00467,2023-09-17,2023-09-20,Food & Beverages,Snacks,Africa,Johannesburg,Corporate,10,17.61,154.72,12.15,12.65
+ORD-2023-00468,2023-08-21,2023-08-25,Electronics,Tablet,Europe,Berlin,Consumer,10,1159.04,9737.22,15.99,-259.74
+ORD-2023-00469,2023-12-02,2023-12-08,Electronics,Laptop,Oceania,Brisbane,Consumer,7,1054.56,6351.89,13.95,-263.41
+ORD-2023-00470,2023-01-06,2023-01-12,Books,Cookbook,North America,Mexico City,Corporate,2,22.22,41.57,6.46,7.0
+ORD-2023-00471,2023-11-01,2023-11-03,Home & Garden,Kitchen Set,Oceania,Melbourne,Consumer,8,159.38,1178.16,7.6,303.77
+ORD-2023-00472,2023-04-05,2023-04-11,Food & Beverages,Tea,Oceania,Melbourne,Home Office,9,19.43,167.51,4.23,12.07
+ORD-2023-00473,2023-05-23,2023-05-27,Books,Textbook,Europe,Berlin,Consumer,2,23.28,42.81,8.04,4.29
+ORD-2023-00474,2023-11-12,2023-11-16,Books,Biography,South America,Lima,Corporate,10,30.82,250.2,18.82,16.03
+ORD-2023-00475,2023-06-03,2023-06-06,Clothing,Sneakers,Africa,Casablanca,Consumer,5,53.8,245.83,8.61,79.87
+ORD-2023-00476,2023-10-26,2023-11-02,Home & Garden,Rug,North America,Toronto,Consumer,3,53.35,142.04,11.25,34.34
+ORD-2023-00477,2023-05-05,2023-05-10,Electronics,Camera,Oceania,Brisbane,Consumer,7,388.46,2410.54,11.35,121.9
+ORD-2023-00478,2023-09-16,2023-09-18,Electronics,Smartphone,North America,Los Angeles,Home Office,4,1428.86,5128.99,10.26,134.17
+ORD-2023-00479,2023-02-08,2023-02-12,Electronics,Camera,Oceania,Perth,Corporate,3,407.44,1211.56,0.88,131.02
+ORD-2023-00480,2023-07-28,2023-08-01,Home & Garden,Furniture,South America,Lima,Home Office,5,320.58,1428.02,10.91,344.23
+ORD-2023-00481,2023-11-06,2023-11-08,Food & Beverages,Juice,North America,Chicago,Consumer,6,28.37,153.38,9.9,2.52
+ORD-2023-00482,2023-03-28,2023-04-01,Home & Garden,Lamp,Oceania,Sydney,Home Office,6,125.72,713.82,5.37,195.73
+ORD-2023-00483,2023-06-14,2023-06-21,Sports,Football,South America,São Paulo,Corporate,10,100.91,966.77,4.2,215.84
+ORD-2023-00484,2023-03-22,2023-03-23,Clothing,Jacket,Europe,Paris,Corporate,4,137.79,525.33,4.68,160.66
+ORD-2023-00485,2023-08-26,2023-09-02,Sports,Tennis Racket,South America,Bogotá,Corporate,5,269.3,1107.81,17.73,148.93
+ORD-2023-00486,2023-02-20,2023-02-22,Books,Magazine,Oceania,Auckland,Consumer,7,44.38,258.98,16.64,8.28
+ORD-2023-00487,2023-07-13,2023-07-20,Electronics,Camera,North America,Mexico City,Corporate,7,1034.62,6551.9,9.53,510.58
+ORD-2023-00488,2023-04-30,2023-05-02,Sports,Yoga Mat,Asia,Tokyo,Home Office,1,281.48,272.08,3.34,58.92
+ORD-2023-00489,2023-05-11,2023-05-13,Electronics,Laptop,South America,Bogotá,Corporate,3,549.47,1481.92,10.1,10.29
+ORD-2023-00490,2023-10-16,2023-10-19,Electronics,Smartphone,Asia,Shanghai,Corporate,3,1490.01,3787.24,15.28,7.1
+ORD-2023-00491,2023-08-29,2023-09-02,Food & Beverages,Tea,Asia,Tokyo,Home Office,10,5.68,48.14,15.17,0.69
+ORD-2023-00492,2023-01-15,2023-01-18,Books,Textbook,Oceania,Melbourne,Home Office,8,34.02,245.05,9.95,30.1
+ORD-2023-00493,2023-08-11,2023-08-15,Books,Biography,South America,Buenos Aires,Consumer,7,23.04,135.19,16.19,13.66
+ORD-2023-00494,2023-10-27,2023-11-03,Sports,Dumbbells,Asia,Mumbai,Corporate,8,42.79,329.4,3.77,62.01
+ORD-2023-00495,2023-06-30,2023-07-01,Food & Beverages,Snacks,Africa,Lagos,Corporate,7,29.18,199.73,2.23,29.28
+ORD-2023-00496,2023-10-13,2023-10-14,Home & Garden,Plant,Africa,Lagos,Home Office,10,71.09,580.56,18.33,59.28
+ORD-2023-00497,2023-10-20,2023-10-27,Electronics,Laptop,Asia,Mumbai,Consumer,8,1235.82,7927.92,19.81,-152.82
+ORD-2023-00498,2023-06-14,2023-06-21,Home & Garden,Furniture,North America,Toronto,Corporate,3,487.94,1385.91,5.32,218.78
+ORD-2023-00499,2023-08-02,2023-08-04,Books,Fiction Novel,Oceania,Sydney,Consumer,9,47.25,419.09,1.45,83.4
+ORD-2023-00500,2023-01-04,2023-01-05,Clothing,Sneakers,Oceania,Auckland,Corporate,10,106.98,931.01,12.97,165.91
+ORD-2023-00501,2023-04-03,2023-04-09,Home & Garden,Kitchen Set,Asia,Shanghai,Corporate,6,65.73,367.27,6.87,104.72
+ORD-2023-00502,2023-10-17,2023-10-18,Clothing,Jeans,Oceania,Melbourne,Home Office,1,25.69,24.62,4.18,8.97
+ORD-2023-00503,2023-09-04,2023-09-09,Sports,Tennis Racket,South America,Buenos Aires,Home Office,4,214.85,739.2,13.99,96.71
+ORD-2023-00504,2023-07-31,2023-08-06,Books,Textbook,Africa,Nairobi,Consumer,8,29.9,228.11,4.63,25.6
+ORD-2023-00505,2023-11-10,2023-11-17,Books,Cookbook,South America,Buenos Aires,Home Office,3,21.41,60.47,5.84,8.48
+ORD-2023-00506,2023-08-31,2023-09-04,Electronics,Tablet,Europe,Berlin,Consumer,6,618.46,3426.75,7.65,359.48
+ORD-2023-00507,2023-05-03,2023-05-05,Electronics,Tablet,Oceania,Auckland,Consumer,4,460.35,1718.02,6.7,129.99
+ORD-2023-00508,2023-11-11,2023-11-18,Food & Beverages,Tea,Europe,Madrid,Home Office,5,14.43,61.72,14.47,2.87
+ORD-2023-00509,2023-04-12,2023-04-19,Sports,Dumbbells,Asia,Tokyo,Home Office,3,123.57,337.48,8.96,42.28
+ORD-2023-00510,2023-09-08,2023-09-15,Books,Biography,North America,Toronto,Consumer,8,36.17,260.02,10.15,19.36
+ORD-2023-00511,2023-02-17,2023-02-22,Clothing,Jeans,Europe,Rome,Home Office,7,46.27,303.36,6.35,61.78
+ORD-2023-00512,2023-04-13,2023-04-19,Home & Garden,Rug,South America,Lima,Corporate,4,153.24,527.42,13.95,103.31
+ORD-2023-00513,2023-10-19,2023-10-22,Home & Garden,Lamp,Europe,Rome,Consumer,3,170.34,461.75,9.64,96.91
+ORD-2023-00514,2023-11-28,2023-11-30,Food & Beverages,Chocolate,Africa,Casablanca,Corporate,6,15.19,88.25,3.16,13.86
+ORD-2023-00515,2023-08-22,2023-08-28,Sports,Dumbbells,South America,Bogotá,Corporate,1,281.12,233.28,17.02,17.37
+ORD-2023-00516,2023-08-31,2023-09-01,Electronics,Laptop,Africa,Casablanca,Home Office,7,1337.68,7682.4,17.96,57.54
+ORD-2023-00517,2023-01-16,2023-01-17,Clothing,Jacket,Asia,Singapore,Consumer,4,110.18,422.14,4.21,93.66
+ORD-2023-00518,2023-12-21,2023-12-22,Books,Magazine,Oceania,Brisbane,Consumer,9,41.67,311.64,16.91,10.85
+ORD-2023-00519,2023-03-23,2023-03-30,Home & Garden,Rug,Europe,Rome,Consumer,4,343.05,1121.72,18.26,79.92
+ORD-2023-00520,2023-06-29,2023-06-30,Clothing,Jeans,North America,Los Angeles,Corporate,3,148.9,413.13,7.52,110.23
+ORD-2023-00521,2023-09-13,2023-09-14,Food & Beverages,Coffee,Oceania,Auckland,Consumer,4,10.77,35.22,18.2,-2.23
+ORD-2023-00522,2023-05-22,2023-05-24,Clothing,Sneakers,South America,Lima,Home Office,8,66.93,498.48,6.9,174.93
+ORD-2023-00523,2023-01-26,2023-01-27,Home & Garden,Kitchen Set,Oceania,Melbourne,Corporate,6,470.02,2661.16,5.64,728.97
+ORD-2023-00524,2023-05-21,2023-05-27,Electronics,Camera,Asia,Tokyo,Corporate,7,418.22,2878.08,1.69,253.53
+ORD-2023-00525,2023-03-15,2023-03-20,Clothing,Jacket,Asia,Shanghai,Consumer,6,116.96,660.7,5.85,170.24
+ORD-2023-00526,2023-04-30,2023-05-01,Home & Garden,Rug,South America,Santiago,Home Office,10,58.98,500.4,15.16,38.44
+ORD-2023-00527,2023-12-02,2023-12-07,Books,Fiction Novel,North America,Los Angeles,Corporate,7,25.95,163.77,9.83,21.47
+ORD-2023-00528,2023-07-23,2023-07-25,Electronics,Laptop,South America,Santiago,Consumer,9,396.18,2963.5,16.89,94.16
+ORD-2023-00529,2023-08-15,2023-08-20,Books,Cookbook,South America,Santiago,Consumer,5,44.42,204.75,7.81,17.52
+ORD-2023-00530,2023-05-18,2023-05-25,Electronics,Camera,Europe,Madrid,Corporate,7,1065.51,6477.25,13.16,167.65
+ORD-2023-00531,2023-06-20,2023-06-26,Electronics,Headphones,Asia,Dubai,Corporate,7,299.52,1850.93,11.72,-27.69
+ORD-2023-00532,2023-02-04,2023-02-05,Home & Garden,Plant,South America,Santiago,Corporate,8,197.12,1450.44,8.03,328.57
+ORD-2023-00533,2023-02-16,2023-02-21,Sports,Football,North America,Mexico City,Consumer,3,161.66,454.8,6.22,76.19
+ORD-2023-00534,2023-01-23,2023-01-25,Books,Fiction Novel,Asia,Singapore,Consumer,4,29.11,109.26,6.18,15.36
+ORD-2023-00535,2023-03-04,2023-03-07,Home & Garden,Rug,Asia,Dubai,Corporate,4,365.84,1458.67,0.32,371.36
+ORD-2023-00536,2023-12-04,2023-12-08,Clothing,T-Shirt,Europe,Madrid,Corporate,2,56.53,95.46,15.57,22.49
+ORD-2023-00537,2023-06-20,2023-06-21,Food & Beverages,Coffee,South America,Lima,Home Office,5,13.4,62.2,7.13,2.81
+ORD-2023-00538,2023-08-09,2023-08-15,Electronics,Smartphone,South America,Bogotá,Home Office,7,387.03,2292.82,15.37,109.4
+ORD-2023-00539,2023-03-13,2023-03-14,Food & Beverages,Coffee,Asia,Singapore,Consumer,2,9.81,16.34,16.69,0.21
+ORD-2023-00540,2023-10-03,2023-10-08,Books,Cookbook,South America,São Paulo,Home Office,10,39.56,322.62,18.45,0.39
+ORD-2023-00541,2023-05-20,2023-05-22,Electronics,Laptop,South America,Buenos Aires,Home Office,1,1106.94,907.8,17.99,-34.07
+ORD-2023-00542,2023-01-30,2023-02-05,Books,Textbook,Oceania,Brisbane,Consumer,1,30.21,27.39,9.33,4.04
+ORD-2023-00543,2023-07-04,2023-07-10,Food & Beverages,Tea,South America,Buenos Aires,Corporate,7,16.91,117.05,1.12,11.02
+ORD-2023-00544,2023-09-14,2023-09-16,Electronics,Smartphone,Oceania,Melbourne,Consumer,8,1290.1,9156.6,11.28,-1.36
+ORD-2023-00545,2023-12-15,2023-12-22,Home & Garden,Furniture,Oceania,Melbourne,Consumer,9,388.44,2899.08,17.07,325.74
+ORD-2023-00546,2023-02-05,2023-02-06,Clothing,Jacket,South America,Santiago,Corporate,1,88.18,85.47,3.06,20.04
+ORD-2023-00547,2023-07-31,2023-08-07,Home & Garden,Rug,North America,Mexico City,Home Office,2,154.47,267.96,13.26,23.05
+ORD-2023-00548,2023-10-03,2023-10-05,Electronics,Headphones,Africa,Lagos,Home Office,3,1177.67,3360.78,4.87,331.81
+ORD-2023-00549,2023-05-18,2023-05-23,Home & Garden,Plant,North America,Mexico City,Consumer,3,288.48,769.76,11.06,125.36
+ORD-2023-00550,2023-10-13,2023-10-20,Sports,Football,Europe,Rome,Home Office,1,281.02,252.91,10.0,48.74
+ORD-2023-00551,2023-07-18,2023-07-23,Home & Garden,Kitchen Set,Africa,Casablanca,Corporate,2,486.89,972.14,0.17,235.99
+ORD-2023-00552,2023-11-11,2023-11-18,Sports,Dumbbells,Asia,Singapore,Home Office,7,242.66,1485.76,12.53,156.69
+ORD-2023-00553,2023-08-20,2023-08-23,Food & Beverages,Tea,Europe,Berlin,Consumer,3,8.66,25.21,3.0,3.07
+ORD-2023-00554,2023-07-19,2023-07-25,Books,Textbook,Asia,Singapore,Corporate,4,35.41,133.47,5.75,24.82
+ORD-2023-00555,2023-09-28,2023-10-03,Home & Garden,Furniture,South America,Bogotá,Home Office,10,195.8,1597.99,18.39,153.17
+ORD-2023-00556,2023-07-21,2023-07-28,Electronics,Camera,South America,Santiago,Home Office,1,634.71,571.86,9.9,53.16
+ORD-2023-00557,2023-09-21,2023-09-23,Home & Garden,Furniture,South America,Buenos Aires,Home Office,1,269.81,243.4,9.79,49.78
+ORD-2023-00558,2023-08-13,2023-08-19,Sports,Football,Africa,Nairobi,Home Office,7,71.28,454.36,8.93,90.52
+ORD-2023-00559,2023-04-03,2023-04-10,Food & Beverages,Snacks,North America,Mexico City,Home Office,4,21.83,86.66,0.78,9.17
+ORD-2023-00560,2023-07-12,2023-07-15,Clothing,Jeans,Asia,Mumbai,Corporate,5,143.92,650.74,9.57,111.83
+ORD-2023-00561,2023-09-24,2023-10-01,Electronics,Headphones,Africa,Cairo,Home Office,5,436.89,1807.63,17.25,-46.08
+ORD-2023-00562,2023-05-08,2023-05-13,Electronics,Camera,Africa,Nairobi,Corporate,6,769.35,4291.13,7.04,347.23
+ORD-2023-00563,2023-04-29,2023-05-05,Food & Beverages,Juice,North America,Mexico City,Corporate,6,28.37,149.12,12.4,-2.37
+ORD-2023-00564,2023-04-04,2023-04-06,Home & Garden,Kitchen Set,Asia,Shanghai,Corporate,10,206.56,1951.04,5.55,588.88
+ORD-2023-00565,2023-05-14,2023-05-16,Books,Biography,North America,New York,Corporate,8,13.31,91.09,14.44,2.18
+ORD-2023-00566,2023-09-29,2023-10-04,Food & Beverages,Tea,Africa,Johannesburg,Home Office,6,13.22,68.93,13.12,1.72
+ORD-2023-00567,2023-10-24,2023-10-26,Clothing,Sneakers,North America,Mexico City,Home Office,3,138.78,373.47,10.3,71.7
+ORD-2023-00568,2023-05-02,2023-05-09,Sports,Bicycle,Oceania,Auckland,Corporate,3,297.9,807.64,9.63,130.67
+ORD-2023-00569,2023-09-16,2023-09-23,Electronics,Tablet,Europe,Madrid,Corporate,10,708.82,5968.42,15.8,-399.78
+ORD-2023-00570,2023-12-15,2023-12-19,Electronics,Headphones,Europe,Madrid,Corporate,4,1195.09,3989.88,16.54,82.45
+ORD-2023-00571,2023-05-04,2023-05-06,Food & Beverages,Coffee,Europe,London,Corporate,5,18.77,86.26,8.08,3.01
+ORD-2023-00572,2023-01-15,2023-01-17,Home & Garden,Furniture,Europe,Rome,Consumer,2,335.71,584.78,12.9,95.12
+ORD-2023-00573,2023-10-21,2023-10-28,Sports,Football,Asia,Tokyo,Home Office,1,253.02,224.39,11.31,39.43
+ORD-2023-00574,2023-10-08,2023-10-10,Sports,Tennis Racket,Asia,Shanghai,Consumer,8,43.77,292.41,16.49,19.96
+ORD-2023-00575,2023-07-08,2023-07-09,Books,Textbook,North America,Toronto,Corporate,9,42.7,312.45,18.7,0.88
+ORD-2023-00576,2023-12-22,2023-12-28,Food & Beverages,Tea,Asia,Dubai,Corporate,2,24.65,45.13,8.45,1.77
+ORD-2023-00577,2023-02-19,2023-02-23,Books,Fiction Novel,Oceania,Auckland,Home Office,4,29.02,111.18,4.23,15.49
+ORD-2023-00578,2023-10-27,2023-11-01,Food & Beverages,Snacks,Africa,Casablanca,Home Office,8,21.7,167.38,3.6,13.23
+ORD-2023-00579,2023-10-18,2023-10-20,Food & Beverages,Juice,Asia,Singapore,Corporate,2,19.44,35.06,9.83,2.34
+ORD-2023-00580,2023-05-02,2023-05-04,Electronics,Tablet,Africa,Cairo,Corporate,5,1341.17,6202.73,7.5,485.28
+ORD-2023-00581,2023-12-01,2023-12-07,Electronics,Tablet,Africa,Nairobi,Consumer,7,923.98,5704.32,11.8,207.58
+ORD-2023-00582,2023-08-13,2023-08-19,Food & Beverages,Snacks,Africa,Lagos,Home Office,6,6.61,37.54,5.32,4.54
+ORD-2023-00583,2023-05-31,2023-06-04,Electronics,Camera,South America,Buenos Aires,Corporate,2,999.97,1933.83,3.31,216.38
+ORD-2023-00584,2023-08-17,2023-08-21,Food & Beverages,Tea,Europe,Madrid,Home Office,6,19.61,108.36,7.91,9.57
+ORD-2023-00585,2023-10-20,2023-10-23,Clothing,Sneakers,South America,Buenos Aires,Consumer,2,139.75,233.49,16.46,33.95
+ORD-2023-00586,2023-12-21,2023-12-23,Sports,Yoga Mat,North America,Toronto,Consumer,4,110.44,374.07,15.32,28.36
+ORD-2023-00587,2023-12-28,2024-01-04,Food & Beverages,Chocolate,North America,New York,Corporate,8,17.17,115.82,15.67,-4.93
+ORD-2023-00588,2023-12-22,2023-12-24,Home & Garden,Kitchen Set,Europe,London,Consumer,8,292.63,2126.44,9.17,466.67
+ORD-2023-00589,2023-07-07,2023-07-11,Sports,Yoga Mat,Europe,Berlin,Home Office,1,65.25,65.16,0.14,13.54
+ORD-2023-00590,2023-05-17,2023-05-24,Books,Magazine,South America,São Paulo,Consumer,6,20.92,106.17,15.41,3.9
+ORD-2023-00591,2023-09-07,2023-09-14,Clothing,Jacket,Europe,Rome,Home Office,1,41.07,40.69,0.92,14.65
+ORD-2023-00592,2023-12-28,2024-01-04,Home & Garden,Furniture,Oceania,Brisbane,Corporate,9,264.41,2207.81,7.22,526.42
+ORD-2023-00593,2023-09-08,2023-09-15,Food & Beverages,Chocolate,North America,Los Angeles,Consumer,10,12.69,113.49,10.59,9.72
+ORD-2023-00594,2023-05-31,2023-06-06,Food & Beverages,Coffee,Oceania,Melbourne,Corporate,4,20.91,76.18,8.91,5.68
+ORD-2023-00595,2023-05-03,2023-05-10,Electronics,Smartphone,Africa,Casablanca,Consumer,8,905.97,6585.23,9.14,172.92
+ORD-2023-00596,2023-01-22,2023-01-26,Home & Garden,Kitchen Set,Europe,Madrid,Home Office,5,157.0,770.24,1.88,155.57
+ORD-2023-00597,2023-04-10,2023-04-15,Food & Beverages,Chocolate,North America,Mexico City,Consumer,6,18.19,90.66,16.92,-1.84
+ORD-2023-00598,2023-04-27,2023-05-02,Clothing,Jeans,Asia,Singapore,Consumer,10,58.17,572.62,1.56,222.28
+ORD-2023-00599,2023-01-06,2023-01-11,Sports,Dumbbells,South America,Lima,Home Office,3,44.4,124.13,6.8,30.06
+ORD-2023-00600,2023-03-11,2023-03-13,Books,Magazine,Oceania,Melbourne,Consumer,8,49.88,395.9,0.8,76.72
+ORD-2023-00601,2023-06-08,2023-06-10,Home & Garden,Kitchen Set,Africa,Casablanca,Consumer,5,267.92,1281.94,4.3,322.64
+ORD-2023-00602,2023-11-15,2023-11-22,Clothing,Jacket,Oceania,Sydney,Home Office,5,76.99,352.96,8.31,121.43
+ORD-2023-00603,2023-12-23,2023-12-28,Books,Biography,Europe,Rome,Consumer,2,37.79,61.86,18.14,-0.77
+ORD-2023-00604,2023-06-05,2023-06-08,Home & Garden,Plant,Oceania,Auckland,Home Office,9,407.56,3172.73,13.5,487.9
+ORD-2023-00605,2023-11-29,2023-12-01,Books,Biography,Europe,London,Home Office,9,31.73,281.34,1.49,57.69
+ORD-2023-00606,2023-11-17,2023-11-23,Clothing,Dress,Europe,Berlin,Consumer,6,23.98,134.52,6.51,39.51
+ORD-2023-00607,2023-06-03,2023-06-06,Food & Beverages,Coffee,Africa,Cairo,Consumer,9,14.7,116.65,11.8,-0.95
+ORD-2023-00608,2023-02-03,2023-02-07,Sports,Football,Asia,Tokyo,Corporate,6,55.66,316.82,5.13,55.14
+ORD-2023-00609,2023-03-28,2023-04-03,Clothing,Jacket,Oceania,Perth,Consumer,4,134.2,501.79,6.52,101.49
+ORD-2023-00610,2023-04-10,2023-04-15,Home & Garden,Plant,South America,Lima,Corporate,3,194.31,550.5,5.56,161.54
+ORD-2023-00611,2023-05-11,2023-05-12,Books,Textbook,North America,New York,Home Office,10,11.04,109.48,0.87,23.25
+ORD-2023-00612,2023-01-27,2023-01-29,Books,Textbook,North America,Chicago,Corporate,10,25.38,243.62,4.0,50.34
+ORD-2023-00613,2023-04-28,2023-05-04,Books,Cookbook,Europe,Madrid,Consumer,2,18.4,35.08,4.68,3.82
+ORD-2023-00614,2023-01-10,2023-01-17,Food & Beverages,Coffee,Europe,Rome,Home Office,9,17.65,127.88,19.5,-14.26
+ORD-2023-00615,2023-06-19,2023-06-21,Sports,Dumbbells,North America,Mexico City,Consumer,5,96.85,451.38,6.79,82.35
+ORD-2023-00616,2023-05-28,2023-06-02,Food & Beverages,Juice,Africa,Cairo,Home Office,3,26.78,76.18,5.16,6.34
+ORD-2023-00617,2023-06-29,2023-07-02,Home & Garden,Kitchen Set,Africa,Nairobi,Corporate,7,411.6,2730.93,5.22,662.4
+ORD-2023-00618,2023-01-08,2023-01-11,Books,Magazine,Europe,Paris,Corporate,1,20.53,16.56,19.37,0.53
+ORD-2023-00619,2023-01-18,2023-01-21,Books,Cookbook,Africa,Casablanca,Home Office,6,36.9,179.02,19.13,0.01
+ORD-2023-00620,2023-03-27,2023-04-02,Clothing,Dress,Africa,Casablanca,Corporate,8,74.14,503.87,15.05,107.15
+ORD-2023-00621,2023-01-28,2023-02-01,Home & Garden,Rug,North America,Toronto,Consumer,7,255.8,1558.72,12.95,388.85
+ORD-2023-00622,2023-09-09,2023-09-15,Electronics,Camera,Oceania,Perth,Home Office,1,829.74,716.57,13.64,37.66
+ORD-2023-00623,2023-12-07,2023-12-10,Food & Beverages,Chocolate,South America,Buenos Aires,Home Office,10,12.14,101.02,16.82,1.47
+ORD-2023-00624,2023-04-08,2023-04-14,Sports,Dumbbells,Africa,Cairo,Home Office,3,36.76,106.42,3.5,20.96
+ORD-2023-00625,2023-06-20,2023-06-22,Clothing,Jeans,North America,Chicago,Corporate,10,146.39,1420.63,2.96,529.0
+ORD-2023-00626,2023-07-23,2023-07-29,Electronics,Smartphone,Europe,Paris,Consumer,5,1475.08,6509.43,11.74,355.26
+ORD-2023-00627,2023-07-21,2023-07-26,Clothing,Jeans,North America,New York,Corporate,4,141.47,518.52,8.37,122.84
+ORD-2023-00628,2023-03-09,2023-03-12,Sports,Tennis Racket,Asia,Shanghai,Consumer,8,257.16,2012.37,2.18,464.1
+ORD-2023-00629,2023-11-19,2023-11-26,Clothing,Jacket,North America,Chicago,Consumer,2,42.85,69.15,19.32,12.28
+ORD-2023-00630,2023-10-19,2023-10-23,Sports,Football,Europe,London,Corporate,7,155.09,1035.24,4.64,274.86
+ORD-2023-00631,2023-10-11,2023-10-16,Clothing,T-Shirt,Oceania,Brisbane,Home Office,7,114.25,770.15,3.7,264.92
+ORD-2023-00632,2023-04-07,2023-04-10,Food & Beverages,Tea,North America,Toronto,Home Office,10,19.4,188.7,2.71,20.79
+ORD-2023-00633,2023-06-07,2023-06-08,Home & Garden,Kitchen Set,Asia,Singapore,Consumer,8,290.82,1972.39,15.22,454.75
+ORD-2023-00634,2023-11-07,2023-11-13,Sports,Dumbbells,North America,New York,Home Office,8,282.9,2025.54,10.5,355.46
+ORD-2023-00635,2023-04-25,2023-04-28,Home & Garden,Kitchen Set,Africa,Casablanca,Consumer,6,218.74,1175.82,10.41,283.33
+ORD-2023-00636,2023-04-30,2023-05-04,Clothing,Jacket,South America,Buenos Aires,Consumer,8,126.7,914.65,9.76,155.06
+ORD-2023-00637,2023-01-07,2023-01-11,Food & Beverages,Juice,Asia,Singapore,Corporate,10,9.58,84.7,11.59,0.19
+ORD-2023-00638,2023-08-05,2023-08-12,Clothing,Dress,Asia,Tokyo,Consumer,6,132.04,717.53,9.43,213.12
+ORD-2023-00639,2023-06-19,2023-06-24,Books,Cookbook,South America,Santiago,Corporate,3,31.72,86.39,9.21,11.17
+ORD-2023-00640,2023-06-19,2023-06-20,Books,Magazine,Asia,Shanghai,Consumer,6,31.43,159.06,15.64,11.33
+ORD-2023-00641,2023-06-02,2023-06-05,Clothing,Jacket,Oceania,Melbourne,Home Office,3,44.37,122.24,8.17,40.05
+ORD-2023-00642,2023-06-27,2023-06-30,Home & Garden,Furniture,South America,Bogotá,Consumer,10,218.39,2146.64,1.71,598.07
+ORD-2023-00643,2023-04-30,2023-05-04,Home & Garden,Lamp,Europe,Berlin,Home Office,4,163.89,599.57,8.54,120.91
+ORD-2023-00644,2023-08-06,2023-08-12,Books,Biography,North America,Toronto,Consumer,1,41.04,35.84,12.67,4.62
+ORD-2023-00645,2023-07-11,2023-07-16,Electronics,Smartphone,Oceania,Melbourne,Home Office,4,397.3,1444.82,9.09,17.08
+ORD-2023-00646,2023-06-14,2023-06-17,Electronics,Camera,North America,New York,Consumer,5,419.63,1891.74,9.84,84.84
+ORD-2023-00647,2023-09-07,2023-09-13,Electronics,Tablet,Europe,London,Corporate,6,466.85,2337.76,16.54,-35.6
+ORD-2023-00648,2023-06-29,2023-07-06,Sports,Yoga Mat,Oceania,Perth,Corporate,2,131.64,244.76,7.03,54.05
+ORD-2023-00649,2023-01-18,2023-01-25,Food & Beverages,Chocolate,Europe,London,Home Office,10,7.51,70.76,5.79,6.61
+ORD-2023-00650,2023-05-03,2023-05-09,Books,Textbook,Europe,London,Corporate,10,44.94,418.45,6.9,69.27
+ORD-2023-00651,2023-10-28,2023-11-04,Books,Cookbook,Europe,London,Consumer,2,30.42,58.06,4.57,9.75
+ORD-2023-00652,2023-06-21,2023-06-26,Home & Garden,Kitchen Set,Africa,Lagos,Home Office,4,432.97,1464.45,15.44,86.03
+ORD-2023-00653,2023-12-13,2023-12-18,Electronics,Smartphone,North America,Toronto,Consumer,10,648.69,5537.21,14.64,46.01
+ORD-2023-00654,2023-01-28,2023-02-04,Electronics,Smartphone,Africa,Lagos,Corporate,2,1299.05,2208.66,14.99,23.14
+ORD-2023-00655,2023-09-29,2023-10-01,Sports,Dumbbells,Oceania,Sydney,Consumer,6,161.24,920.38,4.86,172.15
+ORD-2023-00656,2023-12-02,2023-12-05,Books,Cookbook,Africa,Lagos,Home Office,9,34.32,286.33,7.29,36.62
+ORD-2023-00657,2023-08-17,2023-08-24,Books,Magazine,Oceania,Brisbane,Home Office,7,12.5,84.78,3.1,15.45
+ORD-2023-00658,2023-12-11,2023-12-18,Electronics,Smartphone,Asia,Mumbai,Home Office,4,787.96,2999.18,4.84,162.81
+ORD-2023-00659,2023-01-07,2023-01-09,Sports,Dumbbells,Africa,Nairobi,Home Office,4,276.82,1032.57,6.75,173.47
+ORD-2023-00660,2023-01-25,2023-02-01,Home & Garden,Kitchen Set,South America,Bogotá,Corporate,5,225.72,921.06,18.39,163.63
+ORD-2023-00661,2023-09-04,2023-09-05,Food & Beverages,Juice,Oceania,Sydney,Consumer,7,29.72,166.73,19.84,-4.79
+ORD-2023-00662,2023-12-22,2023-12-26,Books,Fiction Novel,Asia,Shanghai,Consumer,2,18.83,31.87,15.38,2.72
+ORD-2023-00663,2023-03-09,2023-03-10,Electronics,Camera,Asia,Dubai,Home Office,3,1205.17,2930.64,18.94,-22.83
+ORD-2023-00664,2023-03-22,2023-03-26,Home & Garden,Plant,South America,Bogotá,Home Office,3,230.27,663.54,3.95,111.83
+ORD-2023-00665,2023-02-17,2023-02-20,Sports,Yoga Mat,South America,Santiago,Consumer,7,80.16,516.93,7.88,82.3
+ORD-2023-00666,2023-10-29,2023-11-03,Home & Garden,Lamp,Asia,Mumbai,Home Office,4,277.34,888.87,19.87,93.92
+ORD-2023-00667,2023-02-01,2023-02-04,Home & Garden,Rug,Oceania,Brisbane,Consumer,9,394.17,3331.88,6.08,957.12
+ORD-2023-00668,2023-01-04,2023-01-07,Electronics,Laptop,North America,New York,Corporate,8,255.65,1864.58,8.83,144.28
+ORD-2023-00669,2023-10-31,2023-11-02,Electronics,Headphones,North America,New York,Corporate,8,1396.05,9058.88,18.89,-636.17
+ORD-2023-00670,2023-03-15,2023-03-20,Food & Beverages,Chocolate,North America,Mexico City,Home Office,3,7.0,18.21,13.28,0.54
+ORD-2023-00671,2023-06-25,2023-06-29,Sports,Tennis Racket,North America,New York,Consumer,2,128.29,229.47,10.56,34.88
+ORD-2023-00672,2023-12-28,2024-01-01,Home & Garden,Kitchen Set,Africa,Casablanca,Consumer,10,222.56,1986.73,10.73,346.96
+ORD-2023-00673,2023-08-02,2023-08-09,Books,Cookbook,Asia,Mumbai,Corporate,4,34.59,120.36,13.02,6.45
+ORD-2023-00674,2023-02-21,2023-02-28,Electronics,Laptop,Asia,Tokyo,Consumer,4,1246.76,4928.44,1.18,501.28
+ORD-2023-00675,2023-07-31,2023-08-03,Food & Beverages,Coffee,Asia,Shanghai,Consumer,5,20.04,94.6,5.6,5.7
+ORD-2023-00676,2023-07-17,2023-07-23,Clothing,Sneakers,South America,Lima,Home Office,1,94.91,91.01,4.1,27.2
+ORD-2023-00677,2023-08-19,2023-08-21,Sports,Football,Asia,Mumbai,Corporate,2,100.73,189.57,5.9,32.22
+ORD-2023-00678,2023-10-04,2023-10-11,Books,Cookbook,North America,Toronto,Corporate,10,45.04,444.96,1.21,68.35
+ORD-2023-00679,2023-11-27,2023-12-02,Electronics,Smartphone,Europe,Berlin,Home Office,7,977.83,6549.63,4.31,473.94
+ORD-2023-00680,2023-12-25,2023-12-30,Clothing,Jacket,Africa,Lagos,Consumer,5,86.01,397.51,7.57,105.54
+ORD-2023-00681,2023-10-06,2023-10-07,Home & Garden,Kitchen Set,Asia,Shanghai,Consumer,10,303.37,2512.7,17.17,402.17
+ORD-2023-00682,2023-01-30,2023-02-04,Electronics,Tablet,Oceania,Brisbane,Home Office,6,915.96,4929.58,10.3,475.18
+ORD-2023-00683,2023-12-03,2023-12-10,Sports,Football,Oceania,Sydney,Consumer,9,121.42,890.19,18.54,18.67
+ORD-2023-00684,2023-02-21,2023-02-22,Home & Garden,Kitchen Set,South America,São Paulo,Consumer,3,304.48,890.58,2.5,231.14
+ORD-2023-00685,2023-11-24,2023-11-29,Home & Garden,Kitchen Set,Oceania,Sydney,Home Office,2,210.87,384.39,8.85,101.24
+ORD-2023-00686,2023-04-06,2023-04-09,Home & Garden,Plant,Africa,Johannesburg,Consumer,8,200.04,1346.02,15.89,281.17
+ORD-2023-00687,2023-12-31,2024-01-03,Home & Garden,Rug,Asia,Singapore,Corporate,6,294.39,1740.71,1.45,362.32
+ORD-2023-00688,2023-01-09,2023-01-14,Books,Cookbook,Africa,Lagos,Corporate,8,17.72,128.09,9.66,12.16
+ORD-2023-00689,2023-07-03,2023-07-10,Home & Garden,Plant,North America,Mexico City,Home Office,4,192.26,743.35,3.34,174.41
+ORD-2023-00690,2023-07-29,2023-08-05,Sports,Tennis Racket,Asia,Mumbai,Corporate,3,60.09,170.13,5.63,35.42
+ORD-2023-00691,2023-09-17,2023-09-23,Food & Beverages,Tea,Asia,Tokyo,Home Office,10,20.78,192.21,7.52,10.69
+ORD-2023-00692,2023-11-24,2023-11-30,Home & Garden,Rug,South America,Bogotá,Home Office,9,158.63,1376.09,3.61,351.92
+ORD-2023-00693,2023-09-25,2023-09-26,Food & Beverages,Snacks,Asia,Shanghai,Consumer,7,11.61,68.46,15.78,-2.0
+ORD-2023-00694,2023-05-26,2023-05-31,Books,Fiction Novel,Oceania,Brisbane,Consumer,3,39.18,101.85,13.34,6.71
+ORD-2023-00695,2023-11-07,2023-11-09,Books,Biography,Africa,Lagos,Home Office,10,29.91,242.79,18.82,-3.02
+ORD-2023-00696,2023-04-12,2023-04-17,Food & Beverages,Juice,South America,São Paulo,Corporate,6,5.07,29.92,1.62,4.38
+ORD-2023-00697,2023-12-31,2024-01-04,Electronics,Laptop,Africa,Casablanca,Consumer,4,1084.94,3471.9,20.0,-297.53
+ORD-2023-00698,2023-10-14,2023-10-15,Books,Magazine,Asia,Mumbai,Corporate,3,36.37,89.59,17.89,2.29
+ORD-2023-00699,2023-05-03,2023-05-08,Food & Beverages,Juice,Oceania,Auckland,Home Office,1,28.46,23.92,15.95,-0.94
+ORD-2023-00700,2023-09-14,2023-09-18,Books,Textbook,Africa,Nairobi,Home Office,6,41.36,237.88,4.15,33.78
+ORD-2023-00701,2023-08-14,2023-08-20,Clothing,T-Shirt,Africa,Cairo,Home Office,2,108.73,202.84,6.73,60.57
+ORD-2023-00702,2023-10-29,2023-11-01,Books,Textbook,North America,Los Angeles,Home Office,7,36.46,224.18,12.17,13.54
+ORD-2023-00703,2023-01-07,2023-01-12,Electronics,Headphones,Europe,Rome,Home Office,8,478.5,3159.85,17.45,78.3
+ORD-2023-00704,2023-04-02,2023-04-07,Food & Beverages,Tea,Europe,Madrid,Consumer,7,19.62,110.68,19.41,-0.77
+ORD-2023-00705,2023-07-07,2023-07-10,Home & Garden,Plant,Oceania,Auckland,Home Office,2,341.6,561.2,17.86,97.78
+ORD-2023-00706,2023-11-05,2023-11-06,Electronics,Tablet,North America,Chicago,Home Office,8,201.6,1376.63,14.64,46.91
+ORD-2023-00707,2023-09-10,2023-09-16,Books,Cookbook,Oceania,Melbourne,Corporate,4,10.43,38.93,6.69,3.52
+ORD-2023-00708,2023-11-30,2023-12-03,Sports,Dumbbells,South America,São Paulo,Home Office,2,83.49,162.72,2.55,29.98
+ORD-2023-00709,2023-09-22,2023-09-26,Home & Garden,Lamp,North America,New York,Corporate,3,285.1,806.76,5.68,178.2
+ORD-2023-00710,2023-03-03,2023-03-09,Clothing,Jeans,Asia,Dubai,Corporate,8,95.8,755.31,1.44,270.92
+ORD-2023-00711,2023-09-09,2023-09-15,Sports,Tennis Racket,Asia,Tokyo,Home Office,1,234.12,219.41,6.29,46.86
+ORD-2023-00712,2023-06-26,2023-06-27,Food & Beverages,Coffee,Asia,Shanghai,Consumer,7,22.75,158.79,0.3,31.23
+ORD-2023-00713,2023-03-24,2023-03-27,Electronics,Headphones,Asia,Shanghai,Corporate,8,1164.33,7485.17,19.64,-50.84
+ORD-2023-00714,2023-03-25,2023-03-26,Books,Fiction Novel,Asia,Singapore,Home Office,1,17.39,16.32,6.16,3.07
+ORD-2023-00715,2023-07-22,2023-07-25,Clothing,Dress,South America,São Paulo,Home Office,7,90.45,608.91,3.83,221.97
+ORD-2023-00716,2023-07-20,2023-07-23,Electronics,Laptop,South America,Santiago,Home Office,9,1281.39,10166.58,11.84,748.34
+ORD-2023-00717,2023-05-13,2023-05-16,Food & Beverages,Snacks,Africa,Cairo,Consumer,2,6.36,12.28,3.41,2.02
+ORD-2023-00718,2023-04-15,2023-04-19,Books,Fiction Novel,Oceania,Brisbane,Corporate,5,11.49,52.28,9.0,7.08
+ORD-2023-00719,2023-11-30,2023-12-05,Sports,Dumbbells,Europe,Madrid,Home Office,6,124.06,620.33,16.67,91.67
+ORD-2023-00720,2023-07-12,2023-07-13,Food & Beverages,Coffee,North America,Mexico City,Home Office,1,22.47,22.31,0.73,2.25
+ORD-2023-00721,2023-10-30,2023-11-04,Electronics,Headphones,Oceania,Sydney,Consumer,4,874.11,3256.31,6.87,123.3
+ORD-2023-00722,2023-07-07,2023-07-08,Clothing,T-Shirt,Africa,Casablanca,Corporate,1,30.96,27.37,11.58,5.4
+ORD-2023-00723,2023-04-12,2023-04-18,Clothing,Jacket,Oceania,Auckland,Corporate,6,83.92,438.27,12.96,104.38
+ORD-2023-00724,2023-01-21,2023-01-28,Books,Textbook,Asia,Tokyo,Home Office,6,41.63,204.73,18.04,-5.9
+ORD-2023-00725,2023-10-24,2023-10-30,Electronics,Headphones,Asia,Singapore,Corporate,7,496.69,3125.84,10.09,279.19
+ORD-2023-00726,2023-06-08,2023-06-12,Clothing,Sneakers,Oceania,Melbourne,Consumer,3,41.9,101.64,19.14,16.12
+ORD-2023-00727,2023-03-29,2023-03-31,Clothing,Sneakers,Asia,Mumbai,Corporate,8,49.18,340.29,13.52,85.04
+ORD-2023-00728,2023-11-09,2023-11-12,Home & Garden,Plant,Asia,Tokyo,Home Office,1,181.14,145.74,19.54,15.27
+ORD-2023-00729,2023-09-26,2023-09-27,Home & Garden,Rug,Europe,Rome,Corporate,3,487.74,1225.31,16.26,176.51
+ORD-2023-00730,2023-06-06,2023-06-10,Food & Beverages,Coffee,Oceania,Auckland,Home Office,5,27.91,136.96,1.87,21.08
+ORD-2023-00731,2023-08-06,2023-08-11,Sports,Tennis Racket,Oceania,Auckland,Consumer,4,90.49,360.1,0.51,97.64
+ORD-2023-00732,2023-02-21,2023-02-25,Sports,Football,Europe,Paris,Home Office,9,66.42,530.05,11.34,94.47
+ORD-2023-00733,2023-05-09,2023-05-13,Food & Beverages,Snacks,Africa,Johannesburg,Corporate,10,7.76,67.53,13.02,3.43
+ORD-2023-00734,2023-06-24,2023-06-28,Sports,Bicycle,South America,Lima,Home Office,8,244.83,1772.49,9.5,339.14
+ORD-2023-00735,2023-06-22,2023-06-23,Clothing,Dress,Oceania,Brisbane,Home Office,1,98.67,95.72,2.98,32.39
+ORD-2023-00736,2023-09-22,2023-09-28,Sports,Yoga Mat,Europe,Madrid,Corporate,1,190.25,171.5,9.86,36.19
+ORD-2023-00737,2023-03-23,2023-03-29,Home & Garden,Kitchen Set,North America,Los Angeles,Home Office,10,176.15,1644.93,6.61,393.88
+ORD-2023-00738,2023-05-11,2023-05-13,Sports,Bicycle,Africa,Cairo,Corporate,9,284.49,2293.21,10.44,482.21
+ORD-2023-00739,2023-10-05,2023-10-08,Books,Textbook,Asia,Singapore,Consumer,6,12.28,65.42,11.25,7.53
+ORD-2023-00740,2023-09-09,2023-09-14,Books,Magazine,Africa,Lagos,Home Office,1,14.3,11.7,18.21,0.22
+ORD-2023-00741,2023-10-03,2023-10-04,Food & Beverages,Coffee,Oceania,Perth,Consumer,6,27.33,158.75,3.19,25.24
+ORD-2023-00742,2023-02-04,2023-02-08,Sports,Bicycle,South America,Lima,Home Office,4,292.06,1136.89,2.68,209.3
+ORD-2023-00743,2023-06-28,2023-07-03,Electronics,Smartphone,North America,Chicago,Consumer,9,804.36,6805.37,5.99,361.75
+ORD-2023-00744,2023-04-10,2023-04-14,Food & Beverages,Juice,Europe,Paris,Corporate,2,28.64,47.28,17.45,-1.33
+ORD-2023-00745,2023-10-15,2023-10-22,Food & Beverages,Tea,South America,Buenos Aires,Corporate,8,22.21,147.89,16.78,1.57
+ORD-2023-00746,2023-01-01,2023-01-05,Books,Textbook,Europe,London,Consumer,8,47.13,368.0,2.4,68.44
+ORD-2023-00747,2023-07-27,2023-07-29,Home & Garden,Lamp,North America,Mexico City,Consumer,4,133.62,490.85,8.16,82.64
+ORD-2023-00748,2023-06-16,2023-06-18,Electronics,Headphones,North America,Toronto,Corporate,3,1124.53,3181.69,5.69,185.58
+ORD-2023-00749,2023-08-06,2023-08-13,Home & Garden,Kitchen Set,North America,New York,Corporate,7,66.21,391.89,15.44,65.36
+ORD-2023-00750,2023-09-07,2023-09-11,Clothing,Jacket,Europe,Paris,Home Office,3,46.04,137.78,0.26,47.72
+ORD-2023-00751,2023-07-02,2023-07-04,Clothing,Dress,North America,Los Angeles,Home Office,5,123.0,582.23,5.33,138.51
+ORD-2023-00752,2023-11-23,2023-11-29,Clothing,T-Shirt,North America,Toronto,Home Office,4,58.4,225.4,3.51,54.88
+ORD-2023-00753,2023-03-14,2023-03-20,Sports,Tennis Racket,Africa,Cairo,Consumer,2,161.57,275.39,14.78,36.88
+ORD-2023-00754,2023-11-20,2023-11-21,Sports,Bicycle,South America,Bogotá,Consumer,6,183.46,960.83,12.71,125.39
+ORD-2023-00755,2023-10-31,2023-11-02,Home & Garden,Kitchen Set,Europe,Paris,Corporate,6,273.64,1344.29,18.12,183.49
+ORD-2023-00756,2023-07-24,2023-07-28,Books,Biography,South America,Santiago,Corporate,7,46.37,288.65,11.08,27.64
+ORD-2023-00757,2023-06-22,2023-06-24,Books,Magazine,North America,Los Angeles,Consumer,8,48.33,337.27,12.77,14.33
+ORD-2023-00758,2023-03-31,2023-04-07,Sports,Dumbbells,North America,Los Angeles,Consumer,5,126.17,612.53,2.9,132.43
+ORD-2023-00759,2023-09-21,2023-09-27,Electronics,Tablet,Asia,Singapore,Consumer,5,433.81,1863.17,14.1,-21.75
+ORD-2023-00760,2023-01-16,2023-01-22,Books,Fiction Novel,Asia,Shanghai,Home Office,1,15.19,12.86,15.33,1.23
+ORD-2023-00761,2023-02-03,2023-02-08,Food & Beverages,Tea,Oceania,Melbourne,Consumer,6,25.63,141.51,7.96,15.92
+ORD-2023-00762,2023-04-04,2023-04-10,Electronics,Smartphone,South America,Lima,Consumer,5,618.12,3061.38,0.95,519.36
+ORD-2023-00763,2023-05-22,2023-05-27,Food & Beverages,Chocolate,Europe,Berlin,Consumer,1,21.55,19.64,8.87,0.7
+ORD-2023-00764,2023-04-19,2023-04-25,Home & Garden,Lamp,Africa,Lagos,Corporate,8,385.86,2976.29,3.58,865.61
+ORD-2023-00765,2023-10-17,2023-10-21,Food & Beverages,Juice,Africa,Casablanca,Consumer,2,19.05,31.34,17.75,-0.0
+ORD-2023-00766,2023-08-28,2023-09-01,Home & Garden,Plant,Europe,London,Home Office,9,221.62,1847.78,7.36,320.18
+ORD-2023-00767,2023-10-30,2023-11-02,Home & Garden,Rug,Oceania,Melbourne,Consumer,9,368.26,2879.42,13.12,394.73
+ORD-2023-00768,2023-03-31,2023-04-04,Home & Garden,Lamp,Africa,Cairo,Home Office,2,361.74,665.09,8.07,121.07
+ORD-2023-00769,2023-01-27,2023-02-01,Sports,Bicycle,North America,Toronto,Consumer,10,156.69,1281.39,18.22,80.07
+ORD-2023-00770,2023-01-15,2023-01-21,Clothing,Sneakers,Asia,Singapore,Corporate,1,125.47,120.77,3.75,37.7
+ORD-2023-00771,2023-04-25,2023-04-29,Sports,Tennis Racket,Europe,Berlin,Consumer,7,287.36,1679.86,16.49,161.51
+ORD-2023-00772,2023-06-07,2023-06-13,Sports,Yoga Mat,South America,Lima,Corporate,8,240.98,1784.27,7.45,375.92
+ORD-2023-00773,2023-06-27,2023-06-30,Food & Beverages,Coffee,Asia,Singapore,Corporate,7,17.65,110.03,10.96,11.05
+ORD-2023-00774,2023-03-25,2023-03-30,Books,Biography,Asia,Shanghai,Consumer,5,43.83,199.71,8.87,29.09
+ORD-2023-00775,2023-02-22,2023-02-24,Books,Biography,Oceania,Sydney,Home Office,9,10.34,77.14,17.12,5.89
+ORD-2023-00776,2023-08-02,2023-08-03,Books,Biography,Asia,Shanghai,Consumer,6,34.47,202.8,1.93,33.48
+ORD-2023-00777,2023-01-31,2023-02-05,Clothing,T-Shirt,South America,Santiago,Corporate,10,53.93,499.29,7.42,103.24
+ORD-2023-00778,2023-01-17,2023-01-24,Electronics,Camera,South America,Lima,Consumer,3,356.06,1060.03,0.76,195.08
+ORD-2023-00779,2023-02-15,2023-02-17,Home & Garden,Furniture,North America,Los Angeles,Consumer,6,187.59,1041.88,7.43,183.71
+ORD-2023-00780,2023-12-08,2023-12-12,Sports,Football,North America,Mexico City,Corporate,9,39.96,314.42,12.58,45.12
+ORD-2023-00781,2023-09-24,2023-10-01,Books,Textbook,Africa,Nairobi,Corporate,3,35.34,96.6,8.89,12.23
+ORD-2023-00782,2023-12-30,2024-01-01,Electronics,Tablet,Asia,Singapore,Corporate,8,846.19,6591.52,2.63,1163.3
+ORD-2023-00783,2023-11-25,2023-12-01,Sports,Dumbbells,Europe,Paris,Consumer,6,151.22,788.01,13.15,100.74
+ORD-2023-00784,2023-02-05,2023-02-06,Clothing,Sneakers,Europe,Rome,Home Office,8,70.24,546.27,2.78,178.25
+ORD-2023-00785,2023-03-13,2023-03-18,Home & Garden,Lamp,Europe,London,Consumer,2,317.32,554.28,12.66,98.92
+ORD-2023-00786,2023-10-29,2023-11-02,Books,Magazine,North America,Los Angeles,Consumer,9,38.19,302.26,12.07,40.2
+ORD-2023-00787,2023-09-10,2023-09-16,Food & Beverages,Tea,Africa,Johannesburg,Corporate,7,21.07,138.67,5.97,7.94
+ORD-2023-00788,2023-05-09,2023-05-15,Home & Garden,Rug,Europe,Berlin,Consumer,7,497.6,2815.2,19.18,174.82
+ORD-2023-00789,2023-04-27,2023-04-30,Home & Garden,Lamp,Oceania,Perth,Home Office,7,410.75,2710.88,5.72,751.35
+ORD-2023-00790,2023-04-17,2023-04-23,Food & Beverages,Tea,North America,Chicago,Consumer,4,9.3,33.42,10.15,1.9
+ORD-2023-00791,2023-12-05,2023-12-11,Home & Garden,Plant,North America,Chicago,Home Office,3,420.57,1029.71,18.39,203.59
+ORD-2023-00792,2023-02-12,2023-02-15,Food & Beverages,Juice,Asia,Dubai,Consumer,4,13.21,48.16,8.83,1.51
+ORD-2023-00793,2023-02-09,2023-02-15,Sports,Football,South America,Lima,Consumer,8,55.82,368.11,17.57,21.88
+ORD-2023-00794,2023-02-09,2023-02-15,Food & Beverages,Coffee,Oceania,Melbourne,Corporate,1,9.51,8.09,14.94,0.04
+ORD-2023-00795,2023-11-20,2023-11-26,Home & Garden,Kitchen Set,North America,Mexico City,Corporate,3,141.87,406.15,4.58,121.09
+ORD-2023-00796,2023-05-12,2023-05-16,Electronics,Headphones,Africa,Lagos,Home Office,5,660.22,2967.06,10.12,211.16
+ORD-2023-00797,2023-02-01,2023-02-04,Sports,Bicycle,South America,Buenos Aires,Home Office,8,60.73,419.69,13.62,58.26
+ORD-2023-00798,2023-07-13,2023-07-16,Clothing,Sneakers,Asia,Mumbai,Corporate,6,21.86,109.96,16.15,26.33
+ORD-2023-00799,2023-09-03,2023-09-08,Electronics,Headphones,Oceania,Melbourne,Corporate,5,454.44,2058.76,9.39,99.77
+ORD-2023-00800,2023-01-10,2023-01-14,Electronics,Camera,Oceania,Perth,Consumer,4,876.01,3285.54,6.24,284.96
+ORD-2023-00801,2023-11-06,2023-11-08,Electronics,Tablet,North America,Chicago,Consumer,1,1086.03,874.27,19.5,-24.62
+ORD-2023-00802,2023-01-06,2023-01-13,Electronics,Headphones,Oceania,Melbourne,Corporate,7,1128.53,7627.33,3.45,558.91
+ORD-2023-00803,2023-04-27,2023-05-03,Sports,Yoga Mat,Oceania,Auckland,Consumer,5,91.12,439.0,3.65,86.04
+ORD-2023-00804,2023-01-11,2023-01-18,Sports,Bicycle,Africa,Nairobi,Home Office,10,136.05,1332.96,2.03,374.42
+ORD-2023-00805,2023-03-02,2023-03-06,Books,Biography,South America,Buenos Aires,Corporate,2,28.94,48.19,16.75,3.74
+ORD-2023-00806,2023-09-13,2023-09-20,Home & Garden,Kitchen Set,South America,São Paulo,Corporate,8,167.16,1211.65,9.39,253.79
+ORD-2023-00807,2023-10-06,2023-10-13,Sports,Dumbbells,Europe,Madrid,Home Office,9,276.44,2231.23,10.32,487.45
+ORD-2023-00808,2023-02-11,2023-02-15,Clothing,Jacket,North America,Chicago,Home Office,10,145.41,1171.1,19.46,116.67
+ORD-2023-00809,2023-09-21,2023-09-27,Books,Biography,South America,São Paulo,Home Office,3,40.33,110.29,8.85,13.94
+ORD-2023-00810,2023-03-14,2023-03-21,Books,Fiction Novel,South America,Santiago,Home Office,5,33.85,136.72,19.22,4.11
+ORD-2023-00811,2023-03-06,2023-03-10,Home & Garden,Furniture,North America,Mexico City,Corporate,2,293.17,515.21,12.13,47.62
+ORD-2023-00812,2023-06-08,2023-06-10,Sports,Football,Europe,Madrid,Consumer,6,74.84,413.94,7.82,83.12
+ORD-2023-00813,2023-02-19,2023-02-22,Clothing,Dress,Oceania,Brisbane,Corporate,7,54.34,315.87,16.95,43.15
+ORD-2023-00814,2023-01-04,2023-01-08,Electronics,Laptop,Asia,Shanghai,Corporate,3,506.83,1517.35,0.21,207.38
+ORD-2023-00815,2023-04-30,2023-05-07,Home & Garden,Rug,South America,Buenos Aires,Home Office,2,379.0,647.1,14.63,115.5
+ORD-2023-00816,2023-10-06,2023-10-08,Books,Cookbook,South America,Lima,Corporate,6,11.4,55.27,19.17,-1.1
+ORD-2023-00817,2023-07-01,2023-07-07,Clothing,Dress,South America,Santiago,Home Office,2,139.49,240.12,13.93,55.47
+ORD-2023-00818,2023-02-18,2023-02-20,Books,Textbook,Oceania,Melbourne,Corporate,6,27.5,157.5,4.54,31.24
+ORD-2023-00819,2023-09-15,2023-09-17,Home & Garden,Lamp,South America,Lima,Corporate,5,446.12,2149.55,3.63,539.68
+ORD-2023-00820,2023-02-23,2023-02-27,Sports,Bicycle,South America,Santiago,Consumer,8,293.88,2050.85,12.77,355.47
+ORD-2023-00821,2023-04-16,2023-04-22,Food & Beverages,Chocolate,Europe,Rome,Consumer,10,15.85,148.19,6.53,19.7
+ORD-2023-00822,2023-07-12,2023-07-17,Home & Garden,Plant,Oceania,Sydney,Home Office,9,353.17,2917.92,8.2,733.2
+ORD-2023-00823,2023-07-17,2023-07-23,Electronics,Laptop,North America,Toronto,Corporate,6,525.52,2622.16,16.84,-172.83
+ORD-2023-00824,2023-06-20,2023-06-22,Books,Biography,Oceania,Sydney,Consumer,9,38.85,300.9,13.95,17.44
+ORD-2023-00825,2023-02-05,2023-02-10,Home & Garden,Rug,Oceania,Brisbane,Corporate,3,461.62,1125.29,18.74,192.24
+ORD-2023-00826,2023-08-13,2023-08-14,Food & Beverages,Juice,Oceania,Brisbane,Consumer,7,15.94,101.43,9.12,1.98
+ORD-2023-00827,2023-03-24,2023-03-30,Clothing,T-Shirt,North America,Chicago,Consumer,10,145.94,1262.17,13.52,382.43
+ORD-2023-00828,2023-07-17,2023-07-23,Clothing,Sneakers,Asia,Mumbai,Home Office,4,112.56,364.9,18.95,76.47
+ORD-2023-00829,2023-04-02,2023-04-05,Books,Cookbook,Europe,Madrid,Consumer,1,47.87,39.39,17.73,2.51
+ORD-2023-00830,2023-03-13,2023-03-15,Home & Garden,Lamp,Oceania,Melbourne,Corporate,8,397.52,3134.59,1.43,722.18
+ORD-2023-00831,2023-09-30,2023-10-01,Food & Beverages,Juice,South America,Santiago,Corporate,3,10.99,27.61,16.24,-0.59
+ORD-2023-00832,2023-11-08,2023-11-09,Home & Garden,Plant,South America,Santiago,Home Office,5,180.49,834.74,7.5,183.27
+ORD-2023-00833,2023-11-11,2023-11-13,Home & Garden,Kitchen Set,Europe,Paris,Home Office,10,298.2,2659.85,10.8,381.7
+ORD-2023-00834,2023-11-12,2023-11-17,Home & Garden,Rug,South America,Lima,Consumer,1,336.71,322.04,4.36,85.71
+ORD-2023-00835,2023-04-28,2023-05-01,Home & Garden,Plant,Africa,Johannesburg,Corporate,5,229.13,946.82,17.35,84.34
+ORD-2023-00836,2023-10-27,2023-11-02,Home & Garden,Rug,South America,Lima,Consumer,9,146.33,1213.29,7.87,283.08
+ORD-2023-00837,2023-06-02,2023-06-06,Home & Garden,Kitchen Set,North America,Los Angeles,Corporate,8,85.65,639.12,6.72,160.79
+ORD-2023-00838,2023-10-11,2023-10-17,Clothing,Dress,South America,Lima,Corporate,2,88.79,165.4,6.86,45.14
+ORD-2023-00839,2023-11-28,2023-12-02,Clothing,T-Shirt,South America,Bogotá,Home Office,5,133.21,617.49,7.29,160.4
+ORD-2023-00840,2023-07-11,2023-07-14,Food & Beverages,Snacks,Africa,Casablanca,Consumer,9,12.09,102.74,5.54,7.61
+ORD-2023-00841,2023-05-08,2023-05-10,Food & Beverages,Coffee,North America,Mexico City,Consumer,5,5.34,24.65,7.71,2.8
+ORD-2023-00842,2023-03-26,2023-03-28,Books,Biography,North America,Chicago,Corporate,10,47.43,379.9,19.91,7.82
+ORD-2023-00843,2023-01-21,2023-01-27,Home & Garden,Furniture,Europe,London,Consumer,3,315.14,838.77,11.28,165.12
+ORD-2023-00844,2023-09-24,2023-10-01,Sports,Yoga Mat,Europe,Paris,Corporate,9,286.4,2136.8,17.1,129.98
+ORD-2023-00845,2023-12-09,2023-12-12,Home & Garden,Plant,Africa,Casablanca,Consumer,8,415.03,2841.24,14.43,539.45
+ORD-2023-00846,2023-07-23,2023-07-28,Sports,Yoga Mat,Asia,Tokyo,Consumer,4,31.82,105.07,17.44,8.36
+ORD-2023-00847,2023-09-17,2023-09-23,Food & Beverages,Juice,Oceania,Auckland,Home Office,6,16.91,97.37,4.02,13.42
+ORD-2023-00848,2023-10-03,2023-10-05,Sports,Tennis Racket,Africa,Casablanca,Consumer,2,154.32,297.09,3.74,61.92
+ORD-2023-00849,2023-06-04,2023-06-09,Books,Fiction Novel,Europe,Rome,Corporate,8,36.72,256.72,12.61,15.41
+ORD-2023-00850,2023-07-28,2023-07-29,Sports,Tennis Racket,South America,São Paulo,Home Office,7,205.01,1185.52,17.39,149.98
+ORD-2023-00851,2023-02-04,2023-02-07,Home & Garden,Kitchen Set,Oceania,Auckland,Corporate,6,79.29,450.6,5.29,80.92
+ORD-2023-00852,2023-01-07,2023-01-13,Clothing,Dress,North America,Los Angeles,Consumer,6,76.29,443.92,3.02,116.88
+ORD-2023-00853,2023-08-28,2023-08-31,Home & Garden,Rug,North America,New York,Corporate,8,227.34,1767.0,2.85,340.32
+ORD-2023-00854,2023-01-02,2023-01-07,Home & Garden,Furniture,South America,Bogotá,Corporate,2,393.27,785.63,0.12,230.37
+ORD-2023-00855,2023-09-22,2023-09-24,Home & Garden,Rug,Oceania,Auckland,Home Office,8,209.28,1525.49,8.88,272.68
+ORD-2023-00856,2023-06-09,2023-06-10,Sports,Bicycle,North America,Chicago,Home Office,1,230.23,222.01,3.57,53.45
+ORD-2023-00857,2023-03-01,2023-03-04,Home & Garden,Furniture,Africa,Lagos,Corporate,2,234.99,465.78,0.89,91.17
+ORD-2023-00858,2023-04-18,2023-04-21,Books,Cookbook,Africa,Lagos,Consumer,2,18.55,35.77,3.57,6.39
+ORD-2023-00859,2023-10-21,2023-10-28,Sports,Tennis Racket,Europe,Rome,Consumer,6,276.39,1507.21,9.11,185.02
+ORD-2023-00860,2023-12-29,2024-01-05,Home & Garden,Furniture,North America,Los Angeles,Corporate,8,486.71,3354.04,13.86,456.12
+ORD-2023-00861,2023-12-11,2023-12-17,Sports,Yoga Mat,Africa,Nairobi,Home Office,9,68.72,615.94,0.4,123.84
+ORD-2023-00862,2023-01-14,2023-01-16,Home & Garden,Furniture,North America,Chicago,Home Office,3,96.64,280.13,3.38,84.19
+ORD-2023-00863,2023-07-30,2023-08-03,Home & Garden,Rug,North America,New York,Corporate,7,479.36,2903.91,13.46,242.06
+ORD-2023-00864,2023-04-23,2023-04-25,Books,Textbook,North America,New York,Corporate,8,42.94,316.0,8.0,26.1
+ORD-2023-00865,2023-11-11,2023-11-18,Sports,Dumbbells,Oceania,Brisbane,Home Office,2,93.78,173.05,7.74,31.79
+ORD-2023-00866,2023-07-05,2023-07-10,Books,Fiction Novel,Africa,Johannesburg,Corporate,8,21.88,143.29,18.13,-3.23
+ORD-2023-00867,2023-08-05,2023-08-11,Books,Textbook,Asia,Singapore,Home Office,8,42.96,330.74,3.78,55.28
+ORD-2023-00868,2023-03-08,2023-03-10,Clothing,Sneakers,Africa,Casablanca,Home Office,6,86.47,496.9,4.23,113.16
+ORD-2023-00869,2023-01-16,2023-01-17,Home & Garden,Kitchen Set,South America,Buenos Aires,Corporate,7,106.21,652.1,12.29,118.5
+ORD-2023-00870,2023-04-30,2023-05-05,Home & Garden,Lamp,Asia,Shanghai,Corporate,1,399.39,379.93,4.87,98.63
+ORD-2023-00871,2023-11-21,2023-11-24,Home & Garden,Kitchen Set,North America,Los Angeles,Corporate,7,469.93,3198.45,2.77,914.45
+ORD-2023-00872,2023-02-07,2023-02-10,Electronics,Headphones,Europe,Madrid,Home Office,1,1445.22,1331.57,7.86,112.84
+ORD-2023-00873,2023-06-04,2023-06-07,Electronics,Smartphone,Oceania,Perth,Corporate,5,844.67,3741.48,11.41,282.32
+ORD-2023-00874,2023-07-01,2023-07-07,Home & Garden,Furniture,Africa,Johannesburg,Home Office,7,498.09,2956.51,15.21,277.12
+ORD-2023-00875,2023-10-26,2023-10-27,Clothing,T-Shirt,South America,São Paulo,Home Office,4,125.17,495.1,1.11,179.45
+ORD-2023-00876,2023-10-14,2023-10-15,Sports,Bicycle,Africa,Nairobi,Consumer,3,127.41,376.53,1.49,97.62
+ORD-2023-00877,2023-04-07,2023-04-10,Sports,Yoga Mat,Oceania,Auckland,Corporate,3,102.13,303.71,0.87,71.04
+ORD-2023-00878,2023-04-24,2023-04-25,Home & Garden,Rug,South America,São Paulo,Home Office,6,173.03,837.8,19.3,10.48
+ORD-2023-00879,2023-11-14,2023-11-18,Electronics,Smartphone,Asia,Mumbai,Consumer,5,567.98,2364.57,16.74,-18.87
+ORD-2023-00880,2023-01-05,2023-01-07,Clothing,Jeans,North America,Chicago,Corporate,9,74.28,588.93,11.91,133.57
+ORD-2023-00881,2023-12-26,2023-12-29,Home & Garden,Plant,Oceania,Sydney,Corporate,8,197.51,1433.49,9.28,301.74
+ORD-2023-00882,2023-12-21,2023-12-26,Electronics,Tablet,Europe,Berlin,Home Office,10,542.28,5044.18,6.98,699.82
+ORD-2023-00883,2023-02-17,2023-02-20,Electronics,Tablet,Oceania,Sydney,Consumer,1,1392.3,1321.28,5.1,198.13
+ORD-2023-00884,2023-03-14,2023-03-19,Electronics,Tablet,Africa,Lagos,Corporate,1,391.35,354.97,9.3,12.72
+ORD-2023-00885,2023-05-13,2023-05-19,Sports,Bicycle,Africa,Johannesburg,Corporate,3,65.59,180.22,8.41,27.95
+ORD-2023-00886,2023-07-24,2023-07-27,Books,Cookbook,South America,Buenos Aires,Consumer,10,28.2,228.81,18.85,15.88
+ORD-2023-00887,2023-01-27,2023-02-03,Sports,Bicycle,North America,Toronto,Corporate,8,270.73,1942.38,10.32,419.49
+ORD-2023-00888,2023-03-16,2023-03-21,Food & Beverages,Tea,Oceania,Auckland,Corporate,9,27.77,248.39,0.62,39.89
+ORD-2023-00889,2023-10-20,2023-10-21,Electronics,Headphones,South America,São Paulo,Home Office,3,819.76,2242.75,8.81,193.39
+ORD-2023-00890,2023-04-03,2023-04-09,Sports,Yoga Mat,Oceania,Sydney,Consumer,6,107.29,536.88,16.6,27.14
+ORD-2023-00891,2023-06-10,2023-06-16,Food & Beverages,Tea,South America,Bogotá,Home Office,9,9.9,84.95,4.69,6.15
+ORD-2023-00892,2023-01-10,2023-01-11,Books,Textbook,South America,Lima,Home Office,5,19.34,84.38,12.76,10.37
+ORD-2023-00893,2023-01-03,2023-01-10,Home & Garden,Lamp,Africa,Nairobi,Consumer,2,185.07,312.67,15.53,30.39
+ORD-2023-00894,2023-03-08,2023-03-14,Electronics,Camera,Asia,Tokyo,Consumer,2,1287.49,2071.73,19.54,-212.92
+ORD-2023-00895,2023-05-22,2023-05-29,Electronics,Laptop,Europe,Madrid,Consumer,8,1345.83,10329.01,4.06,1079.34
+ORD-2023-00896,2023-12-04,2023-12-06,Clothing,Dress,Europe,London,Corporate,3,145.92,398.84,8.89,79.24
+ORD-2023-00897,2023-12-01,2023-12-05,Books,Textbook,Oceania,Brisbane,Consumer,4,15.14,59.3,2.1,8.23
+ORD-2023-00898,2023-08-16,2023-08-22,Electronics,Smartphone,Europe,Madrid,Corporate,6,966.62,5015.93,13.51,-190.53
+ORD-2023-00899,2023-12-01,2023-12-07,Home & Garden,Lamp,Oceania,Perth,Consumer,7,275.13,1889.09,1.91,466.8
+ORD-2023-00900,2023-05-03,2023-05-07,Clothing,Sneakers,Asia,Mumbai,Consumer,7,58.15,379.28,6.82,90.64
+ORD-2023-00901,2023-03-24,2023-03-31,Electronics,Laptop,Europe,London,Consumer,4,724.13,2371.99,18.11,54.59
+ORD-2023-00902,2023-08-30,2023-08-31,Food & Beverages,Tea,Africa,Cairo,Consumer,7,27.57,175.48,9.07,9.68
+ORD-2023-00903,2023-07-21,2023-07-28,Books,Fiction Novel,Europe,Paris,Home Office,8,19.18,137.73,10.23,15.67
+ORD-2023-00904,2023-12-02,2023-12-04,Books,Cookbook,South America,Bogotá,Home Office,8,45.38,323.57,10.88,43.69
+ORD-2023-00905,2023-02-19,2023-02-20,Clothing,Sneakers,South America,São Paulo,Corporate,9,25.38,206.06,9.79,49.55
+ORD-2023-00906,2023-03-07,2023-03-10,Home & Garden,Lamp,Africa,Johannesburg,Consumer,3,184.19,442.94,19.84,70.17
+ORD-2023-00907,2023-02-17,2023-02-24,Food & Beverages,Chocolate,Europe,Madrid,Corporate,9,16.08,127.37,12.0,5.33
+ORD-2023-00908,2023-01-17,2023-01-19,Books,Cookbook,South America,Lima,Corporate,3,35.76,91.78,14.44,9.03
+ORD-2023-00909,2023-08-13,2023-08-17,Books,Fiction Novel,North America,Toronto,Home Office,5,17.98,74.33,17.31,-0.53
+ORD-2023-00910,2023-07-22,2023-07-23,Electronics,Tablet,Asia,Tokyo,Corporate,8,1348.44,9721.56,9.88,163.26
+ORD-2023-00911,2023-04-15,2023-04-17,Electronics,Smartphone,Asia,Mumbai,Home Office,7,657.58,3822.11,16.97,-131.19
+ORD-2023-00912,2023-03-28,2023-03-31,Books,Fiction Novel,Africa,Nairobi,Home Office,10,15.09,150.09,0.51,36.28
+ORD-2023-00913,2023-12-13,2023-12-20,Sports,Football,Africa,Cairo,Home Office,7,173.42,1186.15,2.29,289.21
+ORD-2023-00914,2023-12-25,2023-12-28,Books,Biography,Europe,Rome,Consumer,9,14.19,123.86,3.01,22.77
+ORD-2023-00915,2023-12-20,2023-12-26,Books,Textbook,North America,Los Angeles,Consumer,3,23.25,57.77,17.16,-1.38
+ORD-2023-00916,2023-11-13,2023-11-15,Clothing,Jacket,Oceania,Melbourne,Home Office,6,119.77,718.58,0.0,197.72
+ORD-2023-00917,2023-06-09,2023-06-16,Home & Garden,Plant,North America,Toronto,Home Office,9,312.53,2374.62,15.58,443.52
+ORD-2023-00918,2023-07-08,2023-07-11,Electronics,Smartphone,Asia,Mumbai,Home Office,9,222.59,1973.62,1.48,230.65
+ORD-2023-00919,2023-06-23,2023-06-27,Electronics,Headphones,South America,Santiago,Corporate,8,1065.91,7272.14,14.72,-230.45
+ORD-2023-00920,2023-11-24,2023-11-30,Books,Cookbook,South America,Buenos Aires,Consumer,10,45.68,431.99,5.43,82.95
+ORD-2023-00921,2023-01-08,2023-01-15,Food & Beverages,Coffee,Asia,Singapore,Consumer,9,23.63,196.3,7.7,19.3
+ORD-2023-00922,2023-04-16,2023-04-22,Electronics,Headphones,South America,Buenos Aires,Consumer,4,219.3,747.86,14.75,5.79
+ORD-2023-00923,2023-06-08,2023-06-09,Sports,Dumbbells,Africa,Johannesburg,Corporate,9,142.23,1106.92,13.53,112.55
+ORD-2023-00924,2023-01-16,2023-01-22,Clothing,Sneakers,Africa,Johannesburg,Home Office,5,59.15,247.71,16.25,53.73
+ORD-2023-00925,2023-12-25,2023-12-27,Home & Garden,Kitchen Set,Asia,Singapore,Corporate,9,171.47,1393.66,9.69,337.24
+ORD-2023-00926,2023-01-31,2023-02-07,Clothing,Dress,Asia,Tokyo,Home Office,5,59.84,273.4,8.62,91.32
+ORD-2023-00927,2023-09-09,2023-09-15,Home & Garden,Lamp,Asia,Mumbai,Home Office,6,476.04,2527.59,11.51,309.12
+ORD-2023-00928,2023-05-30,2023-06-05,Electronics,Tablet,Oceania,Perth,Consumer,8,749.87,5979.58,0.32,879.28
+ORD-2023-00929,2023-09-01,2023-09-05,Food & Beverages,Coffee,South America,Buenos Aires,Corporate,8,23.04,159.37,13.52,-0.35
+ORD-2023-00930,2023-07-17,2023-07-23,Clothing,T-Shirt,Africa,Casablanca,Corporate,9,75.88,639.11,6.42,225.34
+ORD-2023-00931,2023-08-03,2023-08-07,Sports,Dumbbells,Oceania,Melbourne,Home Office,3,205.23,509.1,17.31,33.37
+ORD-2023-00932,2023-09-02,2023-09-04,Food & Beverages,Chocolate,Europe,Madrid,Corporate,5,22.2,92.67,16.51,-1.1
+ORD-2023-00933,2023-04-20,2023-04-22,Food & Beverages,Coffee,Europe,Paris,Consumer,2,16.76,27.19,18.92,-0.16
+ORD-2023-00934,2023-11-08,2023-11-11,Sports,Yoga Mat,North America,Toronto,Home Office,3,164.47,487.34,1.23,101.25
+ORD-2023-00935,2023-09-21,2023-09-25,Clothing,Jacket,Asia,Dubai,Home Office,1,75.08,67.4,10.23,13.36
+ORD-2023-00936,2023-08-01,2023-08-08,Food & Beverages,Coffee,Europe,Berlin,Consumer,5,15.36,75.42,1.77,6.59
+ORD-2023-00937,2023-11-30,2023-12-02,Food & Beverages,Juice,North America,Chicago,Corporate,6,26.16,125.58,19.99,-9.24
+ORD-2023-00938,2023-06-10,2023-06-17,Home & Garden,Lamp,Europe,London,Home Office,8,294.52,2223.82,5.62,600.76
+ORD-2023-00939,2023-11-09,2023-11-12,Food & Beverages,Coffee,Europe,Paris,Corporate,7,22.79,136.96,14.14,7.86
+ORD-2023-00940,2023-12-07,2023-12-12,Home & Garden,Lamp,Oceania,Melbourne,Corporate,5,367.33,1621.03,11.74,383.38
+ORD-2023-00941,2023-04-26,2023-05-03,Clothing,Dress,Africa,Cairo,Home Office,7,36.33,205.67,19.13,26.84
+ORD-2023-00942,2023-11-23,2023-11-25,Food & Beverages,Tea,South America,Bogotá,Corporate,9,28.51,244.87,4.57,22.69
+ORD-2023-00943,2023-08-20,2023-08-22,Electronics,Smartphone,South America,Buenos Aires,Home Office,5,1340.99,6392.18,4.66,801.03
+ORD-2023-00944,2023-04-04,2023-04-08,Electronics,Camera,North America,Toronto,Consumer,6,1027.79,5030.34,18.43,-438.06
+ORD-2023-00945,2023-04-20,2023-04-23,Clothing,Sneakers,North America,Mexico City,Consumer,9,69.42,614.65,1.62,189.22
+ORD-2023-00946,2023-03-21,2023-03-24,Sports,Yoga Mat,Europe,Madrid,Corporate,9,159.72,1404.36,2.31,345.41
+ORD-2023-00947,2023-10-25,2023-10-31,Sports,Football,Africa,Casablanca,Consumer,9,268.66,2286.71,5.43,408.11
+ORD-2023-00948,2023-03-28,2023-04-03,Books,Biography,Europe,Paris,Home Office,10,14.47,130.72,9.65,12.37
+ORD-2023-00949,2023-07-10,2023-07-17,Clothing,Sneakers,Oceania,Melbourne,Corporate,7,96.65,665.67,1.61,250.67
+ORD-2023-00950,2023-05-09,2023-05-16,Electronics,Headphones,Oceania,Sydney,Consumer,10,1457.77,13176.98,9.61,1460.63
+ORD-2023-00951,2023-09-27,2023-10-01,Books,Cookbook,South America,Lima,Consumer,9,29.79,233.31,12.98,22.2
+ORD-2023-00952,2023-09-26,2023-09-29,Electronics,Laptop,Oceania,Brisbane,Home Office,3,1427.99,3481.44,18.73,-64.39
+ORD-2023-00953,2023-09-26,2023-10-02,Food & Beverages,Coffee,Oceania,Sydney,Corporate,3,9.14,26.23,4.31,2.88
+ORD-2023-00954,2023-08-07,2023-08-08,Home & Garden,Lamp,Europe,Paris,Corporate,8,447.64,3179.98,11.2,499.06
+ORD-2023-00955,2023-09-17,2023-09-19,Books,Textbook,South America,Santiago,Consumer,4,15.11,55.71,7.83,6.29
+ORD-2023-00956,2023-09-04,2023-09-07,Food & Beverages,Juice,North America,Toronto,Corporate,6,11.97,65.2,9.24,6.32
+ORD-2023-00957,2023-06-25,2023-07-02,Food & Beverages,Chocolate,Asia,Tokyo,Home Office,4,14.96,54.48,8.94,5.78
+ORD-2023-00958,2023-09-05,2023-09-10,Sports,Dumbbells,Europe,Berlin,Home Office,6,151.51,885.05,2.64,190.64
+ORD-2023-00959,2023-11-19,2023-11-23,Clothing,T-Shirt,Europe,London,Home Office,6,53.18,282.6,11.44,49.2
+ORD-2023-00960,2023-09-06,2023-09-10,Clothing,Dress,Africa,Cairo,Home Office,3,80.15,207.31,13.78,27.75
+ORD-2023-00961,2023-04-13,2023-04-16,Food & Beverages,Coffee,Africa,Lagos,Home Office,2,22.45,43.78,2.51,6.71
+ORD-2023-00962,2023-05-06,2023-05-12,Electronics,Headphones,South America,Bogotá,Corporate,2,1101.53,2128.75,3.37,303.07
+ORD-2023-00963,2023-09-21,2023-09-25,Books,Cookbook,Africa,Casablanca,Home Office,3,40.69,109.8,10.05,16.38
+ORD-2023-00964,2023-09-07,2023-09-14,Electronics,Tablet,North America,Los Angeles,Corporate,5,1040.54,5167.78,0.67,522.19
+ORD-2023-00965,2023-03-05,2023-03-10,Books,Textbook,Europe,Paris,Corporate,3,41.88,116.16,7.54,18.1
+ORD-2023-00966,2023-03-01,2023-03-05,Food & Beverages,Coffee,Oceania,Auckland,Home Office,8,22.84,170.94,6.46,23.11
+ORD-2023-00967,2023-08-28,2023-09-03,Electronics,Laptop,Oceania,Melbourne,Consumer,9,786.65,6320.9,10.72,12.14
+ORD-2023-00968,2023-10-15,2023-10-19,Food & Beverages,Coffee,Europe,Madrid,Consumer,10,16.1,140.68,12.62,11.6
+ORD-2023-00969,2023-02-11,2023-02-13,Electronics,Camera,Africa,Lagos,Corporate,5,558.49,2389.39,14.43,-90.77
+ORD-2023-00970,2023-04-03,2023-04-10,Clothing,T-Shirt,Oceania,Sydney,Home Office,3,95.37,261.72,8.53,48.57
+ORD-2023-00971,2023-01-18,2023-01-19,Books,Magazine,North America,Chicago,Consumer,7,40.4,235.08,16.87,22.64
+ORD-2023-00972,2023-12-19,2023-12-25,Books,Cookbook,South America,São Paulo,Corporate,10,22.6,197.95,12.43,9.91
+ORD-2023-00973,2023-05-26,2023-05-30,Sports,Bicycle,Europe,Paris,Corporate,8,251.84,1706.8,15.28,121.18
+ORD-2023-00974,2023-04-26,2023-05-02,Sports,Dumbbells,South America,São Paulo,Corporate,6,292.85,1445.33,17.74,72.33
+ORD-2023-00975,2023-05-02,2023-05-03,Electronics,Smartphone,North America,Mexico City,Corporate,5,1289.5,6087.66,5.58,912.03
+ORD-2023-00976,2023-06-18,2023-06-25,Food & Beverages,Juice,North America,Los Angeles,Consumer,7,8.01,53.72,4.2,3.59
+ORD-2023-00977,2023-10-17,2023-10-24,Books,Fiction Novel,North America,Los Angeles,Consumer,7,25.82,167.48,7.35,29.61
+ORD-2023-00978,2023-10-07,2023-10-11,Food & Beverages,Coffee,South America,Lima,Corporate,7,29.66,199.53,3.88,29.45
+ORD-2023-00979,2023-08-23,2023-08-25,Sports,Tennis Racket,Europe,Madrid,Consumer,8,113.07,792.86,12.35,154.63
+ORD-2023-00980,2023-07-12,2023-07-13,Books,Biography,North America,Los Angeles,Home Office,9,20.43,151.8,17.44,6.59
+ORD-2023-00981,2023-02-28,2023-03-02,Electronics,Headphones,Europe,Rome,Corporate,9,494.37,3848.48,13.5,214.02
+ORD-2023-00982,2023-10-31,2023-11-03,Home & Garden,Kitchen Set,Oceania,Auckland,Consumer,7,307.45,1924.77,10.57,472.42
+ORD-2023-00983,2023-04-08,2023-04-15,Home & Garden,Kitchen Set,Asia,Tokyo,Corporate,5,279.54,1277.27,8.62,358.41
+ORD-2023-00984,2023-08-30,2023-09-03,Food & Beverages,Snacks,North America,Los Angeles,Corporate,7,12.84,76.21,15.2,2.25
+ORD-2023-00985,2023-09-22,2023-09-29,Food & Beverages,Snacks,Africa,Casablanca,Consumer,3,13.34,36.27,9.36,0.77
+ORD-2023-00986,2023-03-02,2023-03-09,Home & Garden,Plant,Oceania,Melbourne,Home Office,9,63.75,571.8,0.34,175.65
+ORD-2023-00987,2023-10-27,2023-11-03,Sports,Bicycle,North America,Los Angeles,Corporate,3,244.45,725.4,1.08,166.91
+ORD-2023-00988,2023-06-04,2023-06-05,Electronics,Smartphone,Asia,Shanghai,Corporate,6,541.0,3021.88,6.9,189.91
+ORD-2023-00989,2023-05-02,2023-05-05,Electronics,Laptop,South America,São Paulo,Corporate,3,598.49,1483.4,17.38,12.3
+ORD-2023-00990,2023-05-25,2023-05-30,Home & Garden,Furniture,Asia,Tokyo,Corporate,9,289.26,2248.56,13.63,448.16
+ORD-2023-00991,2023-06-10,2023-06-14,Electronics,Laptop,Oceania,Melbourne,Home Office,5,878.72,4095.03,6.8,332.01
+ORD-2023-00992,2023-01-19,2023-01-25,Books,Textbook,North America,New York,Consumer,1,18.68,17.75,4.98,2.67
+ORD-2023-00993,2023-03-28,2023-03-29,Books,Biography,Europe,Berlin,Corporate,8,11.38,75.71,16.83,-0.67
+ORD-2023-00994,2023-08-23,2023-08-27,Food & Beverages,Chocolate,Africa,Lagos,Home Office,8,5.36,38.76,9.53,3.71
+ORD-2023-00995,2023-03-05,2023-03-11,Books,Biography,Europe,Berlin,Consumer,1,12.04,10.73,10.87,0.63
+ORD-2023-00996,2023-06-29,2023-07-05,Electronics,Smartphone,Europe,Rome,Consumer,6,357.86,2108.06,1.82,236.9
+ORD-2023-00997,2023-03-09,2023-03-16,Sports,Bicycle,Oceania,Auckland,Home Office,2,124.86,233.07,6.67,51.65
+ORD-2023-00998,2023-05-18,2023-05-24,Home & Garden,Lamp,Europe,Paris,Consumer,2,89.16,176.29,1.14,41.88
+ORD-2023-00999,2023-05-02,2023-05-05,Sports,Yoga Mat,Oceania,Melbourne,Home Office,4,210.3,826.86,1.71,201.16
+ORD-2023-01000,2023-10-18,2023-10-23,Books,Fiction Novel,Asia,Dubai,Consumer,6,32.28,193.27,0.2,46.02
